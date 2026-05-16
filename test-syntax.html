@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript语法测试</title>
+</head>
+<body>
+<script>
+// 测试是否有语法错误
+console.log('测试开始');
+try {
+    const API_BASE = 'http://localhost:3000/api';
+    let currentRace = null;
+    console.log('变量定义成功');
+
+    function testFunction() {
+        return '测试函数';
+    }
+    console.log(testFunction());
+    console.log('语法检查通过！');
+} catch(e) {
+    console.error('发现错误:', e);
+}
+</script>
+</body>
+</html>

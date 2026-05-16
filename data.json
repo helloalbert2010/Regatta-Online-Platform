@@ -1,0 +1,2329 @@
+{
+  "sailors": [
+    {
+      "id": 1,
+      "sailNumber": "OE001",
+      "name": "王豪",
+      "englishName": "Jeff",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 2,
+      "sailNumber": "OE002",
+      "name": "王汉鹏",
+      "englishName": "Harper",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 3,
+      "sailNumber": "OE003",
+      "name": "黄文怡",
+      "englishName": "Kandy",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 4,
+      "sailNumber": "OE004",
+      "name": "戴晴",
+      "englishName": "Sunny",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 5,
+      "sailNumber": "OE005",
+      "name": "孙肇竑",
+      "englishName": "Stanley",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 6,
+      "sailNumber": "OE006",
+      "name": "徐明沲",
+      "englishName": "Meando",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 7,
+      "sailNumber": "OE007",
+      "name": "易文杰",
+      "englishName": "Charlie",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 8,
+      "sailNumber": "OE008",
+      "name": "黄若飞",
+      "englishName": "Ruby",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 9,
+      "sailNumber": "OE009",
+      "name": "苏若缺",
+      "englishName": "Totti",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 10,
+      "sailNumber": "OE010",
+      "name": "任子轩",
+      "englishName": "Peter",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 11,
+      "sailNumber": "OE011",
+      "name": "苏若禺",
+      "englishName": "Tony",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 12,
+      "sailNumber": "OE012",
+      "name": "张莹月",
+      "englishName": "Jennifer",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 13,
+      "sailNumber": "OE013",
+      "name": "王立康",
+      "englishName": "Ivan",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 14,
+      "sailNumber": "OE014",
+      "name": "何李敬",
+      "englishName": "Eric",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 15,
+      "sailNumber": "OE015",
+      "name": "马啸天",
+      "englishName": "Kenny",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 16,
+      "sailNumber": "OE016",
+      "name": "夏梓喻",
+      "englishName": "Scott",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 17,
+      "sailNumber": "OE017",
+      "name": "罗一可",
+      "englishName": "Dylan",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 18,
+      "sailNumber": "OE018",
+      "name": "钟礼键",
+      "englishName": "Derek",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 19,
+      "sailNumber": "OE019",
+      "name": "曾敬杰",
+      "englishName": "Jack",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 20,
+      "sailNumber": "OE020",
+      "name": "庄之成",
+      "englishName": "Raymond",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 21,
+      "sailNumber": "OE021",
+      "name": "陈梓桐",
+      "englishName": "Olivia",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 22,
+      "sailNumber": "OE022",
+      "name": "董宸熙",
+      "englishName": "Victor",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 23,
+      "sailNumber": "OE023",
+      "name": "余胤雅",
+      "englishName": "Cathy",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 24,
+      "sailNumber": "OE024",
+      "name": "李佳音",
+      "englishName": "Ariel",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 25,
+      "sailNumber": "OE025",
+      "name": "时曲柔嘉",
+      "englishName": "Lydia",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 26,
+      "sailNumber": "OE026",
+      "name": "邱冠鑫",
+      "englishName": "Dan",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 27,
+      "sailNumber": "OE027",
+      "name": "罗锦皓",
+      "englishName": "Jerry",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 28,
+      "sailNumber": "OE028",
+      "name": "李雨晴",
+      "englishName": "Iris",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 29,
+      "sailNumber": "OE029",
+      "name": "李木子",
+      "englishName": "Muzi",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 30,
+      "sailNumber": "OE030",
+      "name": "陶阳",
+      "englishName": "",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 31,
+      "sailNumber": "OE031",
+      "name": "金宇虹",
+      "englishName": "Kiana",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 32,
+      "sailNumber": "OE032",
+      "name": "赵冬蕾",
+      "englishName": "Dolly",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 33,
+      "sailNumber": "OE033",
+      "name": "张佳丽",
+      "englishName": "Jelly",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 34,
+      "sailNumber": "OE034",
+      "name": "刘琼",
+      "englishName": "Sapphire",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 35,
+      "sailNumber": "OE035",
+      "name": "徐子桐",
+      "englishName": "May",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 36,
+      "sailNumber": "OE036",
+      "name": "刘悦歆",
+      "englishName": "Avril",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 37,
+      "sailNumber": "OE037",
+      "name": "江锋",
+      "englishName": "Steven",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 38,
+      "sailNumber": "OE038",
+      "name": "阎鹏宇",
+      "englishName": "Leo",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 39,
+      "sailNumber": "OE039",
+      "name": "张景翔",
+      "englishName": "Lowry",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 40,
+      "sailNumber": "OE040",
+      "name": "关释然",
+      "englishName": "Athena",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 41,
+      "sailNumber": "OE041",
+      "name": "吴羽涵",
+      "englishName": "Alan",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 42,
+      "sailNumber": "OE042",
+      "name": "李明瞳",
+      "englishName": "Kevin",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 43,
+      "sailNumber": "OE043",
+      "name": "黄禹瑄",
+      "englishName": "Eric",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 44,
+      "sailNumber": "OE044",
+      "name": "吴一铭",
+      "englishName": "Jason",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 45,
+      "sailNumber": "OE045",
+      "name": "罗一修",
+      "englishName": "Enzo",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 46,
+      "sailNumber": "OE046",
+      "name": "罗浩云",
+      "englishName": "Nicole",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 47,
+      "sailNumber": "OE047",
+      "name": "张子涵",
+      "englishName": "Vincent",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 48,
+      "sailNumber": "OE048",
+      "name": "陈雨菲",
+      "englishName": "Joey",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 49,
+      "sailNumber": "OE049",
+      "name": "周双赫",
+      "englishName": "Shelly",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 50,
+      "sailNumber": "OE050",
+      "name": "陈映雪",
+      "englishName": "Weiss",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 51,
+      "sailNumber": "OE051",
+      "name": "高莉",
+      "englishName": "Lindy",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 52,
+      "sailNumber": "OE052",
+      "name": "陈胤燃",
+      "englishName": "RyanChen",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 53,
+      "sailNumber": "OE053",
+      "name": "宋乐文",
+      "englishName": "Stela",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 54,
+      "sailNumber": "OE054",
+      "name": "曾子睿",
+      "englishName": "Peter",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 55,
+      "sailNumber": "OE055",
+      "name": "吴羽萱",
+      "englishName": "Cathy",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 56,
+      "sailNumber": "OE056",
+      "name": "陆子熙",
+      "englishName": "Lucy",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 57,
+      "sailNumber": "OE057",
+      "name": "张峻滔",
+      "englishName": "Rain",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 58,
+      "sailNumber": "OE058",
+      "name": "张若琳",
+      "englishName": "Yolanda",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 59,
+      "sailNumber": "OE059",
+      "name": "杨博夫",
+      "englishName": "Albert",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 60,
+      "sailNumber": "OE060",
+      "name": "蔡铭州",
+      "englishName": "Joe",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 61,
+      "sailNumber": "OE061",
+      "name": "褚子言",
+      "englishName": "Felice",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 62,
+      "sailNumber": "OE062",
+      "name": "廖子珺",
+      "englishName": "Jessica",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 63,
+      "sailNumber": "OE063",
+      "name": "王玥文",
+      "englishName": "Wendy",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 64,
+      "sailNumber": "OE064",
+      "name": "钱滕健坤",
+      "englishName": "Cooka",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 65,
+      "sailNumber": "OE065",
+      "name": "常芮",
+      "englishName": "Rayna",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 66,
+      "sailNumber": "OE066",
+      "name": "周子雯",
+      "englishName": "Elizabeth",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 67,
+      "sailNumber": "OE067",
+      "name": "黄子书",
+      "englishName": "Steven",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 68,
+      "sailNumber": "OE068",
+      "name": "黄鹤峰",
+      "englishName": "Rex",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 69,
+      "sailNumber": "OE069",
+      "name": "印明",
+      "englishName": "Zac",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 70,
+      "sailNumber": "OE070",
+      "name": "杨莉",
+      "englishName": "Jada",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 71,
+      "sailNumber": "OE071",
+      "name": "陈思冲",
+      "englishName": "Eric",
+      "gender": "",
+      "club": "梅沙远航"
+    },
+    {
+      "id": 72,
+      "sailNumber": "OE072",
+      "name": "康飒",
+      "englishName": "Sally",
+      "gender": "",
+      "club": "梅沙远航"
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "name": "2026赛事网站测试赛",
+      "venue": "深圳万科基地",
+      "startDate": "2026-05-16",
+      "endDate": "2026-05-16",
+      "status": "ongoing",
+      "divisions": [
+        {
+          "name": "J70",
+          "type": "team",
+          "scoringRules": {
+            "enabled": true,
+            "discardEveryXRaces": 5,
+            "discardYRaces": 1
+          }
+        }
+      ],
+      "eventImage": "/uploads/events/event-1778896316753-151466910.png",
+      "isFeatured": true,
+      "heroImage": "/uploads/hero/hero-1778896331506-979796154.png"
+    }
+  ],
+  "races": [
+    {
+      "id": 11,
+      "eventId": 1,
+      "division": "TOPPER5.3",
+      "raceNumber": 1,
+      "date": "2026-06-15",
+      "status": "completed"
+    },
+    {
+      "id": 12,
+      "eventId": 1,
+      "division": "TOPPER5.3",
+      "raceNumber": 2,
+      "date": "2026-06-15",
+      "status": "completed"
+    },
+    {
+      "id": 13,
+      "eventId": 1,
+      "division": "TOPPER5.3",
+      "raceNumber": 3,
+      "date": "2026-06-15",
+      "status": "completed"
+    },
+    {
+      "id": 14,
+      "eventId": 1,
+      "division": "TOPPER5.3",
+      "raceNumber": 4,
+      "date": "2026-06-15",
+      "status": "completed"
+    },
+    {
+      "id": 15,
+      "eventId": 1,
+      "division": "TOPPER5.3",
+      "raceNumber": 5,
+      "date": "2026-06-15",
+      "status": "completed"
+    },
+    {
+      "id": 16,
+      "eventId": 1,
+      "division": "ILCA 4",
+      "raceNumber": 1,
+      "date": "2026-06-15",
+      "status": "completed"
+    },
+    {
+      "id": 17,
+      "eventId": 1,
+      "division": "ILCA 4",
+      "raceNumber": 2,
+      "date": "2026-06-15",
+      "status": "completed"
+    },
+    {
+      "id": 18,
+      "eventId": 1,
+      "division": "ILCA 4",
+      "raceNumber": 3,
+      "date": "2026-06-15",
+      "status": "completed"
+    },
+    {
+      "id": 19,
+      "eventId": 1,
+      "division": "ILCA 4",
+      "raceNumber": 4,
+      "date": "2026-06-15",
+      "status": "completed"
+    },
+    {
+      "id": 20,
+      "eventId": 1,
+      "division": "ILCA 4",
+      "raceNumber": 5,
+      "date": "2026-06-15",
+      "status": "completed"
+    },
+    {
+      "id": 21,
+      "eventId": 1,
+      "division": "ILCA 6",
+      "raceNumber": 1,
+      "date": "2026-06-15",
+      "status": "completed"
+    },
+    {
+      "id": 22,
+      "eventId": 1,
+      "division": "ILCA 6",
+      "raceNumber": 2,
+      "date": "2026-06-15",
+      "status": "completed"
+    },
+    {
+      "id": 23,
+      "eventId": 1,
+      "division": "ILCA 6",
+      "raceNumber": 3,
+      "date": "2026-06-15",
+      "status": "completed"
+    },
+    {
+      "id": 24,
+      "eventId": 1,
+      "division": "ILCA 6",
+      "raceNumber": 4,
+      "date": "2026-06-15",
+      "status": "completed"
+    },
+    {
+      "id": 25,
+      "eventId": 1,
+      "division": "ILCA 6",
+      "raceNumber": 5,
+      "date": "2026-06-15",
+      "status": "completed"
+    },
+    {
+      "id": 31,
+      "eventId": 1,
+      "division": "J70",
+      "raceNumber": 1,
+      "date": "2026-05-16",
+      "status": "completed"
+    },
+    {
+      "id": 32,
+      "eventId": 1,
+      "division": "J70",
+      "raceNumber": 2,
+      "date": "2026-05-16",
+      "status": "completed"
+    },
+    {
+      "id": 33,
+      "eventId": 1,
+      "division": "J70",
+      "raceNumber": 3,
+      "date": "2026-05-16",
+      "status": "completed"
+    },
+    {
+      "id": 34,
+      "eventId": 1,
+      "division": "J70",
+      "raceNumber": 4,
+      "date": "2026-05-16",
+      "status": "completed"
+    },
+    {
+      "id": 35,
+      "eventId": 1,
+      "division": "J70",
+      "raceNumber": 5,
+      "date": "2026-05-16",
+      "status": "completed"
+    }
+  ],
+  "results": [
+    {
+      "id": 76,
+      "raceId": 11,
+      "sailorId": 2,
+      "position": 5,
+      "code": "FIN",
+      "points": 5
+    },
+    {
+      "id": 77,
+      "raceId": 11,
+      "sailorId": 3,
+      "position": 7,
+      "code": "FIN",
+      "points": 7
+    },
+    {
+      "id": 78,
+      "raceId": 11,
+      "sailorId": 19,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 79,
+      "raceId": 11,
+      "sailorId": 20,
+      "position": 0,
+      "code": "RET",
+      "points": 8
+    },
+    {
+      "id": 80,
+      "raceId": 11,
+      "sailorId": 21,
+      "position": 4,
+      "code": "FIN",
+      "points": 4
+    },
+    {
+      "id": 81,
+      "raceId": 11,
+      "sailorId": 22,
+      "position": 0,
+      "code": "OCS",
+      "points": 8
+    },
+    {
+      "id": 82,
+      "raceId": 11,
+      "sailorId": 23,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 83,
+      "raceId": 11,
+      "sailorId": 24,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 84,
+      "raceId": 11,
+      "sailorId": 25,
+      "position": 6,
+      "code": "FIN",
+      "points": 6
+    },
+    {
+      "id": 85,
+      "raceId": 12,
+      "sailorId": 2,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 86,
+      "raceId": 12,
+      "sailorId": 3,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 87,
+      "raceId": 12,
+      "sailorId": 19,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 88,
+      "raceId": 12,
+      "sailorId": 20,
+      "position": 5,
+      "code": "FIN",
+      "points": 5
+    },
+    {
+      "id": 89,
+      "raceId": 12,
+      "sailorId": 21,
+      "position": 6,
+      "code": "FIN",
+      "points": 6
+    },
+    {
+      "id": 90,
+      "raceId": 12,
+      "sailorId": 22,
+      "position": 7,
+      "code": "FIN",
+      "points": 7
+    },
+    {
+      "id": 91,
+      "raceId": 12,
+      "sailorId": 23,
+      "position": 0,
+      "code": "RET",
+      "points": 8
+    },
+    {
+      "id": 92,
+      "raceId": 12,
+      "sailorId": 24,
+      "position": 0,
+      "code": "DNS",
+      "points": 8
+    },
+    {
+      "id": 93,
+      "raceId": 12,
+      "sailorId": 25,
+      "position": 4,
+      "code": "FIN",
+      "points": 4
+    },
+    {
+      "id": 94,
+      "raceId": 13,
+      "sailorId": 2,
+      "position": 5,
+      "code": "FIN",
+      "points": 5
+    },
+    {
+      "id": 95,
+      "raceId": 13,
+      "sailorId": 3,
+      "position": 4,
+      "code": "FIN",
+      "points": 4
+    },
+    {
+      "id": 96,
+      "raceId": 13,
+      "sailorId": 19,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 97,
+      "raceId": 13,
+      "sailorId": 20,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 98,
+      "raceId": 13,
+      "sailorId": 21,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 99,
+      "raceId": 13,
+      "sailorId": 22,
+      "position": 6,
+      "code": "FIN",
+      "points": 6
+    },
+    {
+      "id": 100,
+      "raceId": 13,
+      "sailorId": 23,
+      "position": 8,
+      "code": "FIN",
+      "points": 8
+    },
+    {
+      "id": 101,
+      "raceId": 13,
+      "sailorId": 24,
+      "position": 7,
+      "code": "FIN",
+      "points": 7
+    },
+    {
+      "id": 102,
+      "raceId": 13,
+      "sailorId": 25,
+      "position": 0,
+      "code": "OCS",
+      "points": 9
+    },
+    {
+      "id": 103,
+      "raceId": 14,
+      "sailorId": 2,
+      "position": 4,
+      "code": "FIN",
+      "points": 4
+    },
+    {
+      "id": 104,
+      "raceId": 14,
+      "sailorId": 3,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 105,
+      "raceId": 14,
+      "sailorId": 19,
+      "position": 6,
+      "code": "FIN",
+      "points": 6
+    },
+    {
+      "id": 106,
+      "raceId": 14,
+      "sailorId": 20,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 107,
+      "raceId": 14,
+      "sailorId": 21,
+      "position": 5,
+      "code": "FIN",
+      "points": 5
+    },
+    {
+      "id": 108,
+      "raceId": 14,
+      "sailorId": 22,
+      "position": 0,
+      "code": "DNS",
+      "points": 8
+    },
+    {
+      "id": 109,
+      "raceId": 14,
+      "sailorId": 23,
+      "position": 7,
+      "code": "FIN",
+      "points": 7
+    },
+    {
+      "id": 110,
+      "raceId": 14,
+      "sailorId": 24,
+      "position": 0,
+      "code": "DSQ",
+      "points": 8
+    },
+    {
+      "id": 111,
+      "raceId": 14,
+      "sailorId": 25,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 112,
+      "raceId": 15,
+      "sailorId": 2,
+      "position": 0,
+      "code": "DNF",
+      "points": 7
+    },
+    {
+      "id": 113,
+      "raceId": 15,
+      "sailorId": 3,
+      "position": 0,
+      "code": "DNS",
+      "points": 7
+    },
+    {
+      "id": 114,
+      "raceId": 15,
+      "sailorId": 19,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 115,
+      "raceId": 15,
+      "sailorId": 20,
+      "position": 6,
+      "code": "FIN",
+      "points": 6
+    },
+    {
+      "id": 116,
+      "raceId": 15,
+      "sailorId": 21,
+      "position": 5,
+      "code": "FIN",
+      "points": 5
+    },
+    {
+      "id": 117,
+      "raceId": 15,
+      "sailorId": 22,
+      "position": 0,
+      "code": "RET",
+      "points": 7
+    },
+    {
+      "id": 118,
+      "raceId": 15,
+      "sailorId": 23,
+      "position": 4,
+      "code": "FIN",
+      "points": 4
+    },
+    {
+      "id": 119,
+      "raceId": 15,
+      "sailorId": 24,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 120,
+      "raceId": 15,
+      "sailorId": 25,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 121,
+      "raceId": 16,
+      "sailorId": 1,
+      "position": 0,
+      "code": "OCS",
+      "points": 3
+    },
+    {
+      "id": 122,
+      "raceId": 16,
+      "sailorId": 4,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 123,
+      "raceId": 16,
+      "sailorId": 5,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 124,
+      "raceId": 17,
+      "sailorId": 1,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 125,
+      "raceId": 17,
+      "sailorId": 4,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 126,
+      "raceId": 17,
+      "sailorId": 5,
+      "position": 0,
+      "code": "DNC",
+      "points": 3
+    },
+    {
+      "id": 127,
+      "raceId": 18,
+      "sailorId": 1,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 128,
+      "raceId": 18,
+      "sailorId": 4,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 129,
+      "raceId": 18,
+      "sailorId": 5,
+      "position": 0,
+      "code": "DSQ",
+      "points": 3
+    },
+    {
+      "id": 130,
+      "raceId": 19,
+      "sailorId": 1,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 131,
+      "raceId": 19,
+      "sailorId": 4,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 132,
+      "raceId": 19,
+      "sailorId": 5,
+      "position": 0,
+      "code": "DSQ",
+      "points": 3
+    },
+    {
+      "id": 133,
+      "raceId": 20,
+      "sailorId": 1,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 134,
+      "raceId": 20,
+      "sailorId": 4,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 135,
+      "raceId": 20,
+      "sailorId": 5,
+      "position": 0,
+      "code": "DNS",
+      "points": 3
+    },
+    {
+      "id": 136,
+      "raceId": 21,
+      "sailorId": 2,
+      "position": 0,
+      "code": "OCS",
+      "points": 4
+    },
+    {
+      "id": 137,
+      "raceId": 21,
+      "sailorId": 3,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 138,
+      "raceId": 21,
+      "sailorId": 19,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 139,
+      "raceId": 21,
+      "sailorId": 20,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 140,
+      "raceId": 22,
+      "sailorId": 2,
+      "position": 0,
+      "code": "OCS",
+      "points": 4
+    },
+    {
+      "id": 141,
+      "raceId": 22,
+      "sailorId": 3,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 142,
+      "raceId": 22,
+      "sailorId": 19,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 143,
+      "raceId": 22,
+      "sailorId": 20,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 144,
+      "raceId": 23,
+      "sailorId": 2,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 145,
+      "raceId": 23,
+      "sailorId": 3,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 146,
+      "raceId": 23,
+      "sailorId": 19,
+      "position": 0,
+      "code": "DNS",
+      "points": 3
+    },
+    {
+      "id": 147,
+      "raceId": 23,
+      "sailorId": 20,
+      "position": 0,
+      "code": "DNF",
+      "points": 3
+    },
+    {
+      "id": 148,
+      "raceId": 24,
+      "sailorId": 2,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 149,
+      "raceId": 24,
+      "sailorId": 3,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 150,
+      "raceId": 24,
+      "sailorId": 19,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 151,
+      "raceId": 24,
+      "sailorId": 20,
+      "position": 0,
+      "code": "DNS",
+      "points": 4
+    },
+    {
+      "id": 152,
+      "raceId": 25,
+      "sailorId": 2,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 153,
+      "raceId": 25,
+      "sailorId": 3,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 154,
+      "raceId": 25,
+      "sailorId": 19,
+      "position": 0,
+      "code": "DNF",
+      "points": 3
+    },
+    {
+      "id": 155,
+      "raceId": 25,
+      "sailorId": 20,
+      "position": 0,
+      "code": "OCS",
+      "points": 3
+    },
+    {
+      "id": 186,
+      "raceId": 31,
+      "sailorId": 1,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 187,
+      "raceId": 31,
+      "sailorId": 2,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 188,
+      "raceId": 31,
+      "sailorId": 3,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 189,
+      "raceId": 31,
+      "sailorId": 4,
+      "position": 4,
+      "code": "FIN",
+      "points": 4
+    },
+    {
+      "id": 190,
+      "raceId": 31,
+      "sailorId": 5,
+      "position": 5,
+      "code": "FIN",
+      "points": 5
+    },
+    {
+      "id": 191,
+      "raceId": 31,
+      "sailorId": 6,
+      "position": 7,
+      "code": "FIN",
+      "points": 7
+    },
+    {
+      "id": 192,
+      "raceId": 31,
+      "sailorId": 7,
+      "position": 6,
+      "code": "FIN",
+      "points": 6
+    },
+    {
+      "id": 193,
+      "raceId": 31,
+      "sailorId": 8,
+      "position": 9,
+      "code": "FIN",
+      "points": 9
+    },
+    {
+      "id": 194,
+      "raceId": 31,
+      "sailorId": 9,
+      "position": 8,
+      "code": "FIN",
+      "points": 8
+    },
+    {
+      "id": 195,
+      "raceId": 31,
+      "sailorId": 10,
+      "position": 10,
+      "code": "FIN",
+      "points": 10
+    },
+    {
+      "id": 196,
+      "raceId": 32,
+      "sailorId": 1,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 197,
+      "raceId": 32,
+      "sailorId": 2,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 198,
+      "raceId": 32,
+      "sailorId": 3,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 199,
+      "raceId": 32,
+      "sailorId": 4,
+      "position": 4,
+      "code": "FIN",
+      "points": 4
+    },
+    {
+      "id": 200,
+      "raceId": 32,
+      "sailorId": 5,
+      "position": 5,
+      "code": "FIN",
+      "points": 5
+    },
+    {
+      "id": 201,
+      "raceId": 32,
+      "sailorId": 6,
+      "position": 6,
+      "code": "FIN",
+      "points": 6
+    },
+    {
+      "id": 202,
+      "raceId": 32,
+      "sailorId": 7,
+      "position": 7,
+      "code": "FIN",
+      "points": 7
+    },
+    {
+      "id": 203,
+      "raceId": 32,
+      "sailorId": 8,
+      "position": 8,
+      "code": "FIN",
+      "points": 8
+    },
+    {
+      "id": 204,
+      "raceId": 32,
+      "sailorId": 9,
+      "position": 9,
+      "code": "FIN",
+      "points": 9
+    },
+    {
+      "id": 205,
+      "raceId": 32,
+      "sailorId": 10,
+      "position": 10,
+      "code": "FIN",
+      "points": 10
+    },
+    {
+      "id": 206,
+      "raceId": 33,
+      "sailorId": 1,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 207,
+      "raceId": 33,
+      "sailorId": 2,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 208,
+      "raceId": 33,
+      "sailorId": 3,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 209,
+      "raceId": 33,
+      "sailorId": 4,
+      "position": 6,
+      "code": "FIN",
+      "points": 6
+    },
+    {
+      "id": 210,
+      "raceId": 33,
+      "sailorId": 5,
+      "position": 5,
+      "code": "FIN",
+      "points": 5
+    },
+    {
+      "id": 211,
+      "raceId": 33,
+      "sailorId": 8,
+      "position": 0,
+      "code": "DNS",
+      "points": 8
+    },
+    {
+      "id": 212,
+      "raceId": 33,
+      "sailorId": 9,
+      "position": 0,
+      "code": "DSQ",
+      "points": 8
+    },
+    {
+      "id": 213,
+      "raceId": 33,
+      "sailorId": 6,
+      "position": 4,
+      "code": "FIN",
+      "points": 4
+    },
+    {
+      "id": 214,
+      "raceId": 33,
+      "sailorId": 7,
+      "position": 7,
+      "code": "FIN",
+      "points": 7
+    },
+    {
+      "id": 215,
+      "raceId": 33,
+      "sailorId": 10,
+      "position": 0,
+      "code": "DNF",
+      "points": 8
+    },
+    {
+      "id": 216,
+      "raceId": 35,
+      "sailorId": 1,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 217,
+      "raceId": 35,
+      "sailorId": 2,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 218,
+      "raceId": 35,
+      "sailorId": 3,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 219,
+      "raceId": 35,
+      "sailorId": 4,
+      "position": 6,
+      "code": "FIN",
+      "points": 6
+    },
+    {
+      "id": 220,
+      "raceId": 35,
+      "sailorId": 5,
+      "position": 5,
+      "code": "FIN",
+      "points": 5
+    },
+    {
+      "id": 221,
+      "raceId": 35,
+      "sailorId": 6,
+      "position": 0,
+      "code": "DSQ",
+      "points": 7
+    },
+    {
+      "id": 222,
+      "raceId": 35,
+      "sailorId": 7,
+      "position": 4,
+      "code": "FIN",
+      "points": 4
+    },
+    {
+      "id": 223,
+      "raceId": 35,
+      "sailorId": 8,
+      "position": 0,
+      "code": "DNC",
+      "points": 7
+    },
+    {
+      "id": 224,
+      "raceId": 35,
+      "sailorId": 9,
+      "position": 0,
+      "code": "DSQ",
+      "points": 7
+    },
+    {
+      "id": 225,
+      "raceId": 35,
+      "sailorId": 10,
+      "position": 0,
+      "code": "FIN",
+      "points": 0
+    },
+    {
+      "id": 226,
+      "raceId": 34,
+      "sailorId": 1,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 227,
+      "raceId": 34,
+      "sailorId": 2,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 228,
+      "raceId": 34,
+      "sailorId": 3,
+      "position": 4,
+      "code": "FIN",
+      "points": 4
+    },
+    {
+      "id": 229,
+      "raceId": 34,
+      "sailorId": 4,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 230,
+      "raceId": 34,
+      "sailorId": 6,
+      "position": 0,
+      "code": "DNF",
+      "points": 9
+    },
+    {
+      "id": 231,
+      "raceId": 34,
+      "sailorId": 8,
+      "position": 7,
+      "code": "FIN",
+      "points": 7
+    },
+    {
+      "id": 232,
+      "raceId": 34,
+      "sailorId": 9,
+      "position": 0,
+      "code": "DSQ",
+      "points": 9
+    },
+    {
+      "id": 233,
+      "raceId": 34,
+      "sailorId": 5,
+      "position": 5,
+      "code": "FIN",
+      "points": 5
+    },
+    {
+      "id": 234,
+      "raceId": 34,
+      "sailorId": 7,
+      "position": 6,
+      "code": "FIN",
+      "points": 6
+    },
+    {
+      "id": 235,
+      "raceId": 34,
+      "sailorId": 10,
+      "position": 8,
+      "code": "FIN",
+      "points": 8
+    }
+  ],
+  "teams": [
+    {
+      "id": 1,
+      "name": "乘风队",
+      "club": "梅沙远航",
+      "sailNumber": "CHN001"
+    },
+    {
+      "id": 2,
+      "name": "破浪队",
+      "club": "梅沙远航",
+      "sailNumber": "CHN002"
+    },
+    {
+      "id": 3,
+      "name": "扬帆队",
+      "club": "梅沙远航",
+      "sailNumber": "CHN003"
+    },
+    {
+      "id": 4,
+      "name": "远航队",
+      "club": "梅沙远航",
+      "sailNumber": "CHN004"
+    },
+    {
+      "id": 5,
+      "name": "领航队",
+      "club": "梅沙远航",
+      "sailNumber": "CHN005"
+    },
+    {
+      "id": 6,
+      "name": "海鸥队",
+      "club": "梅沙远航",
+      "sailNumber": "CHN006"
+    },
+    {
+      "id": 7,
+      "name": "鲨鱼队",
+      "club": "梅沙远航",
+      "sailNumber": "CHN007"
+    },
+    {
+      "id": 8,
+      "name": "海豚队",
+      "club": "梅沙远航",
+      "sailNumber": "CHN008"
+    },
+    {
+      "id": 9,
+      "name": "蓝鲸队",
+      "club": "梅沙远航",
+      "sailNumber": "CHN009"
+    },
+    {
+      "id": 10,
+      "name": "闪电队",
+      "club": "梅沙远航",
+      "sailNumber": "CHN010"
+    }
+  ],
+  "teamMembers": [
+    {
+      "id": 1,
+      "teamId": 1,
+      "sailorId": 34,
+      "role": "队长"
+    },
+    {
+      "id": 2,
+      "teamId": 1,
+      "sailorId": 61,
+      "role": "队员"
+    },
+    {
+      "id": 3,
+      "teamId": 1,
+      "sailorId": 11,
+      "role": "队员"
+    },
+    {
+      "id": 4,
+      "teamId": 1,
+      "sailorId": 36,
+      "role": "队员"
+    },
+    {
+      "id": 5,
+      "teamId": 1,
+      "sailorId": 19,
+      "role": "队员"
+    },
+    {
+      "id": 6,
+      "teamId": 2,
+      "sailorId": 17,
+      "role": "队长"
+    },
+    {
+      "id": 7,
+      "teamId": 2,
+      "sailorId": 4,
+      "role": "队员"
+    },
+    {
+      "id": 8,
+      "teamId": 2,
+      "sailorId": 54,
+      "role": "队员"
+    },
+    {
+      "id": 9,
+      "teamId": 2,
+      "sailorId": 31,
+      "role": "队员"
+    },
+    {
+      "id": 10,
+      "teamId": 2,
+      "sailorId": 47,
+      "role": "队员"
+    },
+    {
+      "id": 11,
+      "teamId": 3,
+      "sailorId": 8,
+      "role": "队长"
+    },
+    {
+      "id": 12,
+      "teamId": 3,
+      "sailorId": 52,
+      "role": "队员"
+    },
+    {
+      "id": 13,
+      "teamId": 3,
+      "sailorId": 13,
+      "role": "队员"
+    },
+    {
+      "id": 14,
+      "teamId": 3,
+      "sailorId": 69,
+      "role": "队员"
+    },
+    {
+      "id": 15,
+      "teamId": 3,
+      "sailorId": 58,
+      "role": "队员"
+    },
+    {
+      "id": 16,
+      "teamId": 4,
+      "sailorId": 20,
+      "role": "队长"
+    },
+    {
+      "id": 17,
+      "teamId": 4,
+      "sailorId": 30,
+      "role": "队员"
+    },
+    {
+      "id": 18,
+      "teamId": 4,
+      "sailorId": 29,
+      "role": "队员"
+    },
+    {
+      "id": 19,
+      "teamId": 4,
+      "sailorId": 43,
+      "role": "队员"
+    },
+    {
+      "id": 20,
+      "teamId": 4,
+      "sailorId": 27,
+      "role": "队员"
+    },
+    {
+      "id": 21,
+      "teamId": 5,
+      "sailorId": 51,
+      "role": "队长"
+    },
+    {
+      "id": 22,
+      "teamId": 5,
+      "sailorId": 59,
+      "role": "队员"
+    },
+    {
+      "id": 23,
+      "teamId": 5,
+      "sailorId": 55,
+      "role": "队员"
+    },
+    {
+      "id": 24,
+      "teamId": 5,
+      "sailorId": 32,
+      "role": "队员"
+    },
+    {
+      "id": 25,
+      "teamId": 5,
+      "sailorId": 68,
+      "role": "队员"
+    },
+    {
+      "id": 26,
+      "teamId": 6,
+      "sailorId": 6,
+      "role": "队长"
+    },
+    {
+      "id": 27,
+      "teamId": 6,
+      "sailorId": 48,
+      "role": "队员"
+    },
+    {
+      "id": 28,
+      "teamId": 6,
+      "sailorId": 24,
+      "role": "队员"
+    },
+    {
+      "id": 29,
+      "teamId": 6,
+      "sailorId": 63,
+      "role": "队员"
+    },
+    {
+      "id": 30,
+      "teamId": 6,
+      "sailorId": 39,
+      "role": "队员"
+    },
+    {
+      "id": 31,
+      "teamId": 7,
+      "sailorId": 56,
+      "role": "队长"
+    },
+    {
+      "id": 32,
+      "teamId": 7,
+      "sailorId": 21,
+      "role": "队员"
+    },
+    {
+      "id": 33,
+      "teamId": 7,
+      "sailorId": 23,
+      "role": "队员"
+    },
+    {
+      "id": 34,
+      "teamId": 7,
+      "sailorId": 12,
+      "role": "队员"
+    },
+    {
+      "id": 35,
+      "teamId": 7,
+      "sailorId": 28,
+      "role": "队员"
+    },
+    {
+      "id": 36,
+      "teamId": 8,
+      "sailorId": 10,
+      "role": "队长"
+    },
+    {
+      "id": 37,
+      "teamId": 8,
+      "sailorId": 71,
+      "role": "队员"
+    },
+    {
+      "id": 38,
+      "teamId": 8,
+      "sailorId": 1,
+      "role": "队员"
+    },
+    {
+      "id": 39,
+      "teamId": 8,
+      "sailorId": 40,
+      "role": "队员"
+    },
+    {
+      "id": 40,
+      "teamId": 8,
+      "sailorId": 38,
+      "role": "队员"
+    },
+    {
+      "id": 41,
+      "teamId": 9,
+      "sailorId": 33,
+      "role": "队长"
+    },
+    {
+      "id": 42,
+      "teamId": 9,
+      "sailorId": 57,
+      "role": "队员"
+    },
+    {
+      "id": 43,
+      "teamId": 9,
+      "sailorId": 18,
+      "role": "队员"
+    },
+    {
+      "id": 44,
+      "teamId": 9,
+      "sailorId": 49,
+      "role": "队员"
+    },
+    {
+      "id": 45,
+      "teamId": 9,
+      "sailorId": 70,
+      "role": "队员"
+    },
+    {
+      "id": 46,
+      "teamId": 10,
+      "sailorId": 35,
+      "role": "队长"
+    },
+    {
+      "id": 47,
+      "teamId": 10,
+      "sailorId": 14,
+      "role": "队员"
+    },
+    {
+      "id": 48,
+      "teamId": 10,
+      "sailorId": 72,
+      "role": "队员"
+    },
+    {
+      "id": 49,
+      "teamId": 10,
+      "sailorId": 66,
+      "role": "队员"
+    },
+    {
+      "id": 50,
+      "teamId": 10,
+      "sailorId": 50,
+      "role": "队员"
+    }
+  ],
+  "eventRegistrations": [
+    {
+      "id": 1778899756750.027,
+      "eventId": 1,
+      "division": "J70",
+      "type": "team",
+      "teamId": 1
+    },
+    {
+      "id": 1778899756757.4856,
+      "eventId": 1,
+      "division": "J70",
+      "type": "team",
+      "teamId": 2
+    },
+    {
+      "id": 1778899756762.1648,
+      "eventId": 1,
+      "division": "J70",
+      "type": "team",
+      "teamId": 3
+    },
+    {
+      "id": 1778899756768.8743,
+      "eventId": 1,
+      "division": "J70",
+      "type": "team",
+      "teamId": 4
+    },
+    {
+      "id": 1778899756773.9597,
+      "eventId": 1,
+      "division": "J70",
+      "type": "team",
+      "teamId": 5
+    },
+    {
+      "id": 1778899756779.261,
+      "eventId": 1,
+      "division": "J70",
+      "type": "team",
+      "teamId": 6
+    },
+    {
+      "id": 1778899756784.6213,
+      "eventId": 1,
+      "division": "J70",
+      "type": "team",
+      "teamId": 7
+    },
+    {
+      "id": 1778899756789.5085,
+      "eventId": 1,
+      "division": "J70",
+      "type": "team",
+      "teamId": 8
+    },
+    {
+      "id": 1778899756794.2173,
+      "eventId": 1,
+      "division": "J70",
+      "type": "team",
+      "teamId": 9
+    },
+    {
+      "id": 1778899756800.5762,
+      "eventId": 1,
+      "division": "J70",
+      "type": "team",
+      "teamId": 10
+    }
+  ],
+  "siteSettings": {
+    "rankingsHeroImages": {
+      "individual": "/uploads/hero/hero-1778916624657-759422113.png",
+      "team": "/uploads/hero/hero-1778916898044-932083422.png",
+      "standings": "/uploads/hero/hero-1778917006713-707297754.png"
+    }
+  },
+  "posts": [
+    {
+      "id": 2,
+      "title": "零基础帆船驾驶",
+      "slug": "sailing-tutorial-2",
+      "excerpt": "基于RYA小帆船课程1-3级的学习文档",
+      "content": "<p>&nbsp;</p>\n<div data-page-id=\"V1WHdG04lo1OGtxp4LfcSKxEnxb\" data-lark-html-role=\"root\" data-docx-has-block-data=\"false\">\n<h2 class=\"heading-2 ace-line old-record-id-DCVDfKPivdn0ascvjtPc8ZuanmU\" style=\"text-align: left;\">第1章 帆船标准术语与船体结构（Level1 必考）</h2>\n<h3 class=\"heading-3 ace-line old-record-id-U3D3f4AGUdNFoXcMvxecDcY0nTb\" style=\"text-align: left;\">1.1 船体标准方位定义（官方严格定义，不可混淆）</h3>\n<div class=\"ace-line ace-line old-record-id-REvpfl4Ngdpf5xcGp2AcUZhZnd3\" style=\"text-align: left;\"><strong>船艏 Bow</strong>：船体最前端，航行前进方向。</div>\n<div class=\"ace-line ace-line old-record-id-DJQrfVB3bdbwy5cMnoUcVersnRc\" style=\"text-align: left;\"><strong>船艉 Stern</strong>：船体最后端。</div>\n<div class=\"ace-line ace-line old-record-id-PHk7fhNAcdVInEcAb7lc4eGInJf\" style=\"text-align: left;\"><strong>左舷 Port</strong>：面向船头，船体左侧，夜间红色舷灯。</div>\n<div class=\"ace-line ace-line old-record-id-LMMYfKO1DdizCfcrSgrcf4Lcnvh\" style=\"text-align: left;\"><strong>右舷 Starboard</strong>：面向船头，船体右侧，夜间绿色舷灯。</div>\n<div class=\"ace-line ace-line old-record-id-HKiHfS11Kduv2RcbxkJcmcvynvd\" style=\"text-align: left;\"><strong>上风侧 Windward</strong>：靠近来风的一侧。</div>\n<div class=\"ace-line ace-line old-record-id-NU4efCAt9dqmiycK83OcsdC4nfc\" style=\"text-align: left;\"><strong>下风侧 Leeward</strong>：背风、帆鼓起的一侧。</div>\n<div class=\"ace-line ace-line old-record-id-Pb2nf7qfpdG5excrbxhc9NvNn0e\" style=\"text-align: left;\"><strong>甲板 Deck</strong>：船体上方踩踏平面。</div>\n<div class=\"ace-line ace-line old-record-id-GI4GfQs96dyyw6c6yd6cP0nKnRd\" style=\"text-align: left;\"><strong>船舱 Cockpit</strong>：船员乘坐操作区域。</div>\n<h3 class=\"heading-3 ace-line old-record-id-QYC2fiNrSdgwZ4cQ0JTce14HnPe\" style=\"text-align: left;\">1.2 航行操控部件官方定义</h3>\n<div class=\"ace-line ace-line old-record-id-LMfRfrULydRvsWcEHilcoi0on8e\" style=\"text-align: left;\"><strong>桅杆 Mast</strong>：垂直支撑帆的立柱。</div>\n<div class=\"ace-line ace-line old-record-id-JO6GfFfJhd7Z1WcwGQ8c1Hvdn7c\" style=\"text-align: left;\"><strong>主帆 Mainsail</strong>：船尾大帆，提供主要动力。</div>\n<div class=\"ace-line ace-line old-record-id-N2k8fzFCKdOQZ6c81tpcT1PQn3d\" style=\"text-align: left;\"><strong>前帆 Jib/Headsail</strong>：船头辅助迎风帆。</div>\n<div class=\"ace-line ace-line old-record-id-I2pOfEQntdbnqBcpK8EcP8xYnlC\" style=\"text-align: left;\"><strong>缭绳 Sheets</strong>：控制帆开合角度的绳索，不负责升降，只负责调整受风角度。</div>\n<div class=\"ace-line ace-line old-record-id-VLROfkIPbdSA6lcld9CcYkjUnhg\" style=\"text-align: left;\"><strong>舵柄 Tiller</strong>：控制航向的操纵杆。</div>\n<div class=\"ace-line ace-line old-record-id-UjG8fAmVNdiEE3c6zBUcVeiYnNc\" style=\"text-align: left;\"><strong>舵叶 Rudder</strong>：水下改变船首方向的部件。</div>\n<div class=\"ace-line ace-line old-record-id-Jfr5fUNlTdeKsxcoq84crptqn1f\" style=\"text-align: left;\"><strong>稳向板 Centreboard</strong>：船底可升降板，抑制船体侧漂、提供横向稳定性。</div>\n<h3 class=\"heading-3 ace-line old-record-id-QGIZfPXnRdQeuacQah2cCSVGn2e\" style=\"text-align: left;\">1.3 航行姿态标准定义</h3>\n<div class=\"ace-line ace-line old-record-id-Vqq5f3JV6d1urTcRhDzctuEXnsf\" style=\"text-align: left;\"><strong>横倾 Heel</strong>：船体向左右两侧倾斜。</div>\n<div class=\"ace-line ace-line old-record-id-GVn3fFYMjdzkiVc3AYrcrzFXn3c\" style=\"text-align: left;\"><strong>俯仰 Trim</strong>：船头船尾高低起伏姿态。</div>\n<div class=\"ace-line ace-line old-record-id-FEHXfOLrld94lgcII66cRHPyn3O\" style=\"text-align: left;\"><strong>偏航 Yaw</strong>：船头左右偏移原定航向。</div>\n<div class=\"ace-line ace-line old-record-id-FEHXfOLrld94lgcII66cRHPyn3O\" style=\"text-align: left;\"><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"http://localhost:3000/uploads/posts/post-1778921491751-343574505.png\" alt=\"\" width=\"349\" height=\"346\" /></div>\n<h2 class=\"heading-2 ace-line old-record-id-BdDHfTyhAdbT4LcFjIscj2GInpe\" style=\"text-align: left;\">第2章 风的理论与航行分区</h2>\n<h3 class=\"heading-3 ace-line old-record-id-Mhf1fV7mHdAInTcinU3cj8MZn4o\" style=\"text-align: left;\">2.1 真风与体感风（基础定义）</h3>\n<div class=\"ace-line ace-line old-record-id-OdsnfOhXcdPjZ4cF2docZMu3n8c\" style=\"text-align: left;\"><strong>真风 True Wind</strong>：水面静止时的自然风方向与风速。</div>\n<div class=\"ace-line ace-line old-record-id-QsRgf0nO2d3ut7cYgovcyeKanUb\" style=\"text-align: left;\"><strong>体感风 Apparent Wind</strong>：船在移动时，船体合成的相对风。帆船操控全部依据<strong>体感风</strong>，而非真风。</div>\n<h3 class=\"heading-3 ace-line old-record-id-Ir6efV0FHd0hPpcXcZYc7D4onxc\" style=\"text-align: left;\">2.2 航行禁止区 No Go Zone&nbsp;</h3>\n<div class=\"ace-line ace-line old-record-id-LV0bfkXq6dUHjVckZtacNVZEnFg\" style=\"text-align: left;\">船头正对左右各<strong>45&deg;顶风扇形区域</strong>为禁止航行区。</div>\n<div class=\"ace-line ace-line old-record-id-U6pjfr25ndaC1bctHM2cLdOOnpS\" style=\"text-align: left;\">进入禁止区后果：帆失风、船体抖动、完全失速、无法前进。</div>\n<h3 class=\"heading-3 ace-line old-record-id-TXqrftHrAdMEdWc8y6uciWz8n4d\" style=\"text-align: left;\">2.3 五大标准航行风向角度（RYA标准划分）</h3>\n<div class=\"ace-line ace-line old-record-id-C5w2fN9RpdiHWYcBbTJccWCgnJh\" style=\"text-align: left;\"><strong>1. 迎风航行 Close Hauled</strong>：与风向呈45&deg;，帆收紧，速度稳、侧漂小。</div>\n<div class=\"ace-line ace-line old-record-id-S1QCftLHndwNHBcgtMIcKPz3nQd\" style=\"text-align: left;\"><strong>2. 侧迎风 Close Reach</strong>：60&deg;，帆船最快、最稳的通用航行角度。</div>\n<div class=\"ace-line ace-line old-record-id-ZyN6fYRsGdYMJScL2UGc5NhcnGc\" style=\"text-align: left;\"><strong>3. 正侧风 Beam Reach</strong>：90&deg;，操控最简单，新手练习首选角度。</div>\n<div class=\"ace-line ace-line old-record-id-UyGVfrjE1dE1ahcfAFNckqD7nsh\" style=\"text-align: left;\"><strong>4. 侧顺风 Broad Reach</strong>：135&deg;，速度快，船体轻松。</div>\n<div class=\"ace-line ace-line old-record-id-WGUifB8uIdnefecz0g4cbR4Pndf\" style=\"text-align: left;\"><strong>5. 正顺风 Running</strong>：180&deg;，风从船尾来，速度最大、稳定性最差。</div>\n<div class=\"ace-line ace-line old-record-id-WGUifB8uIdnefecz0g4cbR4Pndf\" style=\"text-align: left;\"><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"http://localhost:3000/uploads/posts/post-1778921563819-920518940.jpg\" alt=\"\" width=\"360\" height=\"360\" /></div>\n<h2 class=\"heading-2 ace-line old-record-id-CcdvfmNWid1wbqcf827c25Uanib\" style=\"text-align: left;\">第3章 Level1 标准绳结</h2>\n<div class=\"ace-line ace-line old-record-id-RD33f47Wzdt2t0cCCvAcduK4nac\" style=\"text-align: left;\">所有绳结必须达到：快速打结、不滑脱、可快速解开。</div>\n<h3 class=\"heading-3 ace-line old-record-id-Y8LefuwpqdGwU3cEZcjcRj2Bn7s\" style=\"text-align: left;\">3.1 八字结 Figure of Eight</h3>\n<div class=\"ace-line ace-line old-record-id-SBbFf93pAdJCTNcExzOcmVdpnnG\" style=\"text-align: left;\"><strong>用途</strong>：绳头防脱、限位。</div>\n<div class=\"ace-line ace-line old-record-id-BLDtfHLbkd0zdScCOkdc7VxanHf\" style=\"text-align: left;\"><strong>打法步骤</strong>：绳头绕一圈，绳尾穿过绳圈形成数字&ldquo;8&rdquo;形状，拉紧成型。</div>\n<div class=\"ace-line ace-line old-record-id-BLDtfHLbkd0zdScCOkdc7VxanHf\" style=\"text-align: left;\"><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"http://localhost:3000/uploads/posts/post-1778921621739-367671086.gif\" alt=\"\" width=\"274\" height=\"205\" /></div>\n<h3 class=\"heading-3 ace-line old-record-id-HHTEfXruXdxsyBc3BtJcnBV2nGc\" style=\"text-align: left;\">3.2 圆绕两半结 Round Turn and Two Half Hitches</h3>\n<div class=\"ace-line ace-line old-record-id-Q7GUfFq38dnvfTcmfklcQe36nG5\" style=\"text-align: left;\"><strong>用途</strong>：系泊、固定船只、受力固定。</div>\n<div class=\"ace-line ace-line old-record-id-BaX9fcz5nde835chUbtcxmr3nhc\" style=\"text-align: left;\"><strong>打法步骤</strong>：绳索绕桩两圈，剩余绳头打两个半扣锁紧，牢固且极易解开。</div>\n<div class=\"ace-line ace-line old-record-id-BaX9fcz5nde835chUbtcxmr3nhc\" style=\"text-align: left;\"><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"http://localhost:3000/uploads/posts/post-1778921713445-466547371.webp\" alt=\"\" width=\"615\" height=\"199\" /></div>\n<h3 class=\"heading-3 ace-line old-record-id-AhLJfMadidYsPCcI3ECceor9nBe\" style=\"text-align: left;\">3.3 羊角结 Cleat Hitch</h3>\n<div class=\"ace-line ace-line old-record-id-J9jMf7PELdiKZQcBz7JcoOL3njf\" style=\"text-align: left;\"><strong>用途</strong>：甲板羊角固定缆绳，航海最常用固定结。</div>\n<div class=\"ace-line ace-line old-record-id-GABbfYeL2dOP1scXumgc3xP5nBc\" style=\"text-align: left;\"><strong>打法步骤</strong>：绳绕羊角底座一圈，交叉压绳，反向绕角，最后半扣锁死。</div>\n<div class=\"ace-line ace-line old-record-id-GABbfYeL2dOP1scXumgc3xP5nBc\" style=\"text-align: left;\"><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"http://localhost:3000/uploads/posts/post-1778921792576-279734472.gif\" alt=\"\" width=\"340\" height=\"255\" /></div>\n<h2 class=\"heading-2 ace-line old-record-id-ONbufPe5Idq6tvckyFOcMvpMndh\" style=\"text-align: left;\">第4章 Level1 标准水上操作流程</h2>\n<h3 class=\"heading-3 ace-line old-record-id-LHrMfsCH4dL4FHcgvhIc85V4nCd\" style=\"text-align: left;\">4.1 标准起航步骤</h3>\n<div class=\"ace-line ace-line old-record-id-Z5GpfhtsIdvKo1ccLlxcdgPenZe\" style=\"text-align: left;\"><strong>步骤1 准备姿态</strong>：船头迎风、全帆收紧、稳向板完全放下、船体静止。</div>\n<div class=\"ace-line ace-line old-record-id-FC3zfrSZqdctLEcjRHicTP8in1b\" style=\"text-align: left;\"><strong>步骤2 解缆顺序</strong>：先解船尾缆，后解船头缆。</div>\n<div class=\"ace-line ace-line old-record-id-KZYAfLuFBdaJbqc6US8cP0n0nKh\" style=\"text-align: left;\"><strong>步骤3 启动航行</strong>：小幅放帆，让帆轻微受风。</div>\n<div class=\"ace-line ace-line old-record-id-EzcMfiMt7dVry4cjd3Kcclpan9c\" style=\"text-align: left;\"><strong>步骤4 脱离迎风区</strong>：缓慢打舵，让船头离开禁止区，进入侧风航行。</div>\n<h3 class=\"heading-3 ace-line old-record-id-JnqDfxjFodEQuIcVrVlcU804nlh\" style=\"text-align: left;\">4.2 标准停船滞航 Lying-to</h3>\n<div class=\"ace-line ace-line old-record-id-PnNXfzhI3demdkcxunvcFDe5nPc\" style=\"text-align: left;\"><strong>操作方法</strong>：主帆完全收紧贴桅杆，舵柄居中。</div>\n<div class=\"ace-line ace-line old-record-id-Ga0efaE8Hdl9YGc0cP1ctorHn1c\" style=\"text-align: left;\"><strong>效果</strong>：船体停止前进、小幅迎风偏转，稳定漂浮。</div>\n<h3 class=\"heading-3 ace-line old-record-id-K0ORfOBdpdTiZdcFi4BcXjaBnSd\" style=\"text-align: left;\">4.3 卡风脱困（In Irons 标准解救）</h3>\n<div class=\"ace-line ace-line old-record-id-CpqAf80OvdsAUKctDercUSSenBf\" style=\"text-align: left;\"><strong>故障状态</strong>：船头正对顶风，完全停滞。</div>\n<div class=\"ace-line ace-line old-record-id-CpqAf80OvdsAUKctDercUSSenBf\" style=\"text-align: left;\">&nbsp;</div>\n<div class=\"ace-line ace-line old-record-id-CpqAf80OvdsAUKctDercUSSenBf\" style=\"text-align: left;\"><strong>&ldquo;推推拉拉&rdquo;</strong></div>\n<div class=\"ace-line ace-line old-record-id-CpqAf80OvdsAUKctDercUSSenBf\" style=\"text-align: left;\"><strong>推帆推舵，拉帆拉舵</strong></div>\n<div class=\"ace-line ace-line old-record-id-MwGJfJt4MdAOwCcSXffcxA1onDe\" style=\"text-align: left;\">1. 将舵柄推向要脱困的反方向；</div>\n<div class=\"ace-line ace-line old-record-id-Wmu9f35PddUvIJcbz5HcAiKjn3d\" style=\"text-align: left;\">2. 小幅放出对应一侧缭绳；</div>\n<div class=\"ace-line ace-line old-record-id-T2wxfXdfUdSOF0c6dstcsg80nRh\" style=\"text-align: left;\">3. 船头自然偏转离开顶风区；</div>\n<div class=\"ace-line ace-line old-record-id-FZ9zf3nCmdFmGacbcVuccttZnkd\" style=\"text-align: left;\">4. 回正舵、调整帆，恢复正常航行。</div>\n<h3 class=\"heading-3 ace-line old-record-id-S7GPfZoXndElNMc4qW4cYJPunWd\" style=\"text-align: left;\">4.4 舵柄操作核心定律</h3>\n<div class=\"ace-line ace-line old-record-id-TwrifzSnpd0iuvcnU4JcOPyfn4g\" style=\"text-align: left;\"><strong>推舵向风，拉舵离风</strong></div>\n<div class=\"ace-line ace-line old-record-id-DnrtffxtqdJQ8tcuT3gcOodWnHe\" style=\"text-align: left;\">舵柄推向左侧 &rarr; 船头右转</div>\n<div class=\"ace-line ace-line old-record-id-FvspfC7MHdWQ59cefUVcxyoin9e\" style=\"text-align: left;\">舵柄推向右侧 &rarr; 船头左转</div>\n<h2 class=\"heading-2 ace-line old-record-id-MN1pfrydAdoXrdcavDgcQwM4nEd\" style=\"text-align: left;\">第5章 RYA五大航行核心原理</h2>\n<div class=\"ace-line ace-line old-record-id-QtMyf48cedgdXMcjREWcR7KMnEb\" style=\"text-align: left;\">五大要素决定船速、稳定度、航行效率，所有高级操作全部基于此。</div>\n<h3 class=\"heading-3 ace-line old-record-id-Ol3bfmxFPd3nEFcUvaPcqXPInnh\" style=\"text-align: left;\">5.1 帆形调整 Sail Setting</h3>\n<div class=\"ace-line ace-line old-record-id-X7eUfF2kudQXnkcW4qwcNzYhnEc\" style=\"text-align: left;\">体感风越靠前，帆收越紧；体感风越靠后，帆放越开。</div>\n<div class=\"ace-line ace-line old-record-id-KZMlf229Kd66WicdQtwcBOoFnYb\" style=\"text-align: left;\">帆边飘带平行顺滑为最佳攻角。</div>\n<h3 class=\"heading-3 ace-line old-record-id-FpWNf85aEdAuJfcufHmcQl0Bnvh\" style=\"text-align: left;\">5.2 船体平衡 Balance</h3>\n<div class=\"ace-line ace-line old-record-id-GFUUf43R6dz0OKcYEQ6cWgJynte\" style=\"text-align: left;\">船体下风侧倾斜时，船员重心向上风侧移动。</div>\n<div class=\"ace-line ace-line old-record-id-PBBLf5MtydFsojcvxD7cIE4OnWe\" style=\"text-align: left;\">无倾斜时重心居中，保证船体直立航行，阻力最小。</div>\n<h3 class=\"heading-3 ace-line old-record-id-RxrNfm9nWdUQeScA4KqcEsCUnng\" style=\"text-align: left;\">5.3 船体配平 Trim</h3>\n<div class=\"ace-line ace-line old-record-id-ZxWff4OAqdweKacSbauciT5wnrg\" style=\"text-align: left;\">迎风航行：重心略靠前，防止船头上浮。</div>\n<div class=\"ace-line ace-line old-record-id-NsrLfAzs2dwqohch24ec2Tf0nEe\" style=\"text-align: left;\">顺风航行：重心略靠后，防止船头扎水。</div>\n<h3 class=\"heading-3 ace-line old-record-id-NnK0fKaFKdjVKYcroIKccBIEnPg\" style=\"text-align: left;\">5.4 稳向板控制 Centreboard</h3>\n<div class=\"ace-line ace-line old-record-id-ChIcfEM8Zd3a8oc0Pn1cI1vNnme\" style=\"text-align: left;\">迎风航行：稳向板全放，杜绝侧漂。</div>\n<div class=\"ace-line ace-line old-record-id-E8U5f4vHAdP638cPkRocACrunqd\" style=\"text-align: left;\">侧风航行：稳向板放3/4。</div>\n<div class=\"ace-line ace-line old-record-id-KpNAfNd0mdZzD5cyY60cCVA2nOb\" style=\"text-align: left;\">顺风航行：稳向板放1/2，减少阻力。</div>\n<h3 class=\"heading-3 ace-line old-record-id-KuN6f0Al8dLfcXc8y84cSnc8njf\" style=\"text-align: left;\">5.5 有效航向修正 CMG</h3>\n<div class=\"ace-line ace-line old-record-id-ZJ3YfDpTKdQgTrcWcJRcpDnbn6f\" style=\"text-align: left;\">根据风推力造成的侧漂，主动微调航向，保证航线笔直。</div>\n<h2 class=\"heading-2 ace-line old-record-id-Hk7cfjXONd2oiocql3Ncv9jUnlf\" style=\"text-align: left;\">第6章 标准迎风换舷 Tacking</h2>\n<div class=\"ace-line ace-line old-record-id-L35Gfw4uNdcY2GcpMhKc7Mg8n7e\" style=\"text-align: left;\"><strong>定义</strong>：船头穿过顶风禁止区，从一舷迎风切换至另一舷迎风。</div>\n<div class=\"ace-line ace-line old-record-id-PAukfmjrldLIjNcq022cjrbVnbs\" style=\"text-align: left;\"><strong>官方标准口令与步骤</strong></div>\n<div class=\"ace-line ace-line old-record-id-UTIjfxHumdiK0gc1OXLcikqCn0d\" style=\"text-align: left;\">1. 预备：&ldquo;准备换舷！&rdquo; 收紧前帆、小幅收主帆，降低船速。</div>\n<div class=\"ace-line ace-line old-record-id-A8EWfFxltdB0Uec22SuceM6UnCd\" style=\"text-align: left;\">2. 转向：平稳推舵，船头缓慢朝向顶风转动。</div>\n<div class=\"ace-line ace-line old-record-id-Ig7WfswbCdTE4ocCQkOcFXMSnue\" style=\"text-align: left;\">3. 过风：船头穿过禁止区，帆自动过桅。</div>\n<div class=\"ace-line ace-line old-record-id-JSbAf6VnWdJz78cC3CTcHxZ0nxh\" style=\"text-align: left;\">4. 换舷：船员快速换到新下风侧。</div>\n<div class=\"ace-line ace-line old-record-id-Q7wvfLHuDdIAXocNSZscSnOAnve\" style=\"text-align: left;\">5. 复位：摆正舵柄、收紧帆形、恢复稳定航行。</div>\n<div class=\"ace-line ace-line old-record-id-Pfb2fYkvsdDBWBcCQe9ceIGentc\" style=\"text-align: left;\"><strong>合格标准</strong>：无停滞、无大幅度甩船、航线连贯。</div>\n<h2 class=\"heading-2 ace-line old-record-id-U037ftCs9ddbjyc6MFIc1AMJnzg\" style=\"text-align: left;\">第7章 标准顺风换舷 Gybing</h2>\n<div class=\"ace-line ace-line old-record-id-QJN9fBhJrdgqo5cnY1DcOrUTnIf\" style=\"text-align: left;\"><strong>定义</strong>：船尾穿过风向，顺风状态下切换左右舷受风。</div>\n<div class=\"ace-line ace-line old-record-id-H5pwf1FRJd7lEBcGeWAcvorrnKd\" style=\"text-align: left;\"><strong>安全前提</strong>：必须提前减速，禁止高速顺风换舷。</div>\n<div class=\"ace-line ace-line old-record-id-Xdlafn6vmd17vQcITx8c8gybnde\" style=\"text-align: left;\"><strong>标准操作步骤</strong></div>\n<div class=\"ace-line ace-line old-record-id-Do4vfww2DdIxW3cD81ccADIJnGf\" style=\"text-align: left;\">1. 预备：&ldquo;准备顺风换舷！&rdquo; 大幅收主帆，减小摆动幅度。</div>\n<div class=\"ace-line ace-line old-record-id-WMW1fcRxZdc32CcM9t1cIaqsnue\" style=\"text-align: left;\">2. 控帆：手紧握主帆缭绳，防止帆横扫。</div>\n<div class=\"ace-line ace-line old-record-id-DGDtf9OyDdjPOcch4QlcrpoUneg\" style=\"text-align: left;\">3. 转舵：缓慢、匀速转向，让船尾穿过风向。</div>\n<div class=\"ace-line ace-line old-record-id-VlZNfmvk5dM3tlcd75rcDYwMnIb\" style=\"text-align: left;\">4. 过帆：主帆平稳切换至另一侧。</div>\n<div class=\"ace-line ace-line old-record-id-VQfMfksRLdSGUXcMTJIc4mrLnpy\" style=\"text-align: left;\">5. 复位：调整重心、调整帆形、稳定航向。</div>\n<div class=\"ace-line ace-line old-record-id-GCTIfrD1wdbGUlc8yXncMlKMnVb\" style=\"text-align: left;\"><strong>禁止动作</strong>：猛打舵、全速换舷、无人控帆换舷。</div>\n<div class=\"ace-line ace-line old-record-id-GCTIfrD1wdbGUlc8yXncMlKMnVb\" style=\"text-align: left;\"><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"http://localhost:3000/uploads/posts/post-1778922007455-564230346.png\" alt=\"\" width=\"296\" height=\"399\" /></div>\n<h2 class=\"heading-2 ace-line old-record-id-K6Trf0x0ld4KAScoA95c1wIAnQ2\" style=\"text-align: left;\">第8章 翻船扶正与自救</h2>\n<h3 class=\"heading-3 ace-line old-record-id-LMSofabNzdWaiUcGn2qc1dxTndh\" style=\"text-align: left;\">8.1 翻船原因标准分析</h3>\n<div class=\"ace-line ace-line old-record-id-Vr2UfaUYWdhP3vcorZkcvR03nrh\" style=\"text-align: left;\">大风满帆 + 重心偏移 + 大幅打舵 = 侧翻</div>\n<div class=\"ace-line ace-line old-record-id-VZ3Qf3BNQdQdjEcBEZocPgAcnzh\" style=\"text-align: left;\">顺风高速 + 失控换舷 = 倒扣</div>\n<h3 class=\"heading-3 ace-line old-record-id-DMbxf3S4ed5xUAcevCjcjsEonVg\" style=\"text-align: left;\">8.2 标准翻船扶正流程</h3>\n<div class=\"ace-line ace-line old-record-id-BURof1WXxdT048cGrM7czgM1ngb\" style=\"text-align: left;\">1. 快速游至船体上风侧；</div>\n<div class=\"ace-line ace-line old-record-id-VeVDfW2d3d9W6FcknYOciqN4nlc\" style=\"text-align: left;\">2. 抓住稳向板站立；</div>\n<div class=\"ace-line ace-line old-record-id-CyQBfFIKHdsT8Pc2qMkckiUandp\" style=\"text-align: left;\">3. 身体后仰利用体重下压稳向板；</div>\n<div class=\"ace-line ace-line old-record-id-XnoSfm5qMdJeLUciFHncFrA1nrb\" style=\"text-align: left;\">4. 船体翻转复位；</div>\n<div class=\"ace-line ace-line old-record-id-IUtZfn0L3dW13scbcNCchPYVnMZ\" style=\"text-align: left;\">5. 从船艉平稳登船；</div>\n<div class=\"ace-line ace-line old-record-id-DKHFfhEPpdpCJccnhdoccrpnn5b\" style=\"text-align: left;\">6. 排水、重新起航。</div>\n<div class=\"ace-line ace-line old-record-id-DKHFfhEPpdpCJccnhdoccrpnn5b\" style=\"text-align: left;\"><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"http://localhost:3000/uploads/posts/post-1778922216645-230458489.jpg\" alt=\"\" width=\"148\" height=\"296\" /></div>\n<h2 class=\"heading-2 ace-line old-record-id-P4zvfW5Swdon2ccc6aKcgoZ7nad\" style=\"text-align: left;\">第9章 码头靠泊与离岸</h2>\n<h3 class=\"heading-3 ace-line old-record-id-BtQwfvzWZdoBl6cXdUNcKUa5nXf\" style=\"text-align: left;\">9.1 迎风靠泊标准流程</h3>\n<div class=\"ace-line ace-line old-record-id-KYD7fJsGWd5yinc7baHcSVx4nQd\" style=\"text-align: left;\">1. 远距离收帆减速，惯性滑行；</div>\n<div class=\"ace-line ace-line old-record-id-Ej5Sfxg0udefZgcLrxXc6WNXnde\" style=\"text-align: left;\">2. 船头对准迎风方向；</div>\n<div class=\"ace-line ace-line old-record-id-UwzGf7O6tdhPwpcSyrgc6t40nEc\" style=\"text-align: left;\">3. 5米内零帆滑行；</div>\n<div class=\"ace-line ace-line old-record-id-J8offSzRJdDdUOcjHY8cEyXAnZc\" style=\"text-align: left;\">4. 轻柔触岸，无撞击；</div>\n<div class=\"ace-line ace-line old-record-id-Hge1ftaIYdWiumc46lecRfVenFc\" style=\"text-align: left;\">5. 先船头缆、后船尾缆固定。</div>\n<h3 class=\"heading-3 ace-line old-record-id-XDcHfKV1Zd2T3gcAlmxcPH4Jnhf\" style=\"text-align: left;\">9.2 无风倒退操控</h3>\n<div class=\"ace-line ace-line old-record-id-SXSmffrXxddScLclSDgcmGronDe\" style=\"text-align: left;\">舵柄反向推拉，配合船体重心微调，实现精准倒车对位。</div>\n<h2 class=\"heading-2 ace-line old-record-id-JqByfJuq2d8RLdclWJ3cHA1onTd\" style=\"text-align: left;\">第10章 精细化调帆与风感优化</h2>\n<div class=\"ace-line ace-line old-record-id-ZJzSf0zD7dBjOFcuz4Uc80rdnIc\" style=\"text-align: left;\">通过帆面飘带判断最佳攻角：</div>\n<div class=\"ace-line ace-line old-record-id-GImufP5rrd2hsxcvUMccLVtMndc\" style=\"text-align: left;\">上风飘带抖动 = 帆太开，需要收紧</div>\n<div class=\"ace-line ace-line old-record-id-Mrv0fBBPGdOIp0csoEGcCvwJnve\" style=\"text-align: left;\">下风飘带贴死 = 帆太紧，需要放出</div>\n<div class=\"ace-line ace-line old-record-id-B6kwfE91JdLq3TcS74zcOygDnte\" style=\"text-align: left;\">两侧飘带平行顺滑 = 最佳动力姿态</div>\n<h2 class=\"heading-2 ace-line old-record-id-KHRffqFgEdgba9c2pEtc48GDncc\" style=\"text-align: left;\">第11章 标准人员落水救援</h2>\n<div class=\"ace-line ace-line old-record-id-E3zIfkNr1dwmrscvxtHcfrdonPh\" style=\"text-align: left;\"><strong>标准口诀：停、观、绕、靠、救</strong></div>\n<div class=\"ace-line ace-line old-record-id-H2ndfVrIAd9OMFcsv0bcpFVTnPc\" style=\"text-align: left;\">1. 立即收紧所有帆，停船；</div>\n<div class=\"ace-line ace-line old-record-id-SQWrf4xasdp6M1cBqiocPzapnpb\" style=\"text-align: left;\">2. 保持视线不离开落水人员；</div>\n<div class=\"ace-line ace-line old-record-id-ByBJfnE5UdYfqncECmccI8zHnBd\" style=\"text-align: left;\">3. 上风绕行一圈；</div>\n<div class=\"ace-line ace-line old-record-id-GyRqfQjfTdq4xLcUIFscpINLnnf\" style=\"text-align: left;\">4. 下风侧平稳贴近落水者；</div>\n<div class=\"ace-line ace-line old-record-id-XvQqfqwnhdcyujcZ5LicsJktnKg\" style=\"text-align: left;\">5. 船艉靠近、低速施救，禁止船头撞击。</div>\n<h2 class=\"heading-2 ace-line old-record-id-XKT8fMBdQdnNGRcG3Vrc29EMnff\" style=\"text-align: left;\">第12章 锚泊作业标准流程</h2>\n<div class=\"ace-line ace-line old-record-id-T0XhfnSSAdDGwgcq0Pocnv3onte\" style=\"text-align: left;\"><strong>抛锚步骤</strong></div>\n<div class=\"ace-line ace-line old-record-id-TqA6flSG7dMdWJcLlH3cLoC4nrA\" style=\"text-align: left;\">1. 迎风停船、完全滞航；</div>\n<div class=\"ace-line ace-line old-record-id-A5AnfFET6dB5Y6ccAHhcXi5rnoZ\" style=\"text-align: left;\">2. 确认锚链无缠绕；</div>\n<div class=\"ace-line ace-line old-record-id-SSCNftYWvdvNOScX8NycJxhcnjd\" style=\"text-align: left;\">3. 缓慢下放锚具；</div>\n<div class=\"ace-line ace-line old-record-id-DfwrfQiOgdoeTVczlfNcbVf3n2g\" style=\"text-align: left;\">4. 放出3倍水深锚链；</div>\n<div class=\"ace-line ace-line old-record-id-QppLfnMrSdb4uncy2JYc7xtDnUe\" style=\"text-align: left;\">5. 船体后移拉直锚链，固定缆绳。</div>\n<div class=\"ace-line ace-line old-record-id-UfmAfdz8ldKGKKc3oqdcJ0Zcnjb\" style=\"text-align: left;\"><strong>起锚步骤</strong></div>\n<div class=\"ace-line ace-line old-record-id-DqzMfJr9pddCbtcJTz3cJNK5nIe\" style=\"text-align: left;\">1. 船头对准锚点；</div>\n<div class=\"ace-line ace-line old-record-id-R39cfZQuad5BrgcsmYrcJOd4nkb\" style=\"text-align: left;\">2. 收链至锚垂直；</div>\n<div class=\"ace-line ace-line old-record-id-NO0KfzomidrY2Kc2quecTPiCntg\" style=\"text-align: left;\">3. 拔锚、固定、清理锚链。</div>\n<h2 class=\"heading-2 ace-line old-record-id-UnmAfkbb7dCOVYcOsP7cUifinid\" style=\"text-align: left;\">第13章 潮汐、水流与航行规划</h2>\n<div class=\"ace-line ace-line old-record-id-UqzDfl9AwdTssxcxdzwceV4CnId\" style=\"text-align: left;\"><strong>涨潮</strong>：水位上升，近岸水域变深，搁浅风险降低。</div>\n<div class=\"ace-line ace-line old-record-id-LKNwf9EXKdjLEPc2oEcccaIgnyg\" style=\"text-align: left;\"><strong>落潮</strong>：水位下降，暗礁、浅滩裸露，必须远离岸边。</div>\n<div class=\"ace-line ace-line old-record-id-M9BzfQDGedXAencuYDCcEGRLnYf\" style=\"text-align: left;\"><strong>流压修正</strong>：水流会横向推船，必须提前向水流方向修正航向。</div>\n<h2 class=\"heading-2 ace-line old-record-id-Kc2NfF4qbd19r2cv2dPcZvfbnTh\" style=\"text-align: left;\">第14章 国际海上避碰规则 IRPCS</h2>\n<div class=\"ace-line ace-line old-record-id-Pb0WfB151d6GOPcWjXycpYR2nNd\" style=\"text-align: left;\">1. 右舷受风船优先于左舷受风船。</div>\n<div class=\"ace-line ace-line old-record-id-AjJwfmIvFdpYR9cdgcLcJsT3nad\" style=\"text-align: left;\">2. 迎风船优先于顺风船。</div>\n<div class=\"ace-line ace-line old-record-id-SSH9fXPF0dG7Ywcomc4cV2AVn8b\" style=\"text-align: left;\">3. 追越船必须避让被追越船。</div>\n<div class=\"ace-line ace-line old-record-id-BZqefXD35d2X5Nc3AlscKjdEnod\" style=\"text-align: left;\">4. 机动船避让帆船（特殊受限船只除外）。</div>\n<h2 class=\"heading-2 ace-line old-record-id-KevPfHQM8dJvrDcTZruczR4Tn7g\" style=\"text-align: left;\">Level1 考核通过标准</h2>\n<div class=\"ace-line ace-line old-record-id-AeCLf6wR2dfTRWc0sgqcWMzmnEe\" style=\"text-align: left;\">可识别船体、判风向、基础启停、直行控速、卡风脱困、基础绳结、安全靠岸。</div>\n<h2 class=\"heading-2 ace-line old-record-id-PqaxfcWAgd0rc7cbNa9cS7kgn8g\" style=\"text-align: left;\">Level2 考核通过标准</h2>\n<div class=\"ace-line ace-line old-record-id-PiGff0uerdq68Mc1ZXmc4VjHnEh\" style=\"text-align: left;\">熟练五大航行要素、全风向航行、标准双换舷、翻船自救、人员救援、独立靠泊离岸、掌握避碰规则。</div>\n<h2 class=\"heading-2 ace-line old-record-id-EU47fxR9QdNC23cYXDocllulnqd\" style=\"text-align: left;\">Level3 考核通过标准</h2>\n<div class=\"ace-line ace-line old-record-id-JJzVf96DedwPqXckN5qc6kPNnYr\" style=\"text-align: left;\">精细化调帆、风浪适配操控、标准化落水救援、锚泊作业、潮汐导航、风险预判、自主航行决策。</div>\n</div>",
+      "coverImage": "/uploads/posts/post-1778921159816-214293055.jpg",
+      "author": "管理员",
+      "category": "新闻",
+      "tags": [],
+      "status": "published",
+      "featured": true,
+      "publishedAt": "2026-05-16T08:31:54.487Z",
+      "createdAt": "2026-05-16T08:31:54.487Z",
+      "updatedAt": "2026-05-16T10:13:37.695Z",
+      "viewCount": 20,
+      "heroImage": "/uploads/posts/post-1778922465394-273244135.png",
+      "order": 0
+    },
+    {
+      "id": 3,
+      "title": "零基础看懂帆船比赛（场地赛）",
+      "slug": "post-3",
+      "excerpt": "如何看懂一场帆船比赛？",
+      "content": "<p>&nbsp;</p>\n<div data-page-id=\"BycWdJ0nNoRZY7xKiSAcZygwnQh\" data-lark-html-role=\"root\" data-docx-has-block-data=\"false\">\n<h1 class=\"heading-1 ace-line old-record-id-KnXYfLqvbd0cbAcJiJhc0oQrn3f\" style=\"text-align: left;\">第一章 先搞懂：帆船比赛的核心逻辑</h1>\n<h2 class=\"heading-2 ace-line old-record-id-IbSpfNTyndozzScW0pGcUsX3n3d\" style=\"text-align: left;\">1.1 帆船比赛&ne;比谁跑得快</h2>\n<div class=\"ace-line ace-line old-record-id-Ij0qf2e9idDODxcKTcfcXMyFnQf\" style=\"text-align: left;\">普通人最大误区：帆船顺风冲刺拼速度。</div>\n<div class=\"ace-line ace-line old-record-id-BqEmfXM7Pdu23kcMD8jcxFVbnkc\" style=\"text-align: left;\"><strong>真实核心</strong>：帆船比赛 <strong>80% 比路线选择 + 15% 比规则博弈 + 5% 比极速</strong>。</div>\n<div class=\"ace-line ace-line old-record-id-MzxEfRPZtdDeercyl5AclD8snwb\" style=\"text-align: left;\">很多船看着在后面，其实路线更优，一圈之后直接反超；很多船看着跑得快，违规直接被罚掉成绩。</div>\n<h2 class=\"heading-2 ace-line old-record-id-EDBofDfCddJNvpcmEJucVuDpnec\" style=\"text-align: left;\">1.2 帆船永远不能正对风直走</h2>\n<div class=\"ace-line ace-line old-record-id-Di5OfMcMldLaOncwqLlczBvNnRc\" style=\"text-align: left;\">记住这条万能底层逻辑，你就能看懂所有航线：</div>\n<div class=\"ace-line ace-line old-record-id-CJeVfgrm0d20BvclJLScose1nwo\" style=\"text-align: left;\"><strong>正前方顶风=死区（No Go Zone）</strong>，船会停、不走、抖动、失速。</div>\n<div class=\"ace-line ace-line old-record-id-JLTAfISUHdranicU6tUcWt3Wnbb\" style=\"text-align: left;\">想要前往迎风终点，帆船必须走<strong>之字形折返（抢风航行）</strong>前进。</div>\n<div class=\"ace-line ace-line old-record-id-Pte1fVcKUdNVI8cAVqvc0zngn5g\" style=\"text-align: left;\"><strong>看懂比赛的关键：谁的之字形路线更直、更少偏航、更少绕路，谁就领先。</strong></div>\n<h2 class=\"heading-2 ace-line old-record-id-Pzdrfbq8LdfYVTcJQXXcMGlEnYf\" style=\"text-align: left;\">1.3 帆船比赛胜负定义</h2>\n<div class=\"ace-line ace-line old-record-id-MrcsfiBlDdvsp1cujL9ccIC3nid\" style=\"text-align: left;\">所有常规帆船赛统一规则：<strong>绕完规定浮标航线，最先冲过终点线获胜</strong>。</div>\n<div class=\"ace-line ace-line old-record-id-MH8ffGz4bdhd8tc3fHzcw64GnFd\" style=\"text-align: left;\">不看瞬间速度，看<strong>整场航线的平均效率+规则合规</strong>。</div>\n<h1 class=\"heading-1 ace-line old-record-id-WaBAfLtRXdm9FhcqtkfcwOH8nqa\" style=\"text-align: left;\">第二章 观赛必认：比赛场地与赛道结构</h1>\n<h2 class=\"heading-2 ace-line old-record-id-Dqb6fIs5odOGECcaKi2cp0tBnqf\" style=\"text-align: left;\">2.1 赛场基础元素</h2>\n<div class=\"ace-line ace-line old-record-id-Mc24frCovdFH6Hca3mUciNjcn3f\" style=\"text-align: left;\">帆船比赛没有固定跑道，是由<strong>浮标 + 起终点虚拟线</strong>组成的封闭赛场。</div>\n<ul class=\"list-bullet1\">\n<li class=\"ace-line ace-line old-record-id-A2mofWVqBdwtQ2cGCRQcaShCnGc\" style=\"text-align: left;\" data-list=\"bullet\">\n<div><strong>起航线</strong>：起点船旗杆 &harr; 侧方标记浮标的虚拟直线</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-WpWvfMPa6dCgtPcFHTAcdkZXnCh\" style=\"text-align: left;\" data-list=\"bullet\">\n<div><strong>终点线</strong>：终点旗杆 &harr; 终点浮标的虚拟直线</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-RWOOf1FYldGfoicttnCcVKH6nYb\" style=\"text-align: left;\" data-list=\"bullet\">\n<div><strong>迎风标（上风标）</strong>：最靠近风来向的核心浮标，全场最难跑、博弈最激烈</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-ZYOsfD3yYdDaXEcPjJMcVcyXn1g\" style=\"text-align: left;\" data-list=\"bullet\">\n<div><strong>顺风标（下风标）</strong>：靠近观众/岸边的浮标，冲刺、换舷集中区域</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-OUWIfBY6Sd2eODclUBFcOqJengf\" style=\"text-align: left;\" data-list=\"bullet\">\n<div><strong>赛道边界</strong>：船只必须在标记范围内航行，越界直接判罚</div>\n</li>\n</ul>\n<h2 class=\"heading-2 ace-line old-record-id-FMADfFEXKdaUHgcrF9ccP8R1npW\" style=\"text-align: left;\">2.2 最主流赛道：迎风-顺风折返赛道（Windward-Leeward）</h2>\n<div class=\"ace-line ace-line old-record-id-KWHSfEGtUdlX2ccG0Rgcrsb5n4L\" style=\"text-align: left;\">奥运、职业联赛、业余比赛<strong>90%都是这条赛道</strong>，结构极简：</div>\n<div class=\"ace-line ace-line old-record-id-UZUGfWtvAdGUUdcM5QscGTuVnfc\" style=\"text-align: left;\"><strong>起航 &rarr; 之字形跑向迎风标（顶风最难段） &rarr; 绕标掉头 &rarr; 顺风冲刺回下风标 &rarr; 重复圈数 &rarr; 终点冲线</strong></div>\n<div class=\"ace-line ace-line old-record-id-U51HfebvXd1F5tcY89YcF6R8nic\" style=\"text-align: left;\"><strong>观赛重点</strong>：</div>\n<div class=\"ace-line ace-line old-record-id-ItdJfoQr0diTTGcFLpocZdVXnqf\" style=\"text-align: left;\">真正拉开差距的不是顺风冲刺，而是<strong>迎风段的路线选择</strong>。</div>\n<div class=\"ace-line ace-line old-record-id-FzIMfYdYid0TnEcHKE3cCMrinIf\" style=\"text-align: left;\">顺风所有人都快；迎风谁更少绕路、谁抓对风，谁就能拉开巨大优势。</div>\n<div class=\"ace-line ace-line old-record-id-FzIMfYdYid0TnEcHKE3cCMrinIf\" style=\"text-align: left;\"><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"http://localhost:3000/uploads/posts/post-1778923011114-556417846.png\" alt=\"\" width=\"474\" height=\"325\" /></div>\n<h1 class=\"heading-1 ace-line old-record-id-DaiFfj77kdJgGhcnDAocFOzFnwd\" style=\"text-align: left;\">第三章 零基础秒懂：帆船左右舷与航行优先权</h1>\n<div class=\"ace-line ace-line old-record-id-Cye1fAiS2dI5MlcOq92cPNWnnub\" style=\"text-align: left;\">看懂帆船比赛冲突、碰撞、避让、判罚，只需要掌握<strong>三条黄金规则</strong>（国际通用竞赛规则）。</div>\n<h2 class=\"heading-2 ace-line old-record-id-QlwWfSKr4dWbPScbDc2cCswbnXh\" style=\"text-align: left;\">3.1 什么是左舷/右舷受风（最简判断）</h2>\n<div class=\"ace-line ace-line old-record-id-M95cf7q3fdEGtxc6iDEcZOgFnhh\" style=\"text-align: left;\"><strong>右舷受风（Starboard）</strong>：风从船的右侧吹来，船帆在左侧。</div>\n<div class=\"ace-line ace-line old-record-id-PncJfrDuVd3nobckNyMcCkDPnVb\" style=\"text-align: left;\"><strong>左舷受风（Port）</strong>：风从船的左侧吹来，船帆在右侧。</div>\n<div class=\"ace-line ace-line old-record-id-OhGufhklIdLDLGcc63VcO8dbnmc\" style=\"text-align: left;\">无需精准辨风，看帆即可：<strong>帆在哪一侧，另一侧就是受风侧</strong>。</div>\n<h2 class=\"heading-2 ace-line old-record-id-I0gqfbHiLdzGLSciFcUc4OTynBb\" style=\"text-align: left;\">3.2 三大观赛黄金让路规则（100%通用）</h2>\n<div class=\"ace-line ace-line old-record-id-HLn9fnWe0dXzpPcNkQtcZBHJnIq\" style=\"text-align: left;\"><strong>规则1：左让右（最重要、90%冲突都靠这条）</strong></div>\n<div class=\"ace-line ace-line old-record-id-OS75f9dttdqmPFcQXRfc9vy6nCH\" style=\"text-align: left;\">两船对向相遇、即将交叉：<strong>左舷船必须避让右舷船</strong>。右舷船拥有绝对通行权。</div>\n<div class=\"ace-line ace-line old-record-id-EIdPfEHzHdC8pYcFQh3cQdmhnxf\" style=\"text-align: left;\"><strong>规则2：上让下（同方向必看）</strong></div>\n<div class=\"ace-line ace-line old-record-id-LAn2fUgukdsd2ucVUofcTrHFnmg\" style=\"text-align: left;\">两船同方向、同受风侧：<strong>上风船（靠风更近的船）必须避让下风船</strong>。</div>\n<div class=\"ace-line ace-line old-record-id-QLBGfNX9Sd8SDncp4tScp2Qwngh\" style=\"text-align: left;\">通俗理解：下风船是&ldquo;快车道&rdquo;，上风船不能压下来抢路线。</div>\n<div class=\"ace-line ace-line old-record-id-Wrqlf6REKdwt9icayVRcVhlxnRH\" style=\"text-align: left;\"><strong>规则3：后让前（超车必看）</strong></div>\n<div class=\"ace-line ace-line old-record-id-TVCCfE8pXdNbs7c3OkrcZXwfnbh\" style=\"text-align: left;\">后方超车的船，全程全责避让前方正常航行的船，禁止贴身强行超车、挤压航线。</div>\n<h2 class=\"heading-2 ace-line old-record-id-CfAdfuHefdhLxRcQdgicY5XOnPe\" style=\"text-align: left;\">3.3 绕标专属规则（最容易犯规的环节）</h2>\n<div class=\"ace-line ace-line old-record-id-T77vf180Kdw43EcOzRNccneon8f\" style=\"text-align: left;\">当船只距离浮标<strong>4倍船长范围内</strong>：</div>\n<div class=\"ace-line ace-line old-record-id-FIEefgeFBdE4SmcLkmXcK9PUnrb\" style=\"text-align: left;\">已经重叠靠近浮标的船，拥有<strong>绕标优先权</strong>，其他船必须让出足够绕行空间，不能挤标、堵标、切内线。</div>\n<h1 class=\"heading-1 ace-line old-record-id-BrmEfvO42dos0LcpIASckkwvnBh\" style=\"text-align: left;\">第四章 看懂比赛开局：起航环节</h1>\n<div class=\"ace-line ace-line old-record-id-D4gff2ivZdrerVcPojEcuKh5nYf\" style=\"text-align: left;\">帆船比赛<strong>输赢一半定在起航</strong>，零基础观众只需看懂倒计时和抢跑。</div>\n<h2 class=\"heading-2 ace-line old-record-id-JVmRf87FRdEnU0cldGQcSDakn9c\" style=\"text-align: left;\">4.1 标准5分钟起航倒计时体系</h2>\n<ul class=\"list-bullet1\">\n<li class=\"ace-line ace-line old-record-id-IG54fHxlQdVFfKcydpicNPXBnwe\" style=\"text-align: left;\" data-list=\"bullet\">\n<div><strong>赛前5分钟</strong>：级别旗升起，比赛进入准备阶段，船只进入候航区</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-IZJIfgI4oddoVhc6s1McEbVXnqd\" style=\"text-align: left;\" data-list=\"bullet\">\n<div><strong>赛前4分钟</strong>：准备旗升起，全员开始卡位、抢有利位置</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-HPj5fLYs5dXHpYc75P6cznkpneh\" style=\"text-align: left;\" data-list=\"bullet\">\n<div><strong>赛前1分钟</strong>：准备旗降下，最后卡位，禁止大幅机动</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-T60QftPo9dBkwKcLeP5ci6nCnef\" style=\"text-align: left;\" data-list=\"bullet\">\n<div><strong>0秒正式起航</strong>：级别旗降下，鸣长响，比赛正式开始</div>\n</li>\n</ul>\n<h2 class=\"heading-2 ace-line old-record-id-WMuDf0lzWd6RpXcboCrcxoWSnUg\" style=\"text-align: left;\">4.2 什么是抢跑（OCS）</h2>\n<div class=\"ace-line ace-line old-record-id-IVGMfmtondSpnacmr3acDmXRnrh\" style=\"text-align: left;\">帆船比赛没有统一固定抢跑判罚，不同赛事采用<strong>三种主流起航判罚规则</strong>，也是观众看不懂判罚的核心原因，以下为全球通用、奥运及职业赛事标配的完整判罚体系：</div>\n<div class=\"ace-line ace-line old-record-id-K5kAfrDbodXTjEcWCF0c92nWnwh\" style=\"text-align: left;\"><strong>一、常规个人召回规则（Individual Recall，最常用、奥运/业余赛主流）</strong></div>\n<div class=\"ace-line ace-line old-record-id-AhlIfSSY2dngaNcdWaOcPSKjnSh\" style=\"text-align: left;\">适用场景：绝大多数大众帆船赛、青少年赛、普通职业分站赛。</div>\n<div class=\"ace-line ace-line old-record-id-IzcOfkYsXd6GGAcgi1gcFHVAnYn\" style=\"text-align: left;\">判罚规则：单船或少量船只抢跑时，竞赛委员会升起召回旗、鸣响音响信号，违规船只必须<strong>主动返航重航</strong>，在所有合规起航船只起航完成后，重新越过起航线参赛。</div>\n<div class=\"ace-line ace-line old-record-id-PbCXf8K9VdEY4Tc78picylCPnvd\" style=\"text-align: left;\">未执行处罚后果：未主动返航重航的船只，赛后直接被判<strong>OCS（抢跑未返航）</strong>，单轮成绩无效。</div>\n<div class=\"ace-line ace-line old-record-id-SOU7fNZATdMp3acPWeScYMxlnPb\" style=\"text-align: left;\"><strong>二、全员集体召回规则（General Recall）</strong></div>\n<div class=\"ace-line ace-line old-record-id-P7Mef9mrZdy8VHcB6POcPZv0nee\" style=\"text-align: left;\">适用场景：多船集体抢跑、开局混乱、无法精准判定违规船只的情况。</div>\n<div class=\"ace-line ace-line old-record-id-AYzqf3qPPdwtbMclCMxcKKZinPg\" style=\"text-align: left;\">判罚规则：裁判升起集体召回旗、连续鸣响信号，本轮起航直接作废，所有船只立即退回等候区，重新进行倒计时起航。本轮无船只被判罚，仅重置比赛。</div>\n<div class=\"ace-line ace-line old-record-id-FWpEfCOSZdJXC2cqrmRcagyzn2f\" style=\"text-align: left;\">触发条件：抢跑船只过多、航线拥堵、无法精准识别违规个体，为保证比赛公平触发集体重赛。</div>\n<div class=\"ace-line ace-line old-record-id-T0gQf9LJwdiIeTckttsc6CZanae\" style=\"text-align: left;\"><strong>三、黑旗规则（Black Flag Rule，职业高压赛事/决赛标配）</strong></div>\n<div class=\"ace-line ace-line old-record-id-LAb4fAchedUClcccbSzccbfzn8e\" style=\"text-align: left;\">适用场景：奥运奖牌轮、职业联赛决赛、高积分关键轮次，杜绝恶意抢跑卡位。</div>\n<div class=\"ace-line ace-line old-record-id-X60qfpSTqd5iJwciLtXctpHPnUw\" style=\"text-align: left;\">判罚规则：开启黑旗模式后，<strong>任何抢跑船只无召回、无重赛机会</strong>。哪怕提前0.1秒越线，直接被判<strong>BFD（黑旗违规）</strong>，单轮直接取消成绩，无需赛后审理、不可申诉。</div>\n<div class=\"ace-line ace-line old-record-id-NoRQfUvomdiKA6cdi62cZEcvnIe\" style=\"text-align: left;\">核心特点：零容错，彻底杜绝选手赌抢跑、卡线战术，是高阶赛事最严格的起航规则。</div>\n<div class=\"ace-line ace-line old-record-id-UtzGfsh91dQKdUckCYNc3BDZnHg\" style=\"text-align: left;\"><strong>补充兜底判罚（全赛事通用）</strong></div>\n<div class=\"ace-line ace-line old-record-id-I5g9fFvrjdEYGWcWieRciKGtnPc\" style=\"text-align: left;\">起航信号发出后，超过赛事规定时限（常规4-7分钟）仍未越过起航线的船只，自动记为<strong>DNS（未起航）</strong>，单轮无成绩，无需裁判审理直接生效。</div>\n<h2 class=\"heading-2 ace-line old-record-id-Wif1fKABNdjJoScnR1fc10fDnVf\" style=\"text-align: left;\">4.3 高手起航的观赛看点</h2>\n<div class=\"ace-line ace-line old-record-id-OMEwffjAfdHvMMcjRKVcU5eKnSb\" style=\"text-align: left;\">职业选手起航不是拼冲线，是拼：</div>\n<ul class=\"list-bullet1\">\n<li class=\"ace-line ace-line old-record-id-TKGDf5hUhd5pmYcd28ycM99enEb\" style=\"text-align: left;\" data-list=\"bullet\">\n<div>精准卡时间：0秒压线冲出，不早不晚</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-IOI8fZECRd5ZeicWiI7cWyoCnNe\" style=\"text-align: left;\" data-list=\"bullet\">\n<div>卡上风位：开局占据最优受风路线，压制旁边对手</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-XH48fnlCCdSneicgB6yc8qGznRf\" style=\"text-align: left;\" data-list=\"bullet\">\n<div>防被包夹：避免开局被多船包围、路线锁死</div>\n</li>\n</ul>\n<h1 class=\"heading-1 ace-line old-record-id-UgVwffNUqdCJYwcHMxucJdurnlb\" style=\"text-align: left;\">第五章 看懂全程航线：为什么选手要不停左右摆头、换方向</h1>\n<h2 class=\"heading-2 ace-line old-record-id-TryDfWFZNdjTFWc2Eu1cIX3Xndc\" style=\"text-align: left;\">5.1 迎风段（去浮标）：全场最难、最分胜负</h2>\n<div class=\"ace-line ace-line old-record-id-DOIXf4cc5dqnpicXJLBcmzGunYb\" style=\"text-align: left;\">目标：冲向正对风的迎风浮标（无法直线走）。</div>\n<div class=\"ace-line ace-line old-record-id-VWXEf2ay7dwS3Jcdjl5cfy4inRh\" style=\"text-align: left;\">动作：持续左右之字形<strong>迎风换舷（Tack）</strong>。</div>\n<div class=\"ace-line ace-line old-record-id-HHJcf7ZDOdxEkXc1rUwcphz3ncc\" style=\"text-align: left;\"><strong>观赛看懂差距</strong>：</div>\n<ul class=\"list-bullet1\">\n<li class=\"ace-line ace-line old-record-id-UccqfIymzdDRqecihVQc3cQwngg\" style=\"text-align: left;\" data-list=\"bullet\">\n<div>新手船：频繁乱换舷、绕大弯、浪费距离</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-ZCPSfREhMd7aWDcHCqHcXo0pnoh\" style=\"text-align: left;\" data-list=\"bullet\">\n<div>高手船：换舷次数极少、航线笔直、精准抓阵风，每一段都最短距离逼近浮标</div>\n</li>\n</ul>\n<div class=\"ace-line ace-line old-record-id-MAe1fDO0CdGZcwc88Wdc9mPvnZg\" style=\"text-align: left;\"><strong>核心知识点</strong>：迎风段宁愿慢一点，也要走直；频繁换舷必输。</div>\n<h2 class=\"heading-2 ace-line old-record-id-ARjRflBcvdeOPecYEcOcmXhOnhh\" style=\"text-align: left;\">5.2 绕标瞬间：比赛最精彩的博弈点</h2>\n<div class=\"ace-line ace-line old-record-id-ST5bf5V13dn2WncYRmxcDKbwnLe\" style=\"text-align: left;\">绕标=重新洗牌，后进船只可瞬间反超。</div>\n<div class=\"ace-line ace-line old-record-id-ClbOfAdkldDFFWcBilJcUQrtnje\" style=\"text-align: left;\"><strong>看懂绕标战术</strong>：</div>\n<ul class=\"list-bullet1\">\n<li class=\"ace-line ace-line old-record-id-DxRmfGe9qdAYGtcUuMec2aRan4g\" style=\"text-align: left;\" data-list=\"bullet\">\n<div>领先船：减速卡位、封死内线，不让对手超车</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-GJbbfWmdkdaOwycnYANcLC5WngU\" style=\"text-align: left;\" data-list=\"bullet\">\n<div>落后船：抢外侧干净风、避开乱流，出标瞬间加速反超</div>\n</li>\n</ul>\n<div class=\"ace-line ace-line old-record-id-E2P4fkmzzdYLxUc4MJjchA5Mnpb\" style=\"text-align: left;\">犯规高发：挤标、压线、不给绕行空间、绕标路线过小。</div>\n<h2 class=\"heading-2 ace-line old-record-id-DIFoftvcpd0nzccuXGCc231lnnB\" style=\"text-align: left;\">5.3 顺风段（回终点）：观赏性最高</h2>\n<div class=\"ace-line ace-line old-record-id-JjlUfj5Widz48bc5FKvc3w5qneh\" style=\"text-align: left;\">风从船尾来，船速最快、帆面全开。</div>\n<div class=\"ace-line ace-line old-record-id-PHCJfyJUzd3Q4zc9GbSc9N2TnMM\" style=\"text-align: left;\">动作：左右<strong>顺风换舷（Gybe）</strong>调整最优路线。</div>\n<div class=\"ace-line ace-line old-record-id-Qkl5fyozadoXC1cCDiZcsDrrn7f\" style=\"text-align: left;\"><strong>观赛看点</strong>：顺风比的不是极速，是<strong>谁更稳、谁不乱换舷、谁抓得住阵风</strong>。顺风失误极易翻车、甩帆、降速。</div>\n<h1 class=\"heading-1 ace-line old-record-id-Guowf37E2dwDw7cpECCchij4nYf\" style=\"text-align: left;\">第六章 看懂犯规与判罚</h1>\n<h2 class=\"heading-2 ace-line old-record-id-WXiFf7oHfdSNVxcywHhcAJ6pnMf\" style=\"text-align: left;\">6.1 帆船比赛最独特的自罚机制</h2>\n<div class=\"ace-line ace-line old-record-id-HLaEfPBledwSbqcfKVkce0Kpnab\" style=\"text-align: left;\">帆船比赛没有裁判即时吹停，<strong>选手自己判断犯规、自己主动受罚</strong>。</div>\n<div class=\"ace-line ace-line old-record-id-B3hlfkDG9dU6lEcy4JsczfTUnUg\" style=\"text-align: left;\">犯规后必须立刻执行<strong>解脱惩罚</strong>，否则赛后直接取消成绩。</div>\n<h2 class=\"heading-2 ace-line old-record-id-MD5Ef1ud1dF8escwEzqcTpDZn4b\" style=\"text-align: left;\">6.2 两种最常见现场可见处罚动作</h2>\n<div class=\"ace-line ace-line old-record-id-X3W7f3qsGdzm0yca8Lfcb8MmnJe\" style=\"text-align: left;\"><strong>1. 720&deg;双旋解脱（严重犯规）</strong></div>\n<div class=\"ace-line ace-line old-record-id-N4cwfgv2Ndcon1cgTndcHNYsntf\" style=\"text-align: left;\">连续转两圈（720度）抵消犯规，观赛看到船原地转圈，就是在自罚。</div>\n<div class=\"ace-line ace-line old-record-id-RdqrffbGHdIipRcRyoScHds3n4f\" style=\"text-align: left;\"><strong>2. 360&deg;单旋解脱（轻微犯规）</strong></div>\n<div class=\"ace-line ace-line old-record-id-I5okf10INddKw2cElzgcKzPlnWc\" style=\"text-align: left;\">转一圈即可解脱，多用于轻微压线、轻微避让失误。</div>\n<h2 class=\"heading-2 ace-line old-record-id-POXjfGOF0daOj2c4zKachdNhnDN\" style=\"text-align: left;\">6.3 高频犯规场景</h2>\n<ul class=\"list-bullet1\">\n<li class=\"ace-line ace-line old-record-id-TBOsf1d4edm3fkc2CEOc9xgNnvg\" style=\"text-align: left;\" data-list=\"bullet\">\n<div>两船靠近不避让、强行切内线</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-LQujfKuwQd3yW7cGiupcWqRsnUb\" style=\"text-align: left;\" data-list=\"bullet\">\n<div>绕标挤压对手、封堵绕行空间</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-U96jft72kdhjlbc695icnu9FnZf\" style=\"text-align: left;\" data-list=\"bullet\">\n<div>起航抢跑、越线</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-Gxfsfvki8d6GpNc6lTHc4upOn3g\" style=\"text-align: left;\" data-list=\"bullet\">\n<div>换舷时干扰其他正常航行船只</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-HJHyfxedFdk2wdcYQ01cVdR6nqw\" style=\"text-align: left;\" data-list=\"bullet\">\n<div>驶入赛道边界外区域</div>\n</li>\n</ul>\n<h2 class=\"heading-2 ace-line old-record-id-UcS5fP41cdOo4mcDNS1cY1Janzc\" style=\"text-align: left;\">7.1 帆船赛不是单轮定胜负</h2>\n<div class=\"ace-line ace-line old-record-id-OOdkfFvLYdmCsHcqLdBcdRY4nSM\" style=\"text-align: left;\">奥运、职业赛事均为<strong>多轮积分赛</strong>（一般10-12轮预赛+奖牌轮决赛）。</div>\n<div class=\"ace-line ace-line old-record-id-C9OLfn6UpdcxvHcbBxZcvoBonFb\" style=\"text-align: left;\"><strong>规则</strong>：每轮排名对应积分，名次越靠前积分越低；最终<strong>总积分最低者夺冠</strong>。</div>\n<div class=\"ace-line ace-line old-record-id-TIO7fngkSdPE6PcPdRKcRJJUn3g\" style=\"text-align: left;\">通俗举例：第1名1分、第2名2分、第10名10分，累积最少最强。</div>\n<h2 class=\"heading-2 ace-line old-record-id-Sqx5ffcjZdM8t4cIe2oceSPznte\" style=\"text-align: left;\">7.2 去掉最差轮机制</h2>\n<div class=\"ace-line ace-line old-record-id-Vd1SfoEpEdNDoVcRsv5cI4Fynad\" style=\"text-align: left;\">多数赛事允许去掉1轮最差成绩（避免单次失误毁掉全场），保证整体稳定性。</div>\n<h2 class=\"heading-2 ace-line old-record-id-U3CIflAq5d93g4cA8bCcyetAncc\" style=\"text-align: left;\">7.3 奖牌轮决赛（决胜轮）</h2>\n<div class=\"ace-line ace-line old-record-id-NjzTfpE40dm6rlcN1E3cnFWyntf\" style=\"text-align: left;\">预赛积分前10/前6进入奖牌轮，<strong>奖牌轮积分翻倍</strong>，最后一轮直接定冠亚季军，翻盘概率极高。</div>\n<h1 class=\"heading-1 ace-line old-record-id-IG5JfrrqUdYECkcU8LIcIpZCngc\" style=\"text-align: left;\">第八章 观赛高阶：看懂高手与普通选手的差距</h1>\n<div class=\"ace-line ace-line old-record-id-N7scfUEBzd9ydCc4m5gcUgPonmb\" style=\"text-align: left;\">零基础观众可直接对照以下维度，快速识别场上强者：</div>\n<h2 class=\"heading-2 ace-line old-record-id-LSaUf3ywBdvRTOcypPlc8MmFnNe\" style=\"text-align: left;\">8.1 看风感</h2>\n<div class=\"ace-line ace-line old-record-id-Odv4fygatdHVNccFQ1PctH3hnqd\" style=\"text-align: left;\">高手船：永远走在<strong>阵风区域</strong>，别人慢它就快；</div>\n<div class=\"ace-line ace-line old-record-id-DVrufBWzedTCpFcnTmKcXVtxnmf\" style=\"text-align: left;\">普通船：跟风乱走，风乱船乱。</div>\n<h2 class=\"heading-2 ace-line old-record-id-GWlnfP8Tgd9PVncbpeDc4aeNnIc\" style=\"text-align: left;\">8.2 看换舷频率</h2>\n<div class=\"ace-line ace-line old-record-id-DdNAfRipDdi6Abcn4YccgnThnrd\" style=\"text-align: left;\">高手：极少换舷，每一次换舷都有明确战术目的（避乱风、抓新风、卡位）；</div>\n<div class=\"ace-line ace-line old-record-id-MaSyfz6DFdXPzKc2hrtcn5cenyh\" style=\"text-align: left;\">新手：频繁乱换，白白损失速度和距离。</div>\n<h2 class=\"heading-2 ace-line old-record-id-IjAifc075dgDqNc9KvHcLarDnnf\" style=\"text-align: left;\">8.3 看对抗</h2>\n<div class=\"ace-line ace-line old-record-id-RapFffKCXdfuqLcTA0LcZnhFnkd\" style=\"text-align: left;\">高手遇到对手贴身：精准卡位、封死路线、合规压制；</div>\n<div class=\"ace-line ace-line old-record-id-XZeGfFsdLd5VfNcb9jncMjKqntc\" style=\"text-align: left;\">普通选手：被对手带偏路线、被动避让、全程被动。</div>\n<h2 class=\"heading-2 ace-line old-record-id-PRZufzgXcdi4eMcY38Mcn4Grnsh\" style=\"text-align: left;\">8.4 看绕标</h2>\n<div class=\"ace-line ace-line old-record-id-MU6gfxHvYdTk8acYZRwcsfLanv9\" style=\"text-align: left;\">高手绕标：角度精准、速度不掉、出标瞬间立刻加速；</div>\n<div class=\"ace-line ace-line old-record-id-R6nbfCqdhdTtiEcCEk7cDfd4nmd\" style=\"text-align: left;\">普通选手绕标：减速严重、路线偏大、出标失速。</div>\n<h1 class=\"heading-1 ace-line old-record-id-H0YqfrVU3dAfObcx6ChcxAi7nze\" style=\"text-align: left;\">第九章 赛事常见专业缩写</h1>\n<ul class=\"list-bullet1\">\n<li class=\"ace-line ace-line old-record-id-K6wQfbKHjdbDEacTN7Oc35EFnTb\" style=\"text-align: left;\" data-list=\"bullet\">\n<div><strong>OCS</strong>：抢跑犯规</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-QvC4fuI2ld1rqQcTCetc7AuqnUg\" style=\"text-align: left;\" data-list=\"bullet\">\n<div><strong>DSQ</strong>：取消单轮成绩</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-Nbs7ficCWdXL9RcnmyhcvZD9nAh\" style=\"text-align: left;\" data-list=\"bullet\">\n<div><strong>DNF</strong>：未完赛（中途退赛）</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-EFWgfyLkKd504qc2fBycFNsvnVe\" style=\"text-align: left;\" data-list=\"bullet\">\n<div><strong>DNS</strong>：未起航</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-DsCafIiC6dChvIcxKotc8TllnBg\" style=\"text-align: left;\" data-list=\"bullet\">\n<div><strong>BFD</strong>：严重违规淘汰</div>\n</li>\n<li class=\"ace-line ace-line old-record-id-DwW5fEJGxd8zF2cIIOkcysV1ngf\" style=\"text-align: left;\" data-list=\"bullet\">\n<div><strong>MPS</strong>：最大罚分（垫底积分）</div>\n</li>\n</ul>\n<h1 class=\"heading-1 ace-line old-record-id-Db9HftocJdJB8pceFukcDo6YnIl\" style=\"text-align: left;\">第十章 极简观赛流程总结</h1>\n<div class=\"ace-line ace-line old-record-id-OAHPfb6DddeNM8cQTDGcHiPcnfc\" style=\"text-align: left;\">看一场帆船比赛，只需按这个顺序看懂：</div>\n<div class=\"ace-line ace-line old-record-id-Ume8fxYPvdnpCXcsq0Ac1YxhnRe\" style=\"text-align: left;\">1. <strong>看起航</strong>：谁压线精准、谁没抢跑、谁占上风位</div>\n<div class=\"ace-line ace-line old-record-id-SiFCfM1kadhQV3cPmhMckuc1nAE\" style=\"text-align: left;\">2. <strong>看迎风段</strong>：谁航线更直、换舷更少、拉开差距</div>\n<div class=\"ace-line ace-line old-record-id-JYjOfgecHdJ2TOcW6YaclKncnrf\" style=\"text-align: left;\">3. <strong>看绕标</strong>：谁卡位成功、谁被超车、谁犯规受罚</div>\n<div class=\"ace-line ace-line old-record-id-OHkIfX5vidbFv7cGGXdcnk9YnVh\" style=\"text-align: left;\">4. <strong>看顺风段</strong>：谁稳、谁快、谁抓阵风反超</div>\n<div class=\"ace-line ace-line old-record-id-Es4vf5LwMdRZl0c6jy6cs5mJnTh\" style=\"text-align: left;\">5. <strong>看终点</strong>：结合总积分，判断最终排名变化</div>\n</div>",
+      "coverImage": "/uploads/posts/post-1778922710813-544020767.jpg",
+      "author": "管理员",
+      "category": "新闻",
+      "tags": [],
+      "status": "published",
+      "featured": true,
+      "publishedAt": "2026-05-16T09:19:05.435Z",
+      "createdAt": "2026-05-16T09:19:05.435Z",
+      "updatedAt": "2026-05-16T10:13:37.695Z",
+      "viewCount": 7,
+      "heroImage": "/uploads/posts/post-1778923394722-127979112.png",
+      "order": 1
+    },
+    {
+      "id": 4,
+      "title": "了解国内外知名帆船赛事",
+      "slug": "post",
+      "excerpt": "本文介绍了国内外最著名的帆船赛事",
+      "content": "<p>&nbsp;</p>\n<div data-page-id=\"WZcGdn413oWSYrxbyTSclZvon4f\" data-lark-html-role=\"root\" data-docx-has-block-data=\"false\">\n<div class=\"ace-line ace-line old-record-id-TB0XfocHKdW3jkce0Jac4l2CnXX\" style=\"text-align: left;\">帆船运动是集竞技、科技、耐力、团队协作于一体的高端水上运动，历经数百年发展，诞生了众多极具影响力的经典赛事。这些赛事涵盖环球远洋、跨洋离岸、近岸场地赛、奥运竞技等多种类型，是全球航海文化、船舶科技、体育竞技水平的集中展示。本文将系统梳理**国际顶级帆船赛事**与**国内标杆帆船赛事**，详解各赛事的发展历程、赛制特点、竞技价值与行业地位，为帆船运动学习、赛事认知、行业研究提供完整参考。</div>\n<h1 class=\"heading-1 ace-line old-record-id-CE6jfa77SdZkpncXIIfcz0JMnEh\" style=\"text-align: left;\">一、国际顶级知名帆船赛事</h1>\n<div class=\"ace-line ace-line old-record-id-PBIbfy0zVdltfLc7doOcqsgFnhe\" style=\"text-align: left;\">国际帆船赛事体系成熟、层级分明，包含百年经典远洋赛事、奥运官方赛事、顶级职业巡回赛，覆盖全球各大洋域，代表着世界帆船竞技的最高水准，其中四大核心赛事与三大经典离岸赛事最具权威性与知名度。</div>\n<h2 class=\"heading-2 ace-line old-record-id-KpGtfgqacd5NoecNJ07cAoK9nWf\" style=\"text-align: left;\">（一）美洲杯帆船赛（America's Cup）&mdash;&mdash;世界最古老顶级帆船赛事</h2>\n<div class=\"ace-line ace-line old-record-id-Al29f39Pnd7YPfc887tcFQcinFe\" style=\"text-align: left;\"><strong>赛事概况</strong>：始创于1851年，是<strong>全球历史最悠久的国际体育赛事</strong>，远超现代奥运会历史，被誉为&ldquo;航海界的圣杯&rdquo;，是帆船领域声望最高、影响力最大的顶级赛事之一。赛事最初为英美对抗赛，如今发展为全球多国顶尖船队角逐的巅峰对决。</div>\n<div class=\"ace-line ace-line old-record-id-J4DrfRfTfdKlNdcvX1oco55pnJc\" style=\"text-align: left;\"><strong>核心特点</strong>：赛事极具&ldquo;科技属性与高端属性&rdquo;，参赛船只属于顶级高科技赛艇，单船研发、制造、改装成本高达上千万至数千万美元，不仅是船员竞技能力的比拼，更是一个国家船舶制造、流体力学、新材料、智能航海科技的综合较量，也是综合经济实力的直观展示。</div>\n<div class=\"ace-line ace-line old-record-id-PKVCfZ6QidgWaocFiZTc2CZSnlb\" style=\"text-align: left;\"><strong>赛制规则</strong>：采用<strong>一对一淘汰赛制</strong>，竞争极具针对性与观赏性。卫冕队伍直接晋级决赛，全球挑战者通过多轮资格赛角逐挑战资格，最终胜者与卫冕冠军争夺美洲杯冠军奖杯，赛事悬念拉满，对抗性极强。</div>\n<div class=\"ace-line ace-line old-record-id-EjNTfLsTHdQwNdcMrl9cALAmnOe\" style=\"text-align: left;\"><strong>赛事价值</strong>：区别于大众普及型赛事，美洲杯主打高端职业竞技与科技突破，引领全球赛艇设计、航海装备技术革新，是世界帆船高端竞技的标杆赛事。</div>\n<h2 class=\"heading-2 ace-line old-record-id-YSI7fOvkPdodBcc1U11c04Pnnnk\" style=\"text-align: left;\">（二）世界环球帆船赛（The Ocean Race，原沃尔沃环球帆船赛）&mdash;&mdash;最严苛的环球航海赛事</h2>\n<div class=\"ace-line ace-line old-record-id-JoOZfeXhRdyxpncyOsnc2AAdneg\" style=\"text-align: left;\"><strong>赛事概况</strong>：创立于1973年，曾用名沃尔沃环球帆船赛，是<strong>全球唯一全程不间断的环球帆船耐力赛事</strong>，被公认为&ldquo;航海界的珠穆朗玛峰&rdquo;，是世界耗时最长、难度最高的极限帆船赛事。</div>\n<div class=\"ace-line ace-line old-record-id-VWqTf4BUcdUgCHcUsS4cN7PNnme\" style=\"text-align: left;\"><strong>核心特点</strong>：赛事全程约4万海里，横跨三大洋、途经六大洲，单届赛事历时长达8-9个月。参赛船队全程无外援、无停靠休整保障，船员需直面狂风巨浪、低温极寒、设备故障、淡水食物短缺等极端海上风险，对团队耐力、协作能力、应急处置能力是极致考验。</div>\n<div class=\"ace-line ace-line old-record-id-EeB5fwOxwd4bl1cBxuQccmkFnHe\" style=\"text-align: left;\"><strong>赛制规则</strong>：采用团队环球分段赛制，将全球航线分为多个赛段，涵盖远洋长距离赛与近岸冲刺赛，综合各赛段积分决出总冠军。赛事仅允许职业船队参赛，是全球职业帆船团队实力的最高检验平台。</div>\n<div class=\"ace-line ace-line old-record-id-SBDzfG3tNd3r0IcVLHecKReZnob\" style=\"text-align: left;\"><strong>赛事价值</strong>：主打极限耐力与环球探索，传承人类航海探险精神，同时带动全球海洋环保、远洋航海技术发展，是全球关注度最高的远洋帆船赛事。</div>\n<h2 class=\"heading-2 ace-line old-record-id-JQ1ZfHNKSdyAwjczXa3crleknJd\" style=\"text-align: left;\">（三）奥运会帆船赛&mdash;&mdash;奥运官方顶级竞技赛事</h2>\n<div class=\"ace-line ace-line old-record-id-ANzNflpzLdYdWqclWGcccFconod\" style=\"text-align: left;\"><strong>赛事概况</strong>：1900年巴黎奥运会首次将帆船项目纳入正式比赛，是奥运会传统经典水上项目，历经百年发展，已成为<strong>全球普及度最广、竞技体系最规范</strong>的官方帆船赛事。</div>\n<div class=\"ace-line ace-line old-record-id-CcstfrPl2dhZ6vc8Jvkc4W27nkf\" style=\"text-align: left;\"><strong>核心特点</strong>：赛事聚焦大众奥运竞技，摒弃高端定制超级赛艇，统一使用标准化奥运级别船型，包含ILCA6/7级、49人级、Nacra17级等主流船型，赛事公平性、专业性、普及性拉满。参赛选手均为各国层层选拔的顶尖职业运动员，代表奥运帆船竞技最高水准。</div>\n<div class=\"ace-line ace-line old-record-id-KP4jficM2dneNtc1Q02cCSSNnXc\" style=\"text-align: left;\"><strong>赛制规则</strong>：采用场地绕标赛制，分为多轮预赛、半决赛、奖牌轮决赛，根据航行用时、航线积分排名决出名次。赛事细分男子、女子、混合多个组别，兼顾单人、双人、团体竞技模式。</div>\n<div class=\"ace-line ace-line old-record-id-FvayfVXHMd9QcJcp2pMcN36inmg\" style=\"text-align: left;\"><strong>赛事价值</strong>：是各国帆船后备人才培养、竞技实力比拼的核心舞台，推动帆船运动大众化、全球化普及，是帆船运动走入大众视野的核心载体。配套的奥运级别帆船世锦赛，更是奥运积分直通赛，属于国际A类顶级赛事。</div>\n<h2 class=\"heading-2 ace-line old-record-id-W9xsfqji7dGnROcGDU2cPAmxnRc\" style=\"text-align: left;\">（四）世界极限帆船系列赛（Extreme Sailing Series）&mdash;&mdash;观赏性最强的近岸赛事</h2>\n<div class=\"ace-line ace-line old-record-id-KQ6RfClhEdhiuAczkZocxsDnn7b\" style=\"text-align: left;\"><strong>赛事概况</strong>：创办于2007年，是国际帆联认证的四大特别赛事之一，与美洲杯、环球帆船赛齐名，是全球最具观赏性的<strong>近岸职业帆船巡回赛</strong>。</div>\n<div class=\"ace-line ace-line old-record-id-Cvekf3fhKdNe1QcMyX5cZazWnoc\" style=\"text-align: left;\"><strong>核心特点</strong>：区别于远洋赛事的漫长赛程，赛事全部在近海、港湾等封闭水域举办，赛场靠近城市岸边，观众可近距离观赛。比赛节奏快、对抗激烈、转弯冲刺频繁，视觉冲击力极强，商业化、娱乐化程度极高。</div>\n<div class=\"ace-line ace-line old-record-id-GGlof48ELdWes2ckHhAcPDPHnQg\" style=\"text-align: left;\"><strong>赛制规则</strong>：采用全球分站积分赛制，每年在全球多个知名滨海城市举办分站赛，参赛队伍为全球顶尖职业战队，通过多轮场地竞速、对抗赛累积积分，决出年度总冠军。</div>\n<div class=\"ace-line ace-line old-record-id-Q5jyfykNNdZ8QfcWe4VcFeXJnJb\" style=\"text-align: left;\"><strong>赛事价值</strong>：助力帆船运动城市普及与商业化发展，降低大众观赛门槛，是现代帆船体育市场化运营的标杆赛事。</div>\n<h2 class=\"heading-2 ace-line old-record-id-Ry1wf3BWZdATEUcGDBpccsj4nNb\" style=\"text-align: left;\">（五）全球三大经典离岸帆船赛事</h2>\n<div class=\"ace-line ace-line old-record-id-YoGHfb6m0dv3Crce0FLctbkHngd\" style=\"text-align: left;\">该三项赛事是远洋帆船爱好者的殿堂级赛事，历史悠久、口碑极高，是业余与职业远洋船员的核心竞技舞台：</div>\n<div class=\"ace-line ace-line old-record-id-OtdcfuRWudkOdNcRJCBc9LnxncQ\" style=\"text-align: left;\"><strong>1. 劳力士法斯特耐特帆船赛</strong>：全球历史最悠久的定期远洋赛事之一，赛程695海里，从英国考斯港出发，绕行法斯特耐特礁后折返至法国瑟堡，以复杂多变的英吉利海峡海况著称，竞技难度极高。</div>\n<div class=\"ace-line ace-line old-record-id-FuH5fpwPHdgWWfcUjvYcX2Hqn3g\" style=\"text-align: left;\"><strong>2. 劳力士悉尼霍巴特帆船赛</strong>：创办于1945年，澳大利亚经典离岸赛事，全程682海里，从悉尼港至塔斯马尼亚霍巴特港，穿越凶险的塔斯曼海，是南半球最具影响力的远洋帆船赛事。</div>\n<div class=\"ace-line ace-line old-record-id-Mi2xfeVSBdzO5ZcpMwrcJ1ponze\" style=\"text-align: left;\"><strong>3. 纽波特百慕大帆船赛</strong>：始于1906年，北美经典跨洋赛事，航线从美国纽波特至百慕大，全程开阔远洋水域，考验船队长距离稳定航行能力与气象预判能力。</div>\n<h1 class=\"heading-1 ace-line old-record-id-EqG3fU21sdl0CVcsH9OcuK7AnLR\" style=\"text-align: left;\">二、国内标杆知名帆船赛事</h1>\n<div class=\"ace-line ace-line old-record-id-CjKIfBRdAdQQw3cY9NjcpGuAnVf\" style=\"text-align: left;\">我国帆船运动起步较晚，但发展速度迅猛，现已形成覆盖全域、层级完善的赛事体系，包含全域远洋拉力赛、城市公开赛、专业锦标赛，成为推动国内帆船运动普及、培养专业人才、打造滨海体育名片的核心载体。</div>\n<h2 class=\"heading-2 ace-line old-record-id-QWg4fe1ekd2qUCca7Dzcl1AKnec\" style=\"text-align: left;\">（一）中国杯帆船赛&mdash;&mdash;国内顶级职业化帆船赛事</h2>\n<div class=\"ace-line ace-line old-record-id-DIMRfdbcpdQGY5cxVBYc9bttnhd\" style=\"text-align: left;\"><strong>赛事概况</strong>：创办于2007年，落地深圳，是<strong>中国首个、也是国内最具国际影响力的顶级帆船职业赛事</strong>，入选亚洲最佳帆船赛事，已成为中国帆船体育的标杆IP。</div>\n<div class=\"ace-line ace-line old-record-id-GdRSfujabdTR2IcfcxHcLVZ5nwe\" style=\"text-align: left;\"><strong>核心特点</strong>：赛事国际化程度高，每年吸引全球数十个国家和地区的职业船队、知名水手参赛，兼顾职业竞技与大众普及。赛事配套完善，涵盖专业竞赛、航海论坛、文化嘉年华、青少年赛事等多元内容，商业化与品牌影响力稳居国内首位。</div>\n<div class=\"ace-line ace-line old-record-id-X7I7fBEcodXLDOcGVhecU3OpnqN\" style=\"text-align: left;\"><strong>赛制规则</strong>：采用近岸场地赛+离岸拉力赛结合模式，细分多个船型组别，适配职业船队、业余爱好者、青少年等不同参赛群体，赛事包容性极强。</div>\n<div class=\"ace-line ace-line old-record-id-Pl1sflMKjdtmuCcTRmbcSkWbnxf\" style=\"text-align: left;\"><strong>赛事价值</strong>：搭建了中国帆船与世界接轨的核心平台，推动国内帆船职业化、国际化发展，是展示中国滨海体育实力的核心窗口。</div>\n<h2 class=\"heading-2 ace-line old-record-id-AZy4fc4xvdqTe4cg6XwcvMfOnFf\" style=\"text-align: left;\">（二）环海南岛国际大帆船赛（海帆赛）&mdash;&mdash;国内规模最大离岸赛事</h2>\n<div class=\"ace-line ace-line old-record-id-AilPfrRbTdlEldc5qWGc0CFBnJg\" style=\"text-align: left;\"><strong>赛事概况</strong>：国内<strong>航程最长、规模最大、组别最完善</strong>的大型离岸帆船赛事，纵贯海南岛全域海岸线，是中国本土核心远洋帆船赛事，被誉为&ldquo;中国第一离岸帆船赛&rdquo;。</div>\n<div class=\"ace-line ace-line old-record-id-EFZHfBz55dsIyvc9ZCZcRbejnKi\" style=\"text-align: left;\"><strong>核心特点</strong>：赛事总航程约680海里，海况复杂、航线跨度大，兼具竞技性与挑战性。每年吸引十余国家的近300名选手参赛，参赛船队数量、赛事规模常年位居国内同类赛事榜首。</div>\n<div class=\"ace-line ace-line old-record-id-FlVbfAmHPd020NcrPTfcnFHTnib\" style=\"text-align: left;\"><strong>赛制规则</strong>：设置全环海南岛拉力赛、半环拉力赛、近岸场地赛三大竞赛类型，依托ORC专业竞赛系数保障赛事公平，细分多个组别，覆盖专业职业队、大众业余队、青少年队。</div>\n<div class=\"ace-line ace-line old-record-id-Hu7gfiMS9dXOgEc4hEicz5B2n8d\" style=\"text-align: left;\"><strong>赛事价值</strong>：深耕本土远洋航海场景，助力国内远洋帆船人才培养，推动海南滨海体育、航海文旅产业融合发展。</div>\n<h2 class=\"heading-2 ace-line old-record-id-TpypfRjIhdiUpscBiG1cMggKnJe\" style=\"text-align: left;\">（三）青岛国际帆船周&middot;海洋节帆船赛&mdash;&mdash;奥运级专业赛事</h2>\n<div class=\"ace-line ace-line old-record-id-TMgyfjnVddD0pzcxepVc3BGAnNf\" style=\"text-align: left;\"><strong>赛事概况</strong>：依托2008年北京奥运会帆船赛事底蕴落地青岛，是国内<strong>唯一常态化举办奥运级别帆船世锦赛、洲际赛</strong>的赛事平台，属于国际A类专业赛事。</div>\n<div class=\"ace-line ace-line old-record-id-Vy8Xfi4UDdc4brcAMfQcGXkTnNb\" style=\"text-align: left;\"><strong>核心特点</strong>：赛事专业性极强，常年承办ILCA6/7级、49人级等奥运级别帆船世锦赛、亚洲锦标赛，吸引全球近50个国家和地区的顶尖运动员参赛，赛事组织标准、竞技水准对标国际顶级赛事。</div>\n<div class=\"ace-line ace-line old-record-id-E6n8fvfj8d4felcEmhGcnXiknPh\" style=\"text-align: left;\"><strong>赛事价值</strong>：是中国帆船奥运人才的核心孵化基地，承担着国家队备战奥运、洲际赛事练兵的重要功能，夯实了中国帆船竞技的专业基础。</div>\n<h2 class=\"heading-2 ace-line old-record-id-QVxcfA8BndTMu0cbjzucwlD6nfd\" style=\"text-align: left;\">（四）上海帆船公开赛&mdash;&mdash;城市标杆大众帆船赛事</h2>\n<div class=\"ace-line ace-line old-record-id-BwJjfCTROdgtgwcSkVscTE9YnPg\" style=\"text-align: left;\"><strong>赛事概况</strong>：落地上海临港滴水湖，是长三角核心标杆城市帆船赛事，主打大众普及与城市体育融合，赛事年轻化、亲民化特点突出。</div>\n<div class=\"ace-line ace-line old-record-id-Fh0afDVpqdbzVgczpcKcNNjKn7b\" style=\"text-align: left;\"><strong>核心特点</strong>：赛场位于内陆湖泊，水域平稳、安全性高，适配新手与青少年参赛，打破了帆船运动仅限滨海城市的局限。赛事配套文旅活动丰富，打造&ldquo;赛事+文旅+全民健身&rdquo;的全新模式。</div>\n<div class=\"ace-line ace-line old-record-id-EsR7fhC3gd4RTscpZQicW5uRnub\" style=\"text-align: left;\"><strong>赛事价值</strong>：推动帆船运动内陆普及，降低大众参与门槛，助力帆船运动全民化、常态化发展。</div>\n<h1 class=\"heading-1 ace-line old-record-id-JIlVfI0ZEdOIvUc7pM8cFM1Un4b\" style=\"text-align: left;\">三、国内外帆船赛事核心区别与学习总结</h1>\n<h2 class=\"heading-2 ace-line old-record-id-NMwRfl89YdfghPcIeBvcRnConCe\" style=\"text-align: left;\">（一）核心区别</h2>\n<div class=\"ace-line ace-line old-record-id-GHTZf3zsmd9ZT3cXKyycsc0nnyg\" style=\"text-align: left;\">1. <strong>定位差异</strong>：国际赛事侧重高端竞技、极限挑战、科技比拼与全球化影响力；国内赛事兼顾专业竞技、人才培养与大众普及，主打本土化、全民化、产业化发展。</div>\n<div class=\"ace-line ace-line old-record-id-HIFYfAhmwdeCQCcj9dScXdmOnMe\" style=\"text-align: left;\">2. <strong>场景差异</strong>：国际赛事以远洋、跨洋、环球航线为主，难度极高；国内赛事以近海、环岛、湖泊场地赛为主，兼顾专业难度与大众安全性。</div>\n<div class=\"ace-line ace-line old-record-id-BOnxfAj8nd2EFmcT4K7cstSAnOg\" style=\"text-align: left;\">3. <strong>体系差异</strong>：国际赛事百年积淀，职业化、商业化、规则体系高度成熟；国内赛事快速崛起，正处于专业化升级、国际化接轨、大众化普及的快速发展阶段。</div>\n<h2 class=\"heading-2 ace-line old-record-id-QPZ7fhqFZdFzj5c9Qpcc90qWn3z\" style=\"text-align: left;\">（二）学习总结</h2>\n<div class=\"ace-line ace-line old-record-id-XEY4fturcduG4ecQ5MQcCUVfndh\" style=\"text-align: left;\">帆船赛事的核心魅力，在于融合了自然挑战、团队协作、科技创新与体育精神。国际顶级赛事代表着人类航海竞技的最高水准，是帆船技术、耐力、意志的极致展现；国内标杆赛事则立足本土，承接国际标准、普及航海文化、培育专业人才，推动中国帆船运动快速崛起。</div>\n<div class=\"ace-line ace-line old-record-id-TcI1fMwQudfRtpcplUPc9f7fnof\" style=\"text-align: left;\">对于帆船学习者而言，厘清各类赛事的定位、赛制与特点，可快速建立完整的帆船赛事认知体系，既能理解高端职业竞技的核心逻辑，也能清晰把握大众帆船运动的发展方向。</div>\n</div>",
+      "coverImage": "/uploads/posts/post-1778924152373-776103610.jpg",
+      "heroImage": "/uploads/posts/post-1778924165987-248076731.png",
+      "author": "管理员",
+      "category": "新闻",
+      "tags": [],
+      "status": "published",
+      "featured": true,
+      "publishedAt": "2026-05-16T09:36:20.743Z",
+      "createdAt": "2026-05-16T09:36:20.743Z",
+      "updatedAt": "2026-05-16T10:13:37.695Z",
+      "viewCount": 1,
+      "order": 2
+    },
+    {
+      "id": 5,
+      "title": "“独臂船长”徐京坤：跨越13年的梦想闭环",
+      "slug": "13",
+      "excerpt": "中国旺代航海第一人",
+      "content": "<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　转自中国新闻网</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">2025年2月18日，当徐京坤冲过旺代单人不间断环球帆船赛(以下简称&ldquo;旺代&rdquo;)终点线，抵达法国莱萨布勒多洛讷港口时，法国时钟指向8时08分，这一时间与他2012年驾驶&ldquo;梦想号&rdquo;开启人生第一次单人远航的北京时间恰好相同。</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　<img style=\"outline: 0px; zoom: 1; margin: 0px auto; padding: 0px; border: 0px; max-width: 700px; display: block;\" src=\"https://i2.chinanews.com/simg/hnhd/2025/03/31/20/10031705070711031828.jpg\" alt=\"\" /></p>\n<div class=\"pictext\" style=\"outline: 0px; zoom: 1; margin: 0px auto 10px; padding: 10px 5px; color: #828282; font-size: 16px; text-indent: 2em; width: 700px; line-height: 26px; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">抵达法国旺代省莱萨布勒多洛讷港后，徐京坤在庆祝。受访者供图</div>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　&ldquo;这是一个非常有趣的偶然，就像是历史的轮回一样，我的第一次远航和我终极航海目标的实现终于在这一刻完成了闭环。&rdquo;徐京坤说。</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　近日，徐京坤搭档奥运冠军徐莉佳参加 2025上海帆船公开赛，在接受采访时他做出上述表述。本次比赛中，这对搭档体验了J80组别比赛，虽未登上领奖台，但徐京坤认为，这是一个&ldquo;十分有趣的经历&rdquo;，这是他第一次在湖里航行，&ldquo;和大海上航行有很大差别，湖里航行可以看到城市风光，还可以跟沿岸观众近距离互动，湖里边没有水流影响，浪也非常小，我觉得挺舒服的。&rdquo;</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　徐京坤的脖子上还挂着一条特殊的项链，它由滑轮和绳子构成，这是他在旺代比赛中自己手工做的项链，&ldquo;这条项链见证了我在旺代中所经历的一切，它跟我走了一路，应该会有一些幸运的元素在&rdquo;。</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\"><strong style=\"outline: 0px; zoom: 1;\">　　1个人，27616海里</strong></p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\"><strong style=\"outline: 0px; zoom: 1;\">　　中国船长成功挑战&ldquo;航海界珠峰&rdquo;</strong></p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　旺代单人不间断环球帆船赛，世界顶级离岸航海竞赛，享誉全球航海圈。</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　一个人，一条船，不间断、无停靠、无外援和补给，途中不能靠岸，没有任何外援和补给，依靠船上现有的装备和食物，从法国旺代省出发，一路驶经好望角、南极海、合恩角等地，绕地球一圈后返回起点。人们把这项比赛称为&ldquo;航海界的珠穆朗玛峰&rdquo;。</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　2025年2月18日，经过99天、 27616海里的航行，35岁的徐京坤成为第100位完成旺代环球赛的航海家。此前，旺代环球已经举办9届，而完赛者俱乐部里还没有中国人的名字。</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　&ldquo;中国并不是一个没有航海文明的国家，我们有着非常悠久的航海历史，在几百年以前我们就可以远渡重洋，而现在就是重新开启的一个时间。&rdquo;这是徐京坤给一个德国媒体的回信，彼时他和团队在2024旺代因为人少钱少受到了关注，&ldquo;德国的媒体发过一篇报道，说我们最近在旺代的赛场上竟然见到了一支来自中国的赛队，他们能不能完成这个比赛？&rdquo;</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　旺代启航那天，徐京坤特地穿了一身蓝底黄纹的明制汉服走上浮桥，他想让更多的外国观众了解，中国是一个有着悠久航海传统和海洋文明的国家。为了参加旺代，徐京坤已经走了很远，从环中国海，到跨大西洋，再到分站式环球。但是旺代和以往的所有航程又都不一样，当他决定参加旺代时，所有的困难才刚刚开始。</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　旺代环球帆船赛是统一级别的比赛，所有参赛者都必须驾驶IMOCA60型号的赛船。徐京坤遇到的第一个难题便是没有任何教练教他如何驾驶这条赛船，为此，他不得不自己翻译大量的资料文件，去了解整条船的结构，自学船上的设备使用方法和维修技巧。</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　<img style=\"outline: 0px; zoom: 1; margin: 0px auto; padding: 0px; border: 0px; max-width: 700px; display: block;\" src=\"https://i2.chinanews.com/simg/hnhd/2025/03/31/40/1404730462453520952.jpg\" alt=\"\" /></p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　&ldquo;我们走的每一步路都是全新的。&rdquo;徐京坤坦言，&ldquo;这条船非常难以驾驭，它就像一头非常凶猛的猛兽。我在法国用了整整4年时间跟这条船相处。&rdquo;终于在旺代比赛前，徐京坤和他的船成了&ldquo;我们&rdquo;。</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\"><strong style=\"outline: 0px; zoom: 1;\">　　一个人，99天</strong></p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\"><strong style=\"outline: 0px; zoom: 1;\">　　&ldquo;我忙得没时间休息&rdquo;</strong></p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　航行中，凶险海角、赤道无风带、暴风恶浪&hellip;&hellip;在徐京坤眼中，&ldquo;很多地方都不是人待的。&rdquo;他遇到最强烈的一场风暴，海浪有10米高，气温一直处于零下，一个月没怎么见阳光。风暴中的船舱像滚筒洗衣机，徐京坤需要几十个小时保持在一个位置，只能在身上挂着袋子，用里面的面包和水充饥。</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　进入南半球之后，徐京坤选择了极少数人选择的航线&mdash;&mdash;穿过&ldquo;魔鬼海域&rdquo;的南线，也就是包含了南大西洋、南印度洋和南太平洋的南大洋。这段线路的优势是风力更强、船速更快，缺点是注定会遭遇最高等级的风暴。</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　&ldquo;历史上这里是西方航海家寻找东方航路的梦想之地，今天，一个来自东方的航海人来到这里，只为梦想，不为黄金。&rdquo;</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　徐京坤航海日记</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　旺代赛事官方曾惊讶这位中国船长的选择，比赛没有完赛时间限制，他只要平安返航就能创造历史，选择南线，是为了更好的排名吗？徐京坤说，走南线的确是为了更快，但与名次无关。选择南线，就是为了遇见风暴、穿越风暴，&ldquo;我要体验完整的旺代&rdquo;。</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　<img style=\"outline: 0px; zoom: 1; margin: 0px auto; padding: 0px; border: 0px; max-width: 700px; display: block;\" src=\"https://i2.chinanews.com/simg/hnhd/2025/03/31/28/8594605885996674348.jpg\" alt=\"\" /></p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　很多人好奇99天的时间里，&ldquo;独臂船长&rdquo;会不会无聊？徐京坤笑着回应：&ldquo;我根本忙得没时间休息。&rdquo;</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　在这条赛船上，有8面船帆，他需要根据不同的风力更换不同的船帆，还要时常拍摄视频传回岸上，保证信息传递。24小时的高速航行，徐京坤只能采用间断式睡眠方式，每次10至20分钟，每天累计睡3至5个小时，天气糟糕时，一两天都不能休息。</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　<img style=\"outline: 0px; zoom: 1; margin: 0px auto; padding: 0px; border: 0px; max-width: 700px; display: block;\" src=\"https://i2.chinanews.com/simg/hnhd/2025/03/31/62/210238235105813350.jpg\" alt=\"\" /></p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">令他最崩溃的一次是船帆遭遇故障。一面380平方米的船帆，在30米高的桅杆顶端被卡住，一旦遭遇风暴，不能降下的船帆将会把整条船撕碎，情况十分危急。徐京坤不得不单手连续三天三次爬上十层楼高的桅杆检查并更换配件，危机解除后，撞伤、擦伤、割伤遍布&ldquo;独臂船长&rdquo;的全身。&ldquo;当时我真的有过一丝放弃的念头，确实太难了。&rdquo;徐京坤说。</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　<img style=\"outline: 0px; zoom: 1; margin: 0px auto; padding: 0px; border: 0px; max-width: 700px; display: block;\" src=\"https://i2.chinanews.com/simg/hnhd/2025/03/31/82/5006409226604168854.jpg\" alt=\"\" /></p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　当然，&ldquo;旺代行&rdquo;并非全是惊险，徐京坤为他海上的两个&ldquo;朋友&rdquo;信天翁、熊猫海豚分别取名&ldquo;小明&rdquo;和&ldquo;海量&rdquo;。&ldquo;信天翁是一种非常有趣的鸟，他经常会连续跟着一艘船一个月甚至更长的时间。&rdquo;<img style=\"outline: 0px; zoom: 1; margin: 0px auto; padding: 0px; border: 0px; max-width: 700px; display: block;\" src=\"https://i2.chinanews.com/simg/hnhd/2025/03/31/72/16191326995882283028.jpg\" alt=\"\" /></p>\n<div class=\"pictext\" style=\"outline: 0px; zoom: 1; margin: 0px auto 10px; padding-top: 10px; padding-right: 5px; padding-bottom: 10px; color: #828282; font-size: 16px; text-indent: 2em; width: 700px; line-height: 26px; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">&nbsp;</div>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　在徐京坤出发之前，他的妻子为他准备了不同的盲盒，放置在船舱的不同位置，每周一次发短信给徐京坤，让他找到并拆开精心准备的盲盒。</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　&ldquo;跨年那一天，我的朋友给我准备了一小瓶白酒；春节的时候，我收到了一双红袜子和50克面粉，我还用面粉给自己包了午餐肉馅的饺子&hellip;&hellip; &rdquo;</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　<img style=\"outline: 0px; zoom: 1; margin: 0px auto; padding: 0px; border: 0px; max-width: 700px; display: block;\" src=\"https://i2.chinanews.com/simg/hnhd/2025/03/31/29/13673153577839138037.jpg\" alt=\"\" /></p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　在人生第一次驶过南美洲最南端合恩角时，徐京坤听到信号塔守塔人叫出了他的名字，这名智利人说知道他是中国船长，一直在等他经过。</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　&ldquo;他说在等我经过，祝福我的航程，会记得我是第一个旺代环球经过合恩角的中国船长。&rdquo;　</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\"><strong style=\"outline: 0px; zoom: 1;\">　　&ldquo;卑微的梦想家&rdquo;</strong></p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　1989年，徐京坤出生在山东省平度市的一个小山村，12岁那年，因为鞭炮意外爆炸，他失去了左前臂。巧合的是，在他出生的那一年，第一届旺代启动。彼时他不会想到未来自己将成为这项赛事历史上首位完赛的中国船长。</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　徐京坤的帆船路并非平坦。中考后，他进入当地体校，一开始练田径，随后改练帆船，在后者上展现天赋后，被选进中国残疾人帆船集训队，参加了2008年北京残奥会。奥运会后，国家队被解散，徐京坤又回到了原点，但环绕在他心头的&ldquo;环球帆船航行&rdquo;却从未动摇。</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　<img style=\"outline: 0px; zoom: 1; margin: 0px auto; padding: 0px; border: 0px; max-width: 700px; display: block;\" src=\"https://i2.chinanews.com/simg/hnhd/2025/03/31/99/10328606426912700671.jpg\" alt=\"\" /></p>\n<div class=\"pictext\" style=\"outline: 0px; zoom: 1; margin: 0px auto 10px; padding: 10px 5px; color: #828282; font-size: 16px; text-indent: 2em; width: 700px; line-height: 26px; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">徐京坤成为人类历史上第100个完成旺代赛事的传奇水手，同时，也是首位完成该赛事的中国船长。</div>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　为了接近航海圈，徐京坤来到青岛一家水手餐吧做服务员。经人指点，他决定先环中国海，最终靠在旧船厂&ldquo;借&rdquo;来的一艘废船，通过改造完成了自己的首次单人远航。</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　随后徐京坤创造了一个又一个属于中国帆船的&ldquo;第一次&rdquo;。</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　2012年9月18日，他一个人驾驶着梦想号，开始了自己的环中国海航行。</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　2014，代表中国参加MINI TRANSAT 650级别单人横渡大西洋极限帆船赛，进入职业航海领域。</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　2017年德国基尔帆船世锦赛，并开始中国人第一次双体帆船环球挑战&hellip;&hellip;</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　这一切累积的经验也成了其参加旺代的&ldquo;敲门砖&rdquo;。</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　成功抵达终点时，港口挤满了迎接他的粉丝，其中不乏众多外国人，那一刻徐京坤感觉特别幸福。</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">徐京坤说：&ldquo;最早提出要做这件事时，很多人提出质疑，我也遭遇了很大阻力，几乎很少有人相信我们能完成，所以当我完成了这个目标时，我终于可以顺畅呼吸了，我们把梦想说到做到了。&rdquo;</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　徐京坤的妻子曾形容他是&ldquo;卑微的梦想家&rdquo;，而他自己在《卑微的梦想家》这本书的序中写到：我不过是一个不想溺死在生活泥淖里，拼命想要奔向平凡生活的普通人。我多想让你感受到孕育一个梦想，也许并没有想象的容易，但也没有想象的惊天动地。有时候你只要卑微地去耕耘，终究能长成一棵大树。</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\"><strong style=\"outline: 0px; zoom: 1;\">&ldquo;帆船和学自行车一样简单&rdquo;</strong></p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　实现了&ldquo;旺代梦&rdquo;后，徐京坤又开启了新的梦想，他希望用自己的故事为孩子们造梦，鼓励他们去追梦，&ldquo;未来我会更多去关注中国青少年的航海教育，我希望集结更多社会力量去为他们的梦想保驾护航&rdquo;。</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　在大部分人印象里，航海是项属于富人的小众运动，离普通人太远。而在采访时，徐京坤告诉大家，这是一个误区。&ldquo;孩子们学习帆船运动的成本远远比学习钢琴、画画和滑雪要低得多，就像学自行车一样简单。大家可以去近距离地去感受一下。&rdquo;</p>\n<p style=\"outline: 0px; zoom: 1; margin: 0px 0px 20px; padding: 0px; border: 0px; color: #333333; font-size: 20px; line-height: 40px; word-break: break-word; overflow-wrap: break-word; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">　　他用汽车运动来举例子，喜欢开车和能开F1，中间也有很长的路要走，&ldquo;但是不能用F1赛车来衡量整个汽车的概念&rdquo;。在徐京坤看来，可以把学习帆船运动当作一项技能，&ldquo;让孩子们通过帆船训练获得勇气和信念，给他们未来的生活创造助力&rdquo;。</p>\n<div class=\"pictext\" style=\"outline: 0px; zoom: 1; margin: 0px auto 10px; padding-top: 10px; padding-right: 5px; padding-bottom: 10px; color: #828282; font-size: 16px; text-indent: 2em; width: 700px; line-height: 26px; font-family: Arial, Tahoma, Verdana, 微软雅黑, STHeiTi, sans-serif, Helvetica, SimSun, 微软雅黑; background-color: #ffffff;\">&nbsp;</div>",
+      "coverImage": "/uploads/posts/post-1778924761109-105744186.jpeg",
+      "heroImage": "/uploads/posts/post-1778924557276-462311582.png",
+      "author": "管理员",
+      "category": "新闻",
+      "tags": [],
+      "status": "published",
+      "featured": true,
+      "publishedAt": "2026-05-16T09:42:40.507Z",
+      "createdAt": "2026-05-16T09:42:40.507Z",
+      "updatedAt": "2026-05-16T10:13:37.695Z",
+      "viewCount": 3,
+      "order": 3
+    }
+  ]
+}

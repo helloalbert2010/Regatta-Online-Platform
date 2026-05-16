@@ -1,0 +1,1950 @@
+{
+  "sailors": [],
+  "events": [],
+  "eventSailors": [
+    {
+      "eventId": 1,
+      "sailorId": 2,
+      "division": "TOPPER5.3"
+    },
+    {
+      "eventId": 1,
+      "sailorId": 3,
+      "division": "TOPPER5.3"
+    },
+    {
+      "id": 1778808020827.6055,
+      "eventId": 1,
+      "sailorId": 19,
+      "division": "TOPPER5.3"
+    },
+    {
+      "id": 1778808020858.0984,
+      "eventId": 1,
+      "sailorId": 20,
+      "division": "TOPPER5.3"
+    },
+    {
+      "id": 1778808020879.4373,
+      "eventId": 1,
+      "sailorId": 21,
+      "division": "TOPPER5.3"
+    },
+    {
+      "id": 1778808020903.6567,
+      "eventId": 1,
+      "sailorId": 22,
+      "division": "TOPPER5.3"
+    },
+    {
+      "id": 1778808020924.3286,
+      "eventId": 1,
+      "sailorId": 25,
+      "division": "TOPPER5.3"
+    },
+    {
+      "id": 1778808020955.491,
+      "eventId": 1,
+      "sailorId": 23,
+      "division": "TOPPER5.3"
+    },
+    {
+      "id": 1778808020978.656,
+      "eventId": 1,
+      "sailorId": 24,
+      "division": "TOPPER5.3"
+    },
+    {
+      "id": 1778808230613.6003,
+      "eventId": 1,
+      "sailorId": 26,
+      "division": "J70"
+    },
+    {
+      "id": 1778808230633.5725,
+      "eventId": 1,
+      "sailorId": 27,
+      "division": "J70"
+    },
+    {
+      "id": 1778808230650.2585,
+      "eventId": 1,
+      "sailorId": 28,
+      "division": "J70"
+    },
+    {
+      "id": 1778808230670.6738,
+      "eventId": 1,
+      "sailorId": 29,
+      "division": "J70"
+    },
+    {
+      "id": 1778808230688.0955,
+      "eventId": 1,
+      "sailorId": 30,
+      "division": "J70"
+    },
+    {
+      "id": 1778808230706.2825,
+      "eventId": 1,
+      "sailorId": 31,
+      "division": "J70"
+    },
+    {
+      "id": 1778815290315.1865,
+      "eventId": 2,
+      "sailorId": 2,
+      "division": "TOPPER5.3"
+    },
+    {
+      "id": 1778815290315.6965,
+      "eventId": 2,
+      "sailorId": 3,
+      "division": "TOPPER5.3"
+    },
+    {
+      "id": 1778815290315.1992,
+      "eventId": 2,
+      "sailorId": 19,
+      "division": "TOPPER5.3"
+    },
+    {
+      "id": 1778815290315.7195,
+      "eventId": 2,
+      "sailorId": 20,
+      "division": "TOPPER5.3"
+    },
+    {
+      "id": 1778815290315.5632,
+      "eventId": 2,
+      "sailorId": 21,
+      "division": "TOPPER5.3"
+    },
+    {
+      "id": 1778815290315.4502,
+      "eventId": 2,
+      "sailorId": 22,
+      "division": "TOPPER5.3"
+    },
+    {
+      "id": 1778815290315.7346,
+      "eventId": 2,
+      "sailorId": 23,
+      "division": "TOPPER5.3"
+    },
+    {
+      "id": 1778815290315.8137,
+      "eventId": 2,
+      "sailorId": 24,
+      "division": "TOPPER5.3"
+    },
+    {
+      "id": 1778815290315.0525,
+      "eventId": 2,
+      "sailorId": 25,
+      "division": "TOPPER5.3"
+    },
+    {
+      "id": 1778815290315.302,
+      "eventId": 2,
+      "sailorId": 1,
+      "division": "ILCA 4"
+    },
+    {
+      "id": 1778815290315.6611,
+      "eventId": 2,
+      "sailorId": 4,
+      "division": "ILCA 4"
+    },
+    {
+      "id": 1778815290315.9338,
+      "eventId": 2,
+      "sailorId": 5,
+      "division": "ILCA 4"
+    },
+    {
+      "id": 1778815290315.8594,
+      "eventId": 2,
+      "sailorId": 2,
+      "division": "ILCA 6"
+    },
+    {
+      "id": 1778815290315.903,
+      "eventId": 2,
+      "sailorId": 3,
+      "division": "ILCA 6"
+    },
+    {
+      "id": 1778815290315.7795,
+      "eventId": 2,
+      "sailorId": 19,
+      "division": "ILCA 6"
+    },
+    {
+      "id": 1778815290315.842,
+      "eventId": 2,
+      "sailorId": 20,
+      "division": "ILCA 6"
+    },
+    {
+      "id": 1778815290315.9246,
+      "eventId": 2,
+      "sailorId": 26,
+      "division": "J70"
+    },
+    {
+      "id": 1778815290315.0562,
+      "eventId": 2,
+      "sailorId": 27,
+      "division": "J70"
+    },
+    {
+      "id": 1778815290315.6594,
+      "eventId": 2,
+      "sailorId": 28,
+      "division": "J70"
+    },
+    {
+      "id": 1778815290315.6584,
+      "eventId": 2,
+      "sailorId": 29,
+      "division": "J70"
+    },
+    {
+      "id": 1778815290315.8945,
+      "eventId": 2,
+      "sailorId": 30,
+      "division": "J70"
+    },
+    {
+      "id": 1778815290315.9978,
+      "eventId": 2,
+      "sailorId": 31,
+      "division": "J70"
+    }
+  ],
+  "races": [
+    {
+      "id": 1,
+      "eventId": 1,
+      "division": "J70",
+      "raceNumber": 1,
+      "date": "2026-05-15",
+      "status": "completed"
+    },
+    {
+      "id": 2,
+      "eventId": 1,
+      "division": "J70",
+      "raceNumber": 2,
+      "date": "2026-05-15",
+      "status": "completed"
+    },
+    {
+      "id": 3,
+      "eventId": 1,
+      "division": "J70",
+      "raceNumber": 3,
+      "date": "2026-05-15",
+      "status": "completed"
+    },
+    {
+      "id": 4,
+      "eventId": 1,
+      "division": "J70",
+      "raceNumber": 4,
+      "date": "2026-05-15",
+      "status": "completed"
+    },
+    {
+      "id": 5,
+      "eventId": 1,
+      "division": "J70",
+      "raceNumber": 5,
+      "date": "2026-05-15",
+      "status": "completed"
+    },
+    {
+      "id": 6,
+      "eventId": 1,
+      "division": "TOPPER5.3",
+      "raceNumber": 1,
+      "date": "2026-05-15",
+      "status": "completed"
+    },
+    {
+      "id": 7,
+      "eventId": 1,
+      "division": "TOPPER5.3",
+      "raceNumber": 2,
+      "date": "2026-05-15",
+      "status": "completed"
+    },
+    {
+      "id": 8,
+      "eventId": 1,
+      "division": "TOPPER5.3",
+      "raceNumber": 3,
+      "date": "2026-05-15",
+      "status": "completed"
+    },
+    {
+      "id": 9,
+      "eventId": 1,
+      "division": "TOPPER5.3",
+      "raceNumber": 4,
+      "date": "2026-05-15",
+      "status": "completed"
+    },
+    {
+      "id": 10,
+      "eventId": 1,
+      "division": "TOPPER5.3",
+      "raceNumber": 5,
+      "date": "2026-05-15",
+      "status": "completed"
+    },
+    {
+      "id": 11,
+      "eventId": 2,
+      "division": "TOPPER5.3",
+      "raceNumber": 1,
+      "date": "2026-06-15",
+      "status": "completed"
+    },
+    {
+      "id": 12,
+      "eventId": 2,
+      "division": "TOPPER5.3",
+      "raceNumber": 2,
+      "date": "2026-06-15",
+      "status": "completed"
+    },
+    {
+      "id": 13,
+      "eventId": 2,
+      "division": "TOPPER5.3",
+      "raceNumber": 3,
+      "date": "2026-06-15",
+      "status": "completed"
+    },
+    {
+      "id": 14,
+      "eventId": 2,
+      "division": "TOPPER5.3",
+      "raceNumber": 4,
+      "date": "2026-06-15",
+      "status": "completed"
+    },
+    {
+      "id": 15,
+      "eventId": 2,
+      "division": "TOPPER5.3",
+      "raceNumber": 5,
+      "date": "2026-06-15",
+      "status": "completed"
+    },
+    {
+      "id": 16,
+      "eventId": 2,
+      "division": "ILCA 4",
+      "raceNumber": 1,
+      "date": "2026-06-15",
+      "status": "completed"
+    },
+    {
+      "id": 17,
+      "eventId": 2,
+      "division": "ILCA 4",
+      "raceNumber": 2,
+      "date": "2026-06-15",
+      "status": "completed"
+    },
+    {
+      "id": 18,
+      "eventId": 2,
+      "division": "ILCA 4",
+      "raceNumber": 3,
+      "date": "2026-06-15",
+      "status": "completed"
+    },
+    {
+      "id": 19,
+      "eventId": 2,
+      "division": "ILCA 4",
+      "raceNumber": 4,
+      "date": "2026-06-15",
+      "status": "completed"
+    },
+    {
+      "id": 20,
+      "eventId": 2,
+      "division": "ILCA 4",
+      "raceNumber": 5,
+      "date": "2026-06-15",
+      "status": "completed"
+    },
+    {
+      "id": 21,
+      "eventId": 2,
+      "division": "ILCA 6",
+      "raceNumber": 1,
+      "date": "2026-06-15",
+      "status": "completed"
+    },
+    {
+      "id": 22,
+      "eventId": 2,
+      "division": "ILCA 6",
+      "raceNumber": 2,
+      "date": "2026-06-15",
+      "status": "completed"
+    },
+    {
+      "id": 23,
+      "eventId": 2,
+      "division": "ILCA 6",
+      "raceNumber": 3,
+      "date": "2026-06-15",
+      "status": "completed"
+    },
+    {
+      "id": 24,
+      "eventId": 2,
+      "division": "ILCA 6",
+      "raceNumber": 4,
+      "date": "2026-06-15",
+      "status": "completed"
+    },
+    {
+      "id": 25,
+      "eventId": 2,
+      "division": "ILCA 6",
+      "raceNumber": 5,
+      "date": "2026-06-15",
+      "status": "completed"
+    },
+    {
+      "id": 26,
+      "eventId": 2,
+      "division": "J70",
+      "raceNumber": 1,
+      "date": "2026-06-15",
+      "status": "completed"
+    },
+    {
+      "id": 27,
+      "eventId": 2,
+      "division": "J70",
+      "raceNumber": 2,
+      "date": "2026-06-15",
+      "status": "completed"
+    },
+    {
+      "id": 28,
+      "eventId": 2,
+      "division": "J70",
+      "raceNumber": 3,
+      "date": "2026-06-15",
+      "status": "completed"
+    },
+    {
+      "id": 29,
+      "eventId": 2,
+      "division": "J70",
+      "raceNumber": 4,
+      "date": "2026-06-15",
+      "status": "completed"
+    },
+    {
+      "id": 30,
+      "eventId": 2,
+      "division": "J70",
+      "raceNumber": 5,
+      "date": "2026-06-15",
+      "status": "completed"
+    }
+  ],
+  "results": [
+    {
+      "id": 1,
+      "raceId": 1,
+      "sailorId": 26,
+      "position": 4,
+      "code": "FIN",
+      "points": 4
+    },
+    {
+      "id": 2,
+      "raceId": 1,
+      "sailorId": 27,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 3,
+      "raceId": 1,
+      "sailorId": 28,
+      "position": 5,
+      "code": "FIN",
+      "points": 5
+    },
+    {
+      "id": 4,
+      "raceId": 1,
+      "sailorId": 29,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 5,
+      "raceId": 1,
+      "sailorId": 30,
+      "position": 0,
+      "code": "DNS",
+      "points": 6
+    },
+    {
+      "id": 6,
+      "raceId": 1,
+      "sailorId": 31,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 7,
+      "raceId": 2,
+      "sailorId": 26,
+      "position": 0,
+      "code": "OCS",
+      "points": 6
+    },
+    {
+      "id": 8,
+      "raceId": 2,
+      "sailorId": 27,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 9,
+      "raceId": 2,
+      "sailorId": 28,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 10,
+      "raceId": 2,
+      "sailorId": 29,
+      "position": 5,
+      "code": "FIN",
+      "points": 5
+    },
+    {
+      "id": 11,
+      "raceId": 2,
+      "sailorId": 30,
+      "position": 4,
+      "code": "FIN",
+      "points": 4
+    },
+    {
+      "id": 12,
+      "raceId": 2,
+      "sailorId": 31,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 13,
+      "raceId": 3,
+      "sailorId": 26,
+      "position": 5,
+      "code": "FIN",
+      "points": 5
+    },
+    {
+      "id": 14,
+      "raceId": 3,
+      "sailorId": 27,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 15,
+      "raceId": 3,
+      "sailorId": 28,
+      "position": 4,
+      "code": "FIN",
+      "points": 4
+    },
+    {
+      "id": 16,
+      "raceId": 3,
+      "sailorId": 29,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 17,
+      "raceId": 3,
+      "sailorId": 30,
+      "position": 0,
+      "code": "DNS",
+      "points": 6
+    },
+    {
+      "id": 18,
+      "raceId": 3,
+      "sailorId": 31,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 19,
+      "raceId": 4,
+      "sailorId": 26,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 20,
+      "raceId": 4,
+      "sailorId": 27,
+      "position": 4,
+      "code": "FIN",
+      "points": 4
+    },
+    {
+      "id": 21,
+      "raceId": 4,
+      "sailorId": 28,
+      "position": 5,
+      "code": "FIN",
+      "points": 5
+    },
+    {
+      "id": 22,
+      "raceId": 4,
+      "sailorId": 29,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 23,
+      "raceId": 4,
+      "sailorId": 30,
+      "position": 0,
+      "code": "RET",
+      "points": 6
+    },
+    {
+      "id": 24,
+      "raceId": 4,
+      "sailorId": 31,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 25,
+      "raceId": 5,
+      "sailorId": 26,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 26,
+      "raceId": 5,
+      "sailorId": 27,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 27,
+      "raceId": 5,
+      "sailorId": 28,
+      "position": 4,
+      "code": "FIN",
+      "points": 4
+    },
+    {
+      "id": 28,
+      "raceId": 5,
+      "sailorId": 29,
+      "position": 0,
+      "code": "DNS",
+      "points": 6
+    },
+    {
+      "id": 29,
+      "raceId": 5,
+      "sailorId": 30,
+      "position": 5,
+      "code": "FIN",
+      "points": 5
+    },
+    {
+      "id": 30,
+      "raceId": 5,
+      "sailorId": 31,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 31,
+      "raceId": 6,
+      "sailorId": 2,
+      "position": 5,
+      "code": "FIN",
+      "points": 5
+    },
+    {
+      "id": 32,
+      "raceId": 6,
+      "sailorId": 3,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 33,
+      "raceId": 6,
+      "sailorId": 19,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 34,
+      "raceId": 6,
+      "sailorId": 20,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 35,
+      "raceId": 6,
+      "sailorId": 21,
+      "position": 0,
+      "code": "DNS",
+      "points": 8
+    },
+    {
+      "id": 36,
+      "raceId": 6,
+      "sailorId": 22,
+      "position": 0,
+      "code": "RET",
+      "points": 8
+    },
+    {
+      "id": 37,
+      "raceId": 6,
+      "sailorId": 23,
+      "position": 7,
+      "code": "FIN",
+      "points": 7
+    },
+    {
+      "id": 38,
+      "raceId": 6,
+      "sailorId": 24,
+      "position": 4,
+      "code": "FIN",
+      "points": 4
+    },
+    {
+      "id": 39,
+      "raceId": 6,
+      "sailorId": 25,
+      "position": 6,
+      "code": "FIN",
+      "points": 6
+    },
+    {
+      "id": 40,
+      "raceId": 7,
+      "sailorId": 2,
+      "position": 6,
+      "code": "FIN",
+      "points": 6
+    },
+    {
+      "id": 41,
+      "raceId": 7,
+      "sailorId": 3,
+      "position": 5,
+      "code": "FIN",
+      "points": 5
+    },
+    {
+      "id": 42,
+      "raceId": 7,
+      "sailorId": 19,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 43,
+      "raceId": 7,
+      "sailorId": 20,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 44,
+      "raceId": 7,
+      "sailorId": 21,
+      "position": 4,
+      "code": "FIN",
+      "points": 4
+    },
+    {
+      "id": 45,
+      "raceId": 7,
+      "sailorId": 22,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 46,
+      "raceId": 7,
+      "sailorId": 23,
+      "position": 0,
+      "code": "DSQ",
+      "points": 8
+    },
+    {
+      "id": 47,
+      "raceId": 7,
+      "sailorId": 24,
+      "position": 7,
+      "code": "FIN",
+      "points": 7
+    },
+    {
+      "id": 48,
+      "raceId": 7,
+      "sailorId": 25,
+      "position": 0,
+      "code": "DNF",
+      "points": 8
+    },
+    {
+      "id": 49,
+      "raceId": 8,
+      "sailorId": 2,
+      "position": 0,
+      "code": "DNC",
+      "points": 7
+    },
+    {
+      "id": 50,
+      "raceId": 8,
+      "sailorId": 3,
+      "position": 0,
+      "code": "RET",
+      "points": 7
+    },
+    {
+      "id": 51,
+      "raceId": 8,
+      "sailorId": 19,
+      "position": 6,
+      "code": "FIN",
+      "points": 6
+    },
+    {
+      "id": 52,
+      "raceId": 8,
+      "sailorId": 20,
+      "position": 5,
+      "code": "FIN",
+      "points": 5
+    },
+    {
+      "id": 53,
+      "raceId": 8,
+      "sailorId": 21,
+      "position": 4,
+      "code": "FIN",
+      "points": 4
+    },
+    {
+      "id": 54,
+      "raceId": 8,
+      "sailorId": 22,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 55,
+      "raceId": 8,
+      "sailorId": 23,
+      "position": 0,
+      "code": "OCS",
+      "points": 7
+    },
+    {
+      "id": 56,
+      "raceId": 8,
+      "sailorId": 24,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 57,
+      "raceId": 8,
+      "sailorId": 25,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 58,
+      "raceId": 9,
+      "sailorId": 2,
+      "position": 6,
+      "code": "FIN",
+      "points": 6
+    },
+    {
+      "id": 59,
+      "raceId": 9,
+      "sailorId": 3,
+      "position": 7,
+      "code": "FIN",
+      "points": 7
+    },
+    {
+      "id": 60,
+      "raceId": 9,
+      "sailorId": 19,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 61,
+      "raceId": 9,
+      "sailorId": 20,
+      "position": 5,
+      "code": "FIN",
+      "points": 5
+    },
+    {
+      "id": 62,
+      "raceId": 9,
+      "sailorId": 21,
+      "position": 0,
+      "code": "DNC",
+      "points": 8
+    },
+    {
+      "id": 63,
+      "raceId": 9,
+      "sailorId": 22,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 64,
+      "raceId": 9,
+      "sailorId": 23,
+      "position": 4,
+      "code": "FIN",
+      "points": 4
+    },
+    {
+      "id": 65,
+      "raceId": 9,
+      "sailorId": 24,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 66,
+      "raceId": 9,
+      "sailorId": 25,
+      "position": 0,
+      "code": "DNS",
+      "points": 8
+    },
+    {
+      "id": 67,
+      "raceId": 10,
+      "sailorId": 2,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 68,
+      "raceId": 10,
+      "sailorId": 3,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 69,
+      "raceId": 10,
+      "sailorId": 19,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 70,
+      "raceId": 10,
+      "sailorId": 20,
+      "position": 4,
+      "code": "FIN",
+      "points": 4
+    },
+    {
+      "id": 71,
+      "raceId": 10,
+      "sailorId": 21,
+      "position": 5,
+      "code": "FIN",
+      "points": 5
+    },
+    {
+      "id": 72,
+      "raceId": 10,
+      "sailorId": 22,
+      "position": 7,
+      "code": "FIN",
+      "points": 7
+    },
+    {
+      "id": 73,
+      "raceId": 10,
+      "sailorId": 23,
+      "position": 0,
+      "code": "DSQ",
+      "points": 9
+    },
+    {
+      "id": 74,
+      "raceId": 10,
+      "sailorId": 24,
+      "position": 8,
+      "code": "FIN",
+      "points": 8
+    },
+    {
+      "id": 75,
+      "raceId": 10,
+      "sailorId": 25,
+      "position": 6,
+      "code": "FIN",
+      "points": 6
+    },
+    {
+      "id": 76,
+      "raceId": 11,
+      "sailorId": 2,
+      "position": 5,
+      "code": "FIN",
+      "points": 5
+    },
+    {
+      "id": 77,
+      "raceId": 11,
+      "sailorId": 3,
+      "position": 7,
+      "code": "FIN",
+      "points": 7
+    },
+    {
+      "id": 78,
+      "raceId": 11,
+      "sailorId": 19,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 79,
+      "raceId": 11,
+      "sailorId": 20,
+      "position": 0,
+      "code": "RET",
+      "points": 8
+    },
+    {
+      "id": 80,
+      "raceId": 11,
+      "sailorId": 21,
+      "position": 4,
+      "code": "FIN",
+      "points": 4
+    },
+    {
+      "id": 81,
+      "raceId": 11,
+      "sailorId": 22,
+      "position": 0,
+      "code": "OCS",
+      "points": 8
+    },
+    {
+      "id": 82,
+      "raceId": 11,
+      "sailorId": 23,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 83,
+      "raceId": 11,
+      "sailorId": 24,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 84,
+      "raceId": 11,
+      "sailorId": 25,
+      "position": 6,
+      "code": "FIN",
+      "points": 6
+    },
+    {
+      "id": 85,
+      "raceId": 12,
+      "sailorId": 2,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 86,
+      "raceId": 12,
+      "sailorId": 3,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 87,
+      "raceId": 12,
+      "sailorId": 19,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 88,
+      "raceId": 12,
+      "sailorId": 20,
+      "position": 5,
+      "code": "FIN",
+      "points": 5
+    },
+    {
+      "id": 89,
+      "raceId": 12,
+      "sailorId": 21,
+      "position": 6,
+      "code": "FIN",
+      "points": 6
+    },
+    {
+      "id": 90,
+      "raceId": 12,
+      "sailorId": 22,
+      "position": 7,
+      "code": "FIN",
+      "points": 7
+    },
+    {
+      "id": 91,
+      "raceId": 12,
+      "sailorId": 23,
+      "position": 0,
+      "code": "RET",
+      "points": 8
+    },
+    {
+      "id": 92,
+      "raceId": 12,
+      "sailorId": 24,
+      "position": 0,
+      "code": "DNS",
+      "points": 8
+    },
+    {
+      "id": 93,
+      "raceId": 12,
+      "sailorId": 25,
+      "position": 4,
+      "code": "FIN",
+      "points": 4
+    },
+    {
+      "id": 94,
+      "raceId": 13,
+      "sailorId": 2,
+      "position": 5,
+      "code": "FIN",
+      "points": 5
+    },
+    {
+      "id": 95,
+      "raceId": 13,
+      "sailorId": 3,
+      "position": 4,
+      "code": "FIN",
+      "points": 4
+    },
+    {
+      "id": 96,
+      "raceId": 13,
+      "sailorId": 19,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 97,
+      "raceId": 13,
+      "sailorId": 20,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 98,
+      "raceId": 13,
+      "sailorId": 21,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 99,
+      "raceId": 13,
+      "sailorId": 22,
+      "position": 6,
+      "code": "FIN",
+      "points": 6
+    },
+    {
+      "id": 100,
+      "raceId": 13,
+      "sailorId": 23,
+      "position": 8,
+      "code": "FIN",
+      "points": 8
+    },
+    {
+      "id": 101,
+      "raceId": 13,
+      "sailorId": 24,
+      "position": 7,
+      "code": "FIN",
+      "points": 7
+    },
+    {
+      "id": 102,
+      "raceId": 13,
+      "sailorId": 25,
+      "position": 0,
+      "code": "OCS",
+      "points": 9
+    },
+    {
+      "id": 103,
+      "raceId": 14,
+      "sailorId": 2,
+      "position": 4,
+      "code": "FIN",
+      "points": 4
+    },
+    {
+      "id": 104,
+      "raceId": 14,
+      "sailorId": 3,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 105,
+      "raceId": 14,
+      "sailorId": 19,
+      "position": 6,
+      "code": "FIN",
+      "points": 6
+    },
+    {
+      "id": 106,
+      "raceId": 14,
+      "sailorId": 20,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 107,
+      "raceId": 14,
+      "sailorId": 21,
+      "position": 5,
+      "code": "FIN",
+      "points": 5
+    },
+    {
+      "id": 108,
+      "raceId": 14,
+      "sailorId": 22,
+      "position": 0,
+      "code": "DNS",
+      "points": 8
+    },
+    {
+      "id": 109,
+      "raceId": 14,
+      "sailorId": 23,
+      "position": 7,
+      "code": "FIN",
+      "points": 7
+    },
+    {
+      "id": 110,
+      "raceId": 14,
+      "sailorId": 24,
+      "position": 0,
+      "code": "DSQ",
+      "points": 8
+    },
+    {
+      "id": 111,
+      "raceId": 14,
+      "sailorId": 25,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 112,
+      "raceId": 15,
+      "sailorId": 2,
+      "position": 0,
+      "code": "DNF",
+      "points": 7
+    },
+    {
+      "id": 113,
+      "raceId": 15,
+      "sailorId": 3,
+      "position": 0,
+      "code": "DNS",
+      "points": 7
+    },
+    {
+      "id": 114,
+      "raceId": 15,
+      "sailorId": 19,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 115,
+      "raceId": 15,
+      "sailorId": 20,
+      "position": 6,
+      "code": "FIN",
+      "points": 6
+    },
+    {
+      "id": 116,
+      "raceId": 15,
+      "sailorId": 21,
+      "position": 5,
+      "code": "FIN",
+      "points": 5
+    },
+    {
+      "id": 117,
+      "raceId": 15,
+      "sailorId": 22,
+      "position": 0,
+      "code": "RET",
+      "points": 7
+    },
+    {
+      "id": 118,
+      "raceId": 15,
+      "sailorId": 23,
+      "position": 4,
+      "code": "FIN",
+      "points": 4
+    },
+    {
+      "id": 119,
+      "raceId": 15,
+      "sailorId": 24,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 120,
+      "raceId": 15,
+      "sailorId": 25,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 121,
+      "raceId": 16,
+      "sailorId": 1,
+      "position": 0,
+      "code": "OCS",
+      "points": 3
+    },
+    {
+      "id": 122,
+      "raceId": 16,
+      "sailorId": 4,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 123,
+      "raceId": 16,
+      "sailorId": 5,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 124,
+      "raceId": 17,
+      "sailorId": 1,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 125,
+      "raceId": 17,
+      "sailorId": 4,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 126,
+      "raceId": 17,
+      "sailorId": 5,
+      "position": 0,
+      "code": "DNC",
+      "points": 3
+    },
+    {
+      "id": 127,
+      "raceId": 18,
+      "sailorId": 1,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 128,
+      "raceId": 18,
+      "sailorId": 4,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 129,
+      "raceId": 18,
+      "sailorId": 5,
+      "position": 0,
+      "code": "DSQ",
+      "points": 3
+    },
+    {
+      "id": 130,
+      "raceId": 19,
+      "sailorId": 1,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 131,
+      "raceId": 19,
+      "sailorId": 4,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 132,
+      "raceId": 19,
+      "sailorId": 5,
+      "position": 0,
+      "code": "DSQ",
+      "points": 3
+    },
+    {
+      "id": 133,
+      "raceId": 20,
+      "sailorId": 1,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 134,
+      "raceId": 20,
+      "sailorId": 4,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 135,
+      "raceId": 20,
+      "sailorId": 5,
+      "position": 0,
+      "code": "DNS",
+      "points": 3
+    },
+    {
+      "id": 136,
+      "raceId": 21,
+      "sailorId": 2,
+      "position": 0,
+      "code": "OCS",
+      "points": 4
+    },
+    {
+      "id": 137,
+      "raceId": 21,
+      "sailorId": 3,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 138,
+      "raceId": 21,
+      "sailorId": 19,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 139,
+      "raceId": 21,
+      "sailorId": 20,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 140,
+      "raceId": 22,
+      "sailorId": 2,
+      "position": 0,
+      "code": "OCS",
+      "points": 4
+    },
+    {
+      "id": 141,
+      "raceId": 22,
+      "sailorId": 3,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 142,
+      "raceId": 22,
+      "sailorId": 19,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 143,
+      "raceId": 22,
+      "sailorId": 20,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 144,
+      "raceId": 23,
+      "sailorId": 2,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 145,
+      "raceId": 23,
+      "sailorId": 3,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 146,
+      "raceId": 23,
+      "sailorId": 19,
+      "position": 0,
+      "code": "DNS",
+      "points": 3
+    },
+    {
+      "id": 147,
+      "raceId": 23,
+      "sailorId": 20,
+      "position": 0,
+      "code": "DNF",
+      "points": 3
+    },
+    {
+      "id": 148,
+      "raceId": 24,
+      "sailorId": 2,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 149,
+      "raceId": 24,
+      "sailorId": 3,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 150,
+      "raceId": 24,
+      "sailorId": 19,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 151,
+      "raceId": 24,
+      "sailorId": 20,
+      "position": 0,
+      "code": "DNS",
+      "points": 4
+    },
+    {
+      "id": 152,
+      "raceId": 25,
+      "sailorId": 2,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 153,
+      "raceId": 25,
+      "sailorId": 3,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 154,
+      "raceId": 25,
+      "sailorId": 19,
+      "position": 0,
+      "code": "DNF",
+      "points": 3
+    },
+    {
+      "id": 155,
+      "raceId": 25,
+      "sailorId": 20,
+      "position": 0,
+      "code": "OCS",
+      "points": 3
+    },
+    {
+      "id": 156,
+      "raceId": 26,
+      "sailorId": 26,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 157,
+      "raceId": 26,
+      "sailorId": 27,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 158,
+      "raceId": 26,
+      "sailorId": 28,
+      "position": 0,
+      "code": "DNF",
+      "points": 6
+    },
+    {
+      "id": 159,
+      "raceId": 26,
+      "sailorId": 29,
+      "position": 5,
+      "code": "FIN",
+      "points": 5
+    },
+    {
+      "id": 160,
+      "raceId": 26,
+      "sailorId": 30,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 161,
+      "raceId": 26,
+      "sailorId": 31,
+      "position": 4,
+      "code": "FIN",
+      "points": 4
+    },
+    {
+      "id": 162,
+      "raceId": 27,
+      "sailorId": 26,
+      "position": 0,
+      "code": "DNC",
+      "points": 5
+    },
+    {
+      "id": 163,
+      "raceId": 27,
+      "sailorId": 27,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 164,
+      "raceId": 27,
+      "sailorId": 28,
+      "position": 4,
+      "code": "FIN",
+      "points": 4
+    },
+    {
+      "id": 165,
+      "raceId": 27,
+      "sailorId": 29,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 166,
+      "raceId": 27,
+      "sailorId": 30,
+      "position": 0,
+      "code": "RET",
+      "points": 5
+    },
+    {
+      "id": 167,
+      "raceId": 27,
+      "sailorId": 31,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 168,
+      "raceId": 28,
+      "sailorId": 26,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 169,
+      "raceId": 28,
+      "sailorId": 27,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 170,
+      "raceId": 28,
+      "sailorId": 28,
+      "position": 0,
+      "code": "RET",
+      "points": 5
+    },
+    {
+      "id": 171,
+      "raceId": 28,
+      "sailorId": 29,
+      "position": 4,
+      "code": "FIN",
+      "points": 4
+    },
+    {
+      "id": 172,
+      "raceId": 28,
+      "sailorId": 30,
+      "position": 0,
+      "code": "DSQ",
+      "points": 5
+    },
+    {
+      "id": 173,
+      "raceId": 28,
+      "sailorId": 31,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 174,
+      "raceId": 29,
+      "sailorId": 26,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    },
+    {
+      "id": 175,
+      "raceId": 29,
+      "sailorId": 27,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 176,
+      "raceId": 29,
+      "sailorId": 28,
+      "position": 5,
+      "code": "FIN",
+      "points": 5
+    },
+    {
+      "id": 177,
+      "raceId": 29,
+      "sailorId": 29,
+      "position": 0,
+      "code": "DNC",
+      "points": 6
+    },
+    {
+      "id": 178,
+      "raceId": 29,
+      "sailorId": 30,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 179,
+      "raceId": 29,
+      "sailorId": 31,
+      "position": 4,
+      "code": "FIN",
+      "points": 4
+    },
+    {
+      "id": 180,
+      "raceId": 30,
+      "sailorId": 26,
+      "position": 0,
+      "code": "DSQ",
+      "points": 5
+    },
+    {
+      "id": 181,
+      "raceId": 30,
+      "sailorId": 27,
+      "position": 1,
+      "code": "FIN",
+      "points": 1
+    },
+    {
+      "id": 182,
+      "raceId": 30,
+      "sailorId": 28,
+      "position": 0,
+      "code": "DNF",
+      "points": 5
+    },
+    {
+      "id": 183,
+      "raceId": 30,
+      "sailorId": 29,
+      "position": 3,
+      "code": "FIN",
+      "points": 3
+    },
+    {
+      "id": 184,
+      "raceId": 30,
+      "sailorId": 30,
+      "position": 4,
+      "code": "FIN",
+      "points": 4
+    },
+    {
+      "id": 185,
+      "raceId": 30,
+      "sailorId": 31,
+      "position": 2,
+      "code": "FIN",
+      "points": 2
+    }
+  ]
+}

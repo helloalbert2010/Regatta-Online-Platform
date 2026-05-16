@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>推文编辑 - 在线观赛管理后台</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background: #f5f7fa;
+            min-height: 100vh;
+        }
+
+        .header {
+            background: #fff;
+            border-bottom: 1px solid #e5e7eb;
+            padding: 0 24px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .back-link {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            color: #6b7280;
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+
+        .back-link:hover {
+            color: #2563eb;
+        }
+
+        .page-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: #111827;
+        }
+
+        .header-actions {
+            display: flex;
+            gap: 12px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 24px auto;
+            padding: 0 24px;
+        }
+
+        .editor-card {
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        .form-section {
+            padding: 24px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .form-section:last-child {
+            border-bottom: none;
+        }
+
+        .section-title {
+            font-size: 14px;
+            font-weight: 600;
+            color: #374151;
+            margin-bottom: 16px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+
+        .form-group {
+            margin-bottom: 16px;
+        }
+
+        .form-group:last-child {
+            margin-bottom: 0;
+        }
+
+        label {
+            display: block;
+            font-size: 14px;
+            font-weight: 500;
+            color: #374151;
+            margin-bottom: 6px;
+        }
+
+        label.required::after {
+            content: ' *';
+            color: #ef4444;
+        }
+
+        input[type="text"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            font-size: 14px;
+            transition: border-color 0.2s;
+        }
+
+        input[type="text"]:focus,
+        textarea:focus,
+        select:focus {
+            outline: none;
+            border-color: #2563eb;
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+        }
+
+        .hint {
+            display: block;
+            font-size: 12px;
+            color: #6b7280;
+            margin-top: 4px;
+        }
+
+        .cover-upload {
+            border: 2px dashed #d1d5db;
+            border-radius: 8px;
+            padding: 32px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .cover-upload:hover {
+            border-color: #2563eb;
+            background: #f9fafb;
+        }
+
+        .cover-upload.has-image {
+            padding: 16px;
+        }
+
+        .cover-preview {
+            max-width: 100%;
+            max-height: 400px;
+            border-radius: 4px;
+            margin-bottom: 12px;
+        }
+
+        .upload-btn {
+            display: inline-block;
+            padding: 8px 16px;
+            background: #3b82f6;
+            color: #fff;
+            border-radius: 6px;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        .file-input {
+            display: none;
+        }
+
+        .delete-cover-btn {
+            padding: 6px 12px;
+            background: #ef4444;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            font-size: 13px;
+            cursor: pointer;
+            margin-left: 8px;
+        }
+
+        .checkbox-label {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            cursor: pointer;
+        }
+
+        .checkbox-label input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            cursor: pointer;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .btn-secondary {
+            background: #f3f4f6;
+            color: #374151;
+        }
+
+        .btn-secondary:hover {
+            background: #e5e7eb;
+        }
+
+        .btn-primary {
+            background: #2563eb;
+            color: #fff;
+        }
+
+        .btn-primary:hover {
+            background: #1d4ed8;
+        }
+
+        .btn-danger {
+            background: #ef4444;
+            color: #fff;
+        }
+
+        .btn-danger:hover {
+            background: #dc2626;
+        }
+
+        .loading {
+            display: none;
+            text-align: center;
+            padding: 20px;
+            color: #6b7280;
+        }
+
+        .loading.active {
+            display: block;
+        }
+
+        .spinner {
+            border: 3px solid #f3f4f6;
+            border-top: 3px solid #2563eb;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 12px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .status-badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: 500;
+        }
+
+        .status-draft {
+            background: #fef3c7;
+            color: #92400e;
+        }
+
+        .status-published {
+            background: #d1fae5;
+            color: #065f46;
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 40px 20px;
+            color: #9ca3af;
+        }
+
+        .empty-state::before {
+            content: '📝';
+            display: block;
+            font-size: 48px;
+            margin-bottom: 12px;
+        }
+    </style>
+    <!-- TinyMCE 富文本编辑器 (版本5，无需API key) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tinymce/5.10.9/tinymce.min.js"></script>
+</head>
+<body>
+    <div class="header">
+        <div class="header-left">
+            <a href="admin.html" class="back-link">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <path d="M12.5 15.833L8.16699 11.5L12.5 7.16699" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                返回管理后台
+            </a>
+            <h1 class="page-title" id="pageTitle">新建推文</h1>
+        </div>
+        <div class="header-actions">
+            <button type="button" class="btn btn-secondary" onclick="saveDraft()">保存草稿</button>
+            <button type="button" class="btn btn-primary" onclick="publishPost()">发布</button>
+        </div>
+    </div>
+
+    <div class="loading" id="loading">
+        <div class="spinner"></div>
+        <div>加载中...</div>
+    </div>
+
+    <div class="container" id="editorContainer" style="display: none;">
+        <div class="editor-card">
+            <form id="postForm">
+                <input type="hidden" id="postId">
+                <input type="hidden" id="postOrder">
+
+                <!-- 基本信息 -->
+                <div class="form-section">
+                    <div class="section-title">基本信息</div>
+
+                    <div class="form-group">
+                        <label class="required">标题</label>
+                        <input type="text" id="postTitle" required placeholder="请输入推文标题">
+                    </div>
+
+                    <div class="form-group">
+                        <label>状态</label>
+                        <select id="postStatus">
+                            <option value="draft">草稿</option>
+                            <option value="published">已发布</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>摘要</label>
+                        <textarea id="postExcerpt" rows="3" placeholder="请输入推文摘要（选填）"></textarea>
+                        <span class="hint">摘要将显示在推文列表和首页轮播中</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="postFeatured">
+                            <span>设为推荐（显示在首页轮播中）</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- 封面图片 -->
+                <div class="form-section">
+                    <div class="section-title">封面图片</div>
+
+                    <div class="form-group">
+                        <div class="cover-upload" id="coverUpload">
+                            <div id="coverPlaceholder">
+                                <div style="font-size: 48px; margin-bottom: 12px;">📷</div>
+                                <div style="color: #6b7280; margin-bottom: 16px;">点击或拖拽上传封面图片</div>
+                                <button type="button" class="upload-btn">选择图片</button>
+                                <span class="hint">推荐尺寸: 1200×630px | 最大文件: 5MB</span>
+                            </div>
+                            <div id="coverPreview" style="display: none;">
+                                <img id="coverImage" class="cover-preview" src="" alt="封面预览">
+                                <div>
+                                    <button type="button" class="upload-btn" onclick="document.getElementById('coverInput').click()">更换图片</button>
+                                    <button type="button" class="delete-cover-btn" id="deleteCoverBtn">删除</button>
+                                </div>
+                            </div>
+                        </div>
+                        <input type="file" id="coverInput" class="file-input" accept="image/jpeg,image/jpg,image/png,image/gif,image/webp">
+                        <input type="hidden" id="postCoverImage">
+                    </div>
+                </div>
+
+                <!-- Hero背景图片 -->
+                <div class="form-section">
+                    <div class="section-title">详情页Hero背景图片</div>
+
+                    <div class="form-group">
+                        <div class="cover-upload" id="heroUpload">
+                            <div id="heroPlaceholder">
+                                <div style="font-size: 48px; margin-bottom: 12px;">🖼️</div>
+                                <div style="color: #6b7280; margin-bottom: 16px;">点击或拖拽上传Hero背景图片</div>
+                                <button type="button" class="upload-btn">选择图片</button>
+                                <span class="hint">推荐尺寸: 1920×600px | 最大文件: 5MB | 如不上传将使用默认渐变色</span>
+                            </div>
+                            <div id="heroPreview" style="display: none;">
+                                <img id="heroImage" class="cover-preview" src="" alt="Hero背景预览">
+                                <div>
+                                    <button type="button" class="upload-btn" onclick="document.getElementById('heroInput').click()">更换图片</button>
+                                    <button type="button" class="delete-cover-btn" id="deleteHeroBtn">删除</button>
+                                </div>
+                            </div>
+                        </div>
+                        <input type="file" id="heroInput" class="file-input" accept="image/jpeg,image/jpg,image/png,image/gif,image/webp">
+                        <input type="hidden" id="postHeroImage">
+                    </div>
+                </div>
+
+                <!-- 正文内容 -->
+                <div class="form-section">
+                    <div class="section-title">正文内容</div>
+                    <div class="form-group">
+                        <textarea id="postContentEditor"></textarea>
+                        <span class="hint">支持富文本编辑：标题、格式、图片、表格等</span>
+                    </div>
+                </div>
+
+                <!-- 底部操作 -->
+                <div class="form-section" style="background: #f9fafb;">
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div>
+                            <span id="saveStatus" style="font-size: 13px; color: #6b7280;"></span>
+                        </div>
+                        <div style="display: flex; gap: 12px;">
+                            <button type="button" class="btn btn-secondary" onclick="window.location.href='admin.html'">取消</button>
+                            <button type="button" class="btn btn-primary" onclick="savePost(true)">保存并发布</button>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        const API_BASE = 'http://localhost:3000/api';
+        let currentPost = null;
+
+        // 从URL获取参数
+        function getUrlParam(name) {
+            const urlParams = new URLSearchParams(window.location.search);
+            return urlParams.get(name);
+        }
+
+        // 检查登录状态
+        function checkAuth() {
+            const token = localStorage.getItem('token');
+            const user = localStorage.getItem('user');
+            console.log('当前token:', token);
+            console.log('当前user:', user);
+
+            if (!token || !user) {
+                alert('未登录或登录已过期，请重新登录');
+                window.location.href = 'admin.html';
+                return false;
+            }
+            return true;
+        }
+
+        // 初始化页面
+        async function initPage() {
+            // 检查登录状态
+            if (!checkAuth()) {
+                return;
+            }
+
+            const postId = getUrlParam('id');
+
+            if (postId) {
+                // 编辑模式
+                document.getElementById('pageTitle').textContent = '编辑推文';
+                document.getElementById('loading').classList.add('active');
+
+                try {
+                    const response = await fetch(`${API_BASE}/posts/by-id/${postId}`);
+                    const data = await response.json();
+
+                    if (data.success && data.data.post) {
+                        currentPost = data.data.post;
+                        loadPostData(currentPost);
+                    } else {
+                        alert('推文不存在');
+                        window.location.href = 'admin.html';
+                        return;
+                    }
+                } catch (error) {
+                    console.error('加载推文失败:', error);
+                    alert('加载推文失败');
+                    window.location.href = 'admin.html';
+                    return;
+                }
+
+                document.getElementById('loading').classList.remove('active');
+            }
+
+            document.getElementById('editorContainer').style.display = 'block';
+            initTinyMCE();
+        }
+
+        // 加载推文数据
+        function loadPostData(post) {
+            document.getElementById('postId').value = post.id;
+            document.getElementById('postOrder').value = post.order !== undefined ? post.order : 0;
+            document.getElementById('postTitle').value = post.title;
+            document.getElementById('postStatus').value = post.status;
+            document.getElementById('postExcerpt').value = post.excerpt || '';
+            document.getElementById('postFeatured').checked = post.featured || false;
+            document.getElementById('postCoverImage').value = post.coverImage || '';
+            document.getElementById('postHeroImage').value = post.heroImage || '';
+
+            // 显示封面
+            if (post.coverImage) {
+                showCoverPreview(post.coverImage);
+            }
+
+            // 显示Hero背景
+            if (post.heroImage) {
+                showHeroPreview(post.heroImage);
+            }
+        }
+
+        // 显示封面预览
+        function showCoverPreview(imageUrl) {
+            document.getElementById('coverPlaceholder').style.display = 'none';
+            document.getElementById('coverPreview').style.display = 'block';
+            document.getElementById('coverImage').src = imageUrl;
+            document.getElementById('postCoverImage').value = imageUrl;
+            document.getElementById('deleteCoverBtn').style.display = 'inline-block';
+            document.getElementById('coverUpload').classList.add('has-image');
+        }
+
+        // 隐藏封面预览
+        function hideCoverPreview() {
+            document.getElementById('coverPlaceholder').style.display = 'block';
+            document.getElementById('coverPreview').style.display = 'none';
+            document.getElementById('coverImage').src = '';
+            document.getElementById('postCoverImage').value = '';
+            document.getElementById('deleteCoverBtn').style.display = 'none';
+            document.getElementById('coverUpload').classList.remove('has-image');
+        }
+
+        // 初始化TinyMCE编辑器
+        function initTinyMCE() {
+            if (typeof tinymce !== 'undefined') {
+                tinymce.init({
+                    selector: '#postContentEditor',
+                    height: 600,
+                    menubar: 'edit view insert format tools table',
+                    plugins: [
+                        'advlist', 'autolink', 'lists', 'link', 'image', 'table', 'media',
+                        'code', 'fullscreen', 'preview', 'searchreplace', 'wordcount'
+                    ],
+                    toolbar: 'undo redo | formatselect | bold italic | alignleft aligncenter alignright | bullist numlist | link image table | code fullscreen preview',
+                    images_upload_handler: function(blobInfo, success, failure) {
+                        const formData = new FormData();
+                        formData.append('image', blobInfo.blob(), blobInfo.filename());
+
+                        const token = localStorage.getItem('token');
+                        console.log('TinyMCE上传图片，token:', token);
+
+                        fetch(API_BASE + '/posts/content/upload', {
+                            method: 'POST',
+                            headers: {
+                                'Authorization': token
+                            },
+                            body: formData
+                        })
+                        .then(r => {
+                            console.log('TinyMCE上传响应状态:', r.status);
+                            return r.json();
+                        })
+                        .then(data => {
+                            console.log('TinyMCE上传响应数据:', data);
+                            if (data.success && data.data.location) {
+                                success(data.data.location);
+                            } else {
+                                failure('图片上传失败');
+                            }
+                        })
+                        .catch(err => {
+                            console.error('TinyMCE上传失败:', err);
+                            failure('图片上传失败: ' + err.message);
+                        });
+                    },
+                    relative_urls: false,
+                    remove_script_host: false,
+                    convert_urls: true,
+                    setup: function(editor) {
+                        editor.on('init', function() {
+                            if (currentPost && currentPost.content) {
+                                editor.setContent(currentPost.content);
+                            }
+                        });
+                    }
+                });
+            }
+        }
+
+        // 上传封面图片
+        async function uploadCoverImage(file) {
+            const formData = new FormData();
+            formData.append('image', file);
+
+            const token = localStorage.getItem('token');
+            console.log('上传封面图片，token:', token);
+
+            try {
+                const response = await fetch(`${API_BASE}/posts/cover/upload`, {
+                    method: 'POST',
+                    headers: {
+                        'Authorization': token
+                    },
+                    body: formData
+                });
+
+                console.log('上传响应状态:', response.status);
+
+                const data = await response.json();
+                console.log('上传响应数据:', data);
+
+                if (data.success && data.data.imagePath) {
+                    showCoverPreview(data.data.imagePath);
+                    updateSaveStatus('封面图片上传成功');
+                } else {
+                    alert('上传失败：' + (data.message || '未知错误'));
+                }
+            } catch (error) {
+                console.error('上传失败:', error);
+                alert('上传失败，请稍后重试');
+            }
+        }
+
+        // 删除封面图片
+        async function deleteCoverImage() {
+            const coverImage = document.getElementById('postCoverImage').value;
+            if (!coverImage) {
+                hideCoverPreview();
+                return;
+            }
+
+            if (!confirm('确定要删除封面图片吗？')) {
+                return;
+            }
+
+            try {
+                const filename = coverImage.split('/').pop();
+                await fetch(`${API_BASE}/posts/images/${filename}`, {
+                    method: 'DELETE',
+                    headers: {
+                        'Authorization': localStorage.getItem('token')
+                    }
+                });
+
+                hideCoverPreview();
+                updateSaveStatus('封面图片已删除');
+            } catch (error) {
+                console.error('删除失败:', error);
+                alert('删除失败，请稍后重试');
+            }
+        }
+
+        // 显示Hero背景预览
+        function showHeroPreview(imageUrl) {
+            document.getElementById('heroPlaceholder').style.display = 'none';
+            document.getElementById('heroPreview').style.display = 'block';
+            document.getElementById('heroImage').src = imageUrl;
+            document.getElementById('postHeroImage').value = imageUrl;
+            document.getElementById('deleteHeroBtn').style.display = 'inline-block';
+            document.getElementById('heroUpload').classList.add('has-image');
+        }
+
+        // 隐藏Hero背景预览
+        function hideHeroPreview() {
+            document.getElementById('heroPlaceholder').style.display = 'block';
+            document.getElementById('heroPreview').style.display = 'none';
+            document.getElementById('heroImage').src = '';
+            document.getElementById('postHeroImage').value = '';
+            document.getElementById('deleteHeroBtn').style.display = 'none';
+            document.getElementById('heroUpload').classList.remove('has-image');
+        }
+
+        // 上传Hero背景图片
+        async function uploadHeroImage(file) {
+            const formData = new FormData();
+            formData.append('image', file);
+
+            const token = localStorage.getItem('token');
+            console.log('上传Hero背景图片，token:', token);
+
+            try {
+                const response = await fetch(`${API_BASE}/posts/cover/upload`, {
+                    method: 'POST',
+                    headers: {
+                        'Authorization': token
+                    },
+                    body: formData
+                });
+
+                console.log('Hero上传响应状态:', response.status);
+
+                const data = await response.json();
+                console.log('Hero上传响应数据:', data);
+
+                if (data.success && data.data.imagePath) {
+                    showHeroPreview(data.data.imagePath);
+                    updateSaveStatus('Hero背景图片上传成功');
+                } else {
+                    alert('上传失败：' + (data.message || '未知错误'));
+                }
+            } catch (error) {
+                console.error('Hero上传失败:', error);
+                alert('上传失败，请稍后重试');
+            }
+        }
+
+        // 删除Hero背景图片
+        async function deleteHeroImage() {
+            const heroImage = document.getElementById('postHeroImage').value;
+            if (!heroImage) {
+                hideHeroPreview();
+                return;
+            }
+
+            if (!confirm('确定要删除Hero背景图片吗？')) {
+                return;
+            }
+
+            try {
+                const filename = heroImage.split('/').pop();
+                await fetch(`${API_BASE}/posts/images/${filename}`, {
+                    method: 'DELETE',
+                    headers: {
+                        'Authorization': localStorage.getItem('token')
+                    }
+                });
+
+                hideHeroPreview();
+                updateSaveStatus('Hero背景图片已删除');
+            } catch (error) {
+                console.error('删除Hero背景失败:', error);
+                alert('删除失败，请稍后重试');
+            }
+        }
+
+        // 更新保存状态
+        function updateSaveStatus(message) {
+            const statusEl = document.getElementById('saveStatus');
+            statusEl.textContent = message;
+            setTimeout(() => {
+                statusEl.textContent = '';
+            }, 3000);
+        }
+
+        // 保存推文
+        async function savePost(publish = false) {
+            event.preventDefault();
+
+            const postId = document.getElementById('postId').value;
+            const isEdit = !!postId;
+
+            const postData = {
+                title: document.getElementById('postTitle').value,
+                category: '新闻',
+                status: publish ? 'published' : document.getElementById('postStatus').value,
+                excerpt: document.getElementById('postExcerpt').value,
+                coverImage: document.getElementById('postCoverImage').value,
+                heroImage: document.getElementById('postHeroImage').value,
+                featured: document.getElementById('postFeatured').checked,
+                content: typeof tinymce !== 'undefined' ? tinymce.get('postContentEditor').getContent() : ''
+            };
+
+            // 如果是编辑模式，保留order字段
+            if (isEdit) {
+                const postOrder = document.getElementById('postOrder').value;
+                if (postOrder !== '') {
+                    postData.order = parseInt(postOrder);
+                }
+            }
+
+            // 验证
+            if (!postData.title.trim()) {
+                alert('请输入标题');
+                return;
+            }
+
+            if (!postData.content.trim()) {
+                alert('请输入正文内容');
+                return;
+            }
+
+            const url = isEdit ? `${API_BASE}/posts/${postId}` : `${API_BASE}/posts`;
+            const method = isEdit ? 'PUT' : 'POST';
+
+            try {
+                const response = await fetch(url, {
+                    method: method,
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Authorization': localStorage.getItem('token')
+                    },
+                    body: JSON.stringify(postData)
+                });
+
+                const data = await response.json();
+
+                if (data.success) {
+                    alert(publish ? '发布成功！' : '保存成功！');
+                    window.location.href = 'admin.html';
+                } else {
+                    alert('操作失败：' + (data.message || '未知错误'));
+                }
+            } catch (error) {
+                console.error('保存失败:', error);
+                alert('保存失败，请稍后重试');
+            }
+        }
+
+        // 保存草稿
+        function saveDraft() {
+            savePost(false);
+        }
+
+        // 发布推文
+        function publishPost() {
+            savePost(true);
+        }
+
+        // 封面上传相关事件
+        document.addEventListener('DOMContentLoaded', function() {
+            initPage();
+
+            // 点击上传区域
+            document.getElementById('coverUpload').addEventListener('click', function(e) {
+                if (e.target.tagName !== 'BUTTON') {
+                    document.getElementById('coverInput').click();
+                }
+            });
+
+            // 文件选择
+            document.getElementById('coverInput').addEventListener('change', function(e) {
+                const file = e.target.files[0];
+                if (file) {
+                    // 验证文件
+                    if (!file.type.startsWith('image/')) {
+                        alert('请选择图片文件');
+                        return;
+                    }
+
+                    if (file.size > 5 * 1024 * 1024) {
+                        alert('文件大小不能超过5MB');
+                        return;
+                    }
+
+                    uploadCoverImage(file);
+                }
+            });
+
+            // 拖拽上传
+            const uploadArea = document.getElementById('coverUpload');
+
+            uploadArea.addEventListener('dragover', function(e) {
+                e.preventDefault();
+                this.style.borderColor = '#2563eb';
+                this.style.background = '#f9fafb';
+            });
+
+            uploadArea.addEventListener('dragleave', function(e) {
+                e.preventDefault();
+                this.style.borderColor = '#d1d5db';
+                this.style.background = '';
+            });
+
+            uploadArea.addEventListener('drop', function(e) {
+                e.preventDefault();
+                this.style.borderColor = '#d1d5db';
+                this.style.background = '';
+
+                const file = e.dataTransfer.files[0];
+                if (file) {
+                    if (!file.type.startsWith('image/')) {
+                        alert('请选择图片文件');
+                        return;
+                    }
+
+                    if (file.size > 5 * 1024 * 1024) {
+                        alert('文件大小不能超过5MB');
+                        return;
+                    }
+
+                    uploadCoverImage(file);
+                }
+            });
+
+            // 删除封面按钮
+            document.getElementById('deleteCoverBtn').addEventListener('click', deleteCoverImage);
+
+            // Hero背景图片上传事件
+            // 点击上传区域
+            document.getElementById('heroUpload').addEventListener('click', function(e) {
+                if (e.target.tagName !== 'BUTTON') {
+                    document.getElementById('heroInput').click();
+                }
+            });
+
+            // 文件选择
+            document.getElementById('heroInput').addEventListener('change', function(e) {
+                const file = e.target.files[0];
+                if (file) {
+                    // 验证文件
+                    if (!file.type.startsWith('image/')) {
+                        alert('请选择图片文件');
+                        return;
+                    }
+
+                    if (file.size > 5 * 1024 * 1024) {
+                        alert('文件大小不能超过5MB');
+                        return;
+                    }
+
+                    uploadHeroImage(file);
+                }
+            });
+
+            // 拖拽上传
+            const heroUploadArea = document.getElementById('heroUpload');
+
+            heroUploadArea.addEventListener('dragover', function(e) {
+                e.preventDefault();
+                this.style.borderColor = '#2563eb';
+                this.style.background = '#f9fafb';
+            });
+
+            heroUploadArea.addEventListener('dragleave', function(e) {
+                e.preventDefault();
+                this.style.borderColor = '#d1d5db';
+                this.style.background = '';
+            });
+
+            heroUploadArea.addEventListener('drop', function(e) {
+                e.preventDefault();
+                this.style.borderColor = '#d1d5db';
+                this.style.background = '';
+
+                const file = e.dataTransfer.files[0];
+                if (file) {
+                    if (!file.type.startsWith('image/')) {
+                        alert('请选择图片文件');
+                        return;
+                    }
+
+                    if (file.size > 5 * 1024 * 1024) {
+                        alert('文件大小不能超过5MB');
+                        return;
+                    }
+
+                    uploadHeroImage(file);
+                }
+            });
+
+            // 删除Hero背景按钮
+            document.getElementById('deleteHeroBtn').addEventListener('click', deleteHeroImage);
+        });
+    </script>
+</body>
+</html>

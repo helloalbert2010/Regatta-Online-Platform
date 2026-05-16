@@ -1,0 +1,1950 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>管理后台 - 深圳青少年帆船赛事</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-blue: #00A2DE;
+            --dark-blue: #002855;
+            --gray-100: #f8f9fa;
+            --gray-200: #e9ecef;
+            --gray-300: #dee2e6;
+            --gray-600: #6c757d;
+            --gray-800: #343a40;
+            --gray-900: #212529;
+            --white: #ffffff;
+            --shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+            background: var(--gray-100);
+            color: var(--gray-900);
+            line-height: 1.6;
+        }
+
+        /* 顶部导航 */
+        .top-nav {
+            background: var(--dark-blue);
+            color: var(--white);
+            padding: 0 20px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .top-nav .logo {
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        .top-nav .user-info {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .top-nav a {
+            color: var(--white);
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        /* 登录页面 */
+        .login-container {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, var(--dark-blue) 0%, #004080 100%);
+        }
+
+        .login-box {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+            width: 100%;
+            max-width: 400px;
+        }
+
+        .login-box h2 {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 24px;
+            color: var(--gray-900);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--gray-700);
+            margin-bottom: 8px;
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid var(--gray-300);
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary-blue);
+        }
+
+        .btn {
+            padding: 12px 24px;
+            font-size: 14px;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 4px;
+            border: none;
+            cursor: pointer;
+            transition: all 0.2s;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: var(--primary-blue);
+            color: var(--white);
+        }
+
+        /* 登录表单的全宽按钮 */
+        .login-box .btn-primary {
+            width: 100%;
+        }
+
+        .btn-primary:hover {
+            background: #008CC4;
+        }
+
+        .btn-secondary {
+            background: var(--gray-200);
+            color: var(--gray-800);
+            padding: 8px 16px;
+            font-size: 13px;
+        }
+
+        .btn-danger {
+            background: #dc3545;
+            color: var(--white);
+            padding: 8px 16px;
+            font-size: 13px;
+        }
+
+        .btn-featured {
+            background: #ffc107;
+            color: #212529;
+            padding: 8px 16px;
+            font-size: 13px;
+        }
+
+        .btn-featured:hover {
+            background: #e0a800;
+        }
+
+        .featured-badge {
+            display: inline-block;
+            padding: 2px 8px;
+            background: #ffc107;
+            color: #212529;
+            border-radius: 4px;
+            font-size: 11px;
+            font-weight: 600;
+            margin-left: 8px;
+        }
+
+        /* Hero图片上传 */
+        .hero-image-upload {
+            background: var(--white);
+            border: 1px solid var(--gray-200);
+            border-radius: 8px;
+            padding: 24px;
+            margin-bottom: 24px;
+        }
+
+        .hero-image-preview {
+            width: 100%;
+            max-width: 800px;
+            height: 300px;
+            background: var(--gray-100);
+            border-radius: 8px;
+            margin-bottom: 16px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .hero-image-preview img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .hero-image-preview .placeholder {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+            color: var(--gray-600);
+            font-size: 14px;
+        }
+
+        .upload-info {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 16px;
+        }
+
+        .upload-hint {
+            font-size: 12px;
+            color: var(--gray-600);
+        }
+
+        .file-input-wrapper {
+            position: relative;
+            display: inline-block;
+        }
+
+        .file-input-wrapper input[type="file"] {
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            cursor: pointer;
+        }
+
+        .btn-sm {
+            padding: 6px 12px;
+            font-size: 12px;
+        }
+
+        /* 管理页面 */
+        .admin-container {
+            display: none;
+        }
+
+        .admin-container.active {
+            display: block;
+        }
+
+        /* 标签页 */
+        .tabs {
+            background: var(--white);
+            border-bottom: 1px solid var(--gray-200);
+            padding: 0 20px;
+            display: flex;
+            gap: 4px;
+        }
+
+        .tab {
+            padding: 16px 20px;
+            background: none;
+            border: none;
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--gray-600);
+            cursor: pointer;
+            border-bottom: 2px solid transparent;
+            transition: all 0.2s;
+        }
+
+        .tab:hover {
+            color: var(--primary-blue);
+        }
+
+        .tab.active {
+            color: var(--primary-blue);
+            border-bottom-color: var(--primary-blue);
+        }
+
+        /* 内容区域 */
+        .content {
+            padding: 32px 20px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .content-section {
+            display: none;
+        }
+
+        .content-section.active {
+            display: block;
+        }
+
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 24px;
+        }
+
+        .section-title {
+            font-size: 20px;
+            font-weight: 600;
+            color: var(--gray-900);
+        }
+
+        /* 卡片 */
+        .card {
+            background: var(--white);
+            border: 1px solid var(--gray-200);
+            border-radius: 8px;
+            padding: 24px;
+            margin-bottom: 24px;
+        }
+
+        /* 统计卡片网格 */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            margin-bottom: 24px;
+        }
+
+        .stat-card {
+            background: var(--white);
+            border: 1px solid var(--gray-200);
+            border-radius: 8px;
+            padding: 24px;
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 36px;
+            font-weight: 700;
+            color: var(--primary-blue);
+            margin-bottom: 8px;
+        }
+
+        .stat-label {
+            font-size: 14px;
+            color: var(--gray-600);
+        }
+
+        /* 表格 */
+        .table-container {
+            background: var(--white);
+            border: 1px solid var(--gray-200);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        thead {
+            background: var(--gray-100);
+        }
+
+        th {
+            padding: 16px;
+            text-align: left;
+            font-weight: 600;
+            color: var(--gray-600);
+            font-size: 13px;
+            border-bottom: 1px solid var(--gray-200);
+        }
+
+        td {
+            padding: 16px;
+            border-bottom: 1px solid var(--gray-200);
+            font-size: 14px;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        tr:hover {
+            background: var(--gray-100);
+        }
+
+        /* 模态框 */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.5);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal.active {
+            display: flex;
+        }
+
+        .modal-content {
+            background: var(--white);
+            border-radius: 8px;
+            padding: 24px;
+            width: 100%;
+            max-width: 500px;
+            max-height: 90vh;
+            overflow-y: auto;
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .modal-title {
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        .close-btn {
+            background: none;
+            border: none;
+            font-size: 24px;
+            cursor: pointer;
+            color: var(--gray-600);
+        }
+
+        /* 成绩录入表格 */
+        .results-table-container {
+            max-height: 400px;
+            overflow-y: auto;
+            border: 1px solid var(--gray-200);
+            border-radius: 4px;
+        }
+
+        .results-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .results-table th {
+            position: sticky;
+            top: 0;
+            background: var(--gray-100);
+            z-index: 1;
+        }
+
+        .results-table td {
+            padding: 12px;
+            border-bottom: 1px solid var(--gray-200);
+        }
+
+        .results-table td input,
+        .results-table td select {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid var(--gray-300);
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        .modal-footer {
+            display: flex;
+            gap: 12px;
+            justify-content: flex-end;
+            margin-top: 24px;
+        }
+
+        /* 提示消息 */
+        .alert {
+            padding: 12px 16px;
+            border-radius: 4px;
+            margin-bottom: 16px;
+            font-size: 14px;
+        }
+
+        .alert-success {
+            background: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+
+        .alert-error {
+            background: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+
+        .actions {
+            display: flex;
+            gap: 8px;
+        }
+
+        /* 空状态 */
+        .empty-state {
+            text-align: center;
+            padding: 40px;
+            color: var(--gray-600);
+        }
+    </style>
+</head>
+<body>
+    <!-- 登录页面 -->
+    <div id="loginPage" class="login-container">
+        <div class="login-box">
+            <h2>管理员登录</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label>用户名</label>
+                    <input type="text" id="username" placeholder="输入用户名" required>
+                </div>
+                <div class="form-group">
+                    <label>密码</label>
+                    <input type="password" id="password" placeholder="输入密码" required>
+                </div>
+                <button type="submit" class="btn btn-primary">登录</button>
+            </form>
+            <p style="color: var(--gray-600); font-size: 13px; text-align: center; margin-top: 16px;">
+                测试账号: admin / admin123
+            </p>
+            <div id="loginError" class="alert alert-error" style="display: none; margin-top: 16px;"></div>
+        </div>
+    </div>
+
+    <!-- 管理页面 -->
+    <div id="adminPage" class="admin-container">
+        <div class="top-nav">
+            <div class="logo">⛵ 管理后台</div>
+            <div class="user-info">
+                <span>管理员</span>
+                <a href="index.html">返回首页</a>
+                <a href="#" onclick="logout()">退出登录</a>
+            </div>
+        </div>
+
+        <div class="tabs">
+            <button class="tab active" onclick="showTab('dashboard')">仪表盘</button>
+            <button class="tab" onclick="showTab('sailors')">水手管理</button>
+            <button class="tab" onclick="showTab('events')">赛事管理</button>
+            <button class="tab" onclick="showTab('races')">轮次管理</button>
+            <button class="tab" onclick="showTab('eventSailors')">参赛水手</button>
+            <button class="tab" onclick="showTab('results')">成绩录入</button>
+        </div>
+
+        <div class="content">
+            <!-- 仪表盘 -->
+            <div id="dashboardTab" class="content-section active">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number" id="stat-sailors">0</div>
+                        <div class="stat-label">注册水手</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" id="stat-events">0</div>
+                        <div class="stat-label">活跃赛事</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" id="stat-races">0</div>
+                        <div class="stat-label">已完成轮次</div>
+                    </div>
+                </div>
+
+                <!-- Hero图片上传 -->
+                <div class="hero-image-upload">
+                    <h3 style="margin-bottom: 16px;">主页Hero背景图片</h3>
+                    <div class="hero-image-preview" id="heroImagePreview">
+                        <div class="placeholder">暂无背景图片</div>
+                    </div>
+                    <div class="upload-info">
+                        <div class="file-input-wrapper">
+                            <button class="btn btn-primary">选择图片</button>
+                            <input type="file" id="heroImageInput" accept="image/jpeg,image/jpg,image/png,image/gif,image/webp" onchange="uploadHeroImage()">
+                        </div>
+                        <button class="btn btn-danger" id="deleteHeroBtn" style="display: none;" onclick="deleteHeroImage()">删除图片</button>
+                        <span class="upload-hint">推荐尺寸: 1920×600px | 最大文件: 5MB | 格式: JPEG, PNG, GIF, WebP</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3 style="margin-bottom: 16px;">欢迎使用管理后台</h3>
+                    <p style="color: var(--gray-600);">从上方标签页选择要管理的功能模块。</p>
+                </div>
+            </div>
+
+            <!-- 水手管理 -->
+            <div id="sailorsTab" class="content-section">
+                <div class="section-header">
+                    <h2 class="section-title">水手管理</h2>
+                    <button class="btn btn-primary btn-sm" onclick="openSailorModal()">+ 添加水手</button>
+                </div>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>帆号</th>
+                                <th>姓名</th>
+                                <th>英文名</th>
+                                <th>性别</th>
+                                <th>俱乐部</th>
+                                <th>操作</th>
+                            </tr>
+                        </thead>
+                        <tbody id="sailorsTable">
+                            <tr>
+                                <td colspan="6" class="empty-state">加载中...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- 赛事管理 -->
+            <div id="eventsTab" class="content-section">
+                <div class="section-header">
+                    <h2 class="section-title">赛事管理</h2>
+                    <button class="btn btn-primary btn-sm" onclick="openEventModal()">+ 创建赛事</button>
+                </div>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>赛事名称</th>
+                                <th>地点</th>
+                                <th>开始日期</th>
+                                <th>结束日期</th>
+                                <th>级别</th>
+                                <th>状态</th>
+                                <th>操作</th>
+                            </tr>
+                        </thead>
+                        <tbody id="eventsTable">
+                            <tr>
+                                <td colspan="7" class="empty-state">加载中...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- 轮次管理 -->
+            <div id="racesTab" class="content-section">
+                <div class="section-header">
+                    <div>
+                        <h2 class="section-title">轮次管理</h2>
+                        <div style="margin-top: 12px;">
+                            <label style="font-size: 14px; color: var(--gray-600);">选择赛事：</label>
+                            <select id="raceEventFilter" onchange="loadRaces()" style="padding: 6px 12px; border: 1px solid var(--gray-300); border-radius: 4px;">
+                                <option value="">全部赛事</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary btn-sm" onclick="openRaceModal()">+ 添加轮次</button>
+                </div>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>赛事</th>
+                                <th>轮次</th>
+                                <th>分组</th>
+                                <th>日期</th>
+                                <th>状态</th>
+                                <th>操作</th>
+                            </tr>
+                        </thead>
+                        <tbody id="racesTable">
+                            <tr>
+                                <td colspan="6" class="empty-state">请先选择赛事</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- 参赛水手管理 -->
+            <div id="eventSailorsTab" class="content-section">
+                <div class="section-header">
+                    <div>
+                        <h2 class="section-title">参赛水手管理</h2>
+                        <div style="margin-top: 12px;">
+                            <label style="font-size: 14px; color: var(--gray-600);">选择赛事：</label>
+                            <select id="sailorEventFilter" onchange="loadEventSailors()" style="padding: 6px 12px; border: 1px solid var(--gray-300); border-radius: 4px;">
+                                <option value="">请选择赛事</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary btn-sm" onclick="openAddSailorModal()">+ 添加参赛水手</button>
+                </div>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>帆号</th>
+                                <th>姓名</th>
+                                <th>英文名</th>
+                                <th>俱乐部</th>
+                                <th>参赛级别</th>
+                                <th>操作</th>
+                            </tr>
+                        </thead>
+                        <tbody id="eventSailorsTable">
+                            <tr>
+                                <td colspan="6" class="empty-state">请先选择赛事</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- 成绩录入 -->
+            <div id="resultsTab" class="content-section">
+                <div class="section-header">
+                    <h2 class="section-title">成绩录入</h2>
+                </div>
+                <div class="card">
+                    <form id="resultForm">
+                        <div class="form-group">
+                            <label>选择比赛</label>
+                            <select id="raceSelect" required>
+                                <option value="">请选择比赛</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>选择水手</label>
+                            <select id="sailorSelect" required>
+                                <option value="">请选择水手</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>完赛代码</label>
+                            <select id="resultCode" required>
+                                <option value="FIN">FIN - 正常完赛</option>
+                                <option value="DNC">DNC - 未参赛</option>
+                                <option value="DNS">DNS - 未起航</option>
+                                <option value="DNF">DNF - 未完赛</option>
+                                <option value="DSQ">DSQ - 取消资格</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>完赛名次（如果正常完赛）</label>
+                            <input type="number" id="position" min="1" placeholder="输入名次">
+                        </div>
+                        <button type="submit" class="btn btn-primary">录入成绩</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 水手模态框 -->
+    <div id="sailorModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title" id="sailorModalTitle">添加水手</h3>
+                <button class="close-btn" onclick="closeSailorModal()">&times;</button>
+            </div>
+            <form id="sailorForm">
+                <input type="hidden" id="sailorId">
+                <div class="form-group">
+                    <label>帆号 *</label>
+                    <input type="text" id="sailNumber" required placeholder="如: CHN001">
+                </div>
+                <div class="form-group">
+                    <label>姓名 *</label>
+                    <input type="text" id="sailorName" required placeholder="中文姓名">
+                </div>
+                <div class="form-group">
+                    <label>英文名</label>
+                    <input type="text" id="englishName" placeholder="拼音或英文">
+                </div>
+                <div class="form-group">
+                    <label>性别</label>
+                    <select id="gender">
+                        <option value="">请选择</option>
+                        <option value="男">男</option>
+                        <option value="女">女</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>俱乐部</label>
+                    <input type="text" id="club" placeholder="所属俱乐部">
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" onclick="closeSailorModal()">取消</button>
+                    <button type="submit" class="btn btn-primary">保存</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- 赛事模态框 -->
+    <div id="eventModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title" id="eventModalTitle">创建赛事</h3>
+                <button class="close-btn" onclick="closeEventModal()">&times;</button>
+            </div>
+            <form id="eventForm">
+                <input type="hidden" id="eventId">
+                <div class="form-group">
+                    <label>赛事名称 *</label>
+                    <input type="text" id="eventName" required placeholder="如: 2025深圳青少年帆船锦标赛">
+                </div>
+                <div class="form-group">
+                    <label>比赛地点</label>
+                    <input type="text" id="venue" placeholder="如: 深圳大梅沙帆船基地">
+                </div>
+                <div class="form-group">
+                    <label>开始日期 *</label>
+                    <input type="date" id="startDate" required>
+                </div>
+                <div class="form-group">
+                    <label>结束日期 *</label>
+                    <input type="date" id="endDate" required>
+                </div>
+                <div class="form-group">
+                    <label>状态</label>
+                    <select id="eventStatus">
+                        <option value="draft">草稿</option>
+                        <option value="published">已发布</option>
+                        <option value="ongoing">进行中</option>
+                        <option value="completed">已结束</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>级别/船型</label>
+                    <input type="text" id="eventDivisions" placeholder="如: ILCA 4, ILCA 6 (用逗号分隔)">
+                    <small style="color: var(--gray-600); font-size: 12px;">多个级别请用逗号分隔，如: ILCA 4, ILCA 6</small>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" onclick="closeEventModal()">取消</button>
+                    <button type="submit" class="btn btn-primary">保存</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- 比赛模态框 -->
+    <div id="raceModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title" id="raceModalTitle">添加轮次</h3>
+                <button class="close-btn" onclick="closeRaceModal()">&times;</button>
+            </div>
+            <form id="raceForm">
+                <div class="form-group">
+                    <label>所属赛事 *</label>
+                    <select id="raceEventSelect" required>
+                        <option value="">请选择赛事</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>分组 *</label>
+                    <select id="divisionSelect" required>
+                        <option value="">请选择</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>轮次编号 *</label>
+                    <input type="number" id="raceNumber" min="1" required placeholder="如: 1">
+                </div>
+                <div class="form-group">
+                    <label>比赛日期 *</label>
+                    <input type="date" id="raceDate" required>
+                </div>
+                <div class="form-group">
+                    <label>状态</label>
+                    <select id="raceStatus">
+                        <option value="scheduled">未开始</option>
+                        <option value="ongoing">进行中</option>
+                        <option value="completed">已完成</option>
+                    </select>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" onclick="closeRaceModal()">取消</button>
+                    <button type="submit" class="btn btn-primary">保存</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- 添加参赛水手模态框 -->
+    <div id="addSailorModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">添加参赛水手</h3>
+                <button class="close-btn" onclick="closeAddSailorModal()">&times;</button>
+            </div>
+            <form id="addSailorForm">
+                <div class="form-group">
+                    <label>选择水手 *</label>
+                    <select id="addSailorSelect" required>
+                        <option value="">请选择水手</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>参赛级别 *</label>
+                    <select id="addSailorDivision" required>
+                        <option value="">请选择级别</option>
+                    </select>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" onclick="closeAddSailorModal()">取消</button>
+                    <button type="button" class="btn btn-primary" onclick="addEventSailor()">添加</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- 成绩录入模态框 -->
+    <div id="resultsModal" class="modal">
+        <div class="modal-content" style="max-width: 900px;">
+            <div class="modal-header">
+                <h3 class="modal-title" id="resultsModalTitle">录入成绩</h3>
+                <button class="close-btn" onclick="closeResultsModal()">&times;</button>
+            </div>
+            <div style="margin-bottom: 16px;">
+                <p id="resultsModalSubtitle" style="color: var(--gray-600); font-size: 14px;"></p>
+            </div>
+            <div class="results-table-container">
+                <table class="results-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 100px;">帆号</th>
+                            <th style="width: 120px;">姓名</th>
+                            <th style="width: 150px;">完赛代码</th>
+                            <th style="width: 100px;">名次</th>
+                            <th>积分</th>
+                        </tr>
+                    </thead>
+                    <tbody id="resultsTableBody">
+                        <tr>
+                            <td colspan="5" style="text-align: center; color: var(--gray-600);">加载中...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" onclick="closeResultsModal()">取消</button>
+                <button type="button" class="btn btn-primary" onclick="saveAllResults()">保存成绩</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const API_BASE = 'http://localhost:3000/api';
+        let currentUser = null;
+
+        // 检查登录状态
+        function checkAuth() {
+            const user = localStorage.getItem('user');
+            if (user) {
+                currentUser = JSON.parse(user);
+                showAdminPage();
+            }
+        }
+
+        // 登录
+        document.getElementById('loginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const username = document.getElementById('username').value;
+            const password = document.getElementById('password').value;
+
+            fetch(API_BASE + '/login', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ username, password })
+            })
+            .then(r => r.json())
+            .then(data => {
+                if (data.success) {
+                    currentUser = data.data.user;
+                    localStorage.setItem('user', JSON.stringify(currentUser));
+                    showAdminPage();
+                } else {
+                    showError(data.message || '登录失败');
+                }
+            })
+            .catch(err => showError('连接失败'));
+        });
+
+        function showError(message) {
+            const errorDiv = document.getElementById('loginError');
+            errorDiv.textContent = message;
+            errorDiv.style.display = 'block';
+            setTimeout(() => errorDiv.style.display = 'none', 3000);
+        }
+
+        function showAdminPage() {
+            document.getElementById('loginPage').style.display = 'none';
+            document.getElementById('adminPage').classList.add('active');
+            loadStats();
+        }
+
+        function logout() {
+            localStorage.removeItem('user');
+            location.reload();
+        }
+
+        // 标签页切换
+        function showTab(tab) {
+            document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+            document.querySelectorAll('.content-section').forEach(s => s.classList.remove('active'));
+            event.target.classList.add('active');
+            document.getElementById(tab + 'Tab').classList.add('active');
+
+            if (tab === 'dashboard') loadStats();
+            else if (tab === 'sailors') loadSailors();
+            else if (tab === 'events') loadEvents();
+            else if (tab === 'races') { loadEventsForRaceFilter(); loadRaces(); }
+            else if (tab === 'eventSailors') { loadEventsForSailorFilter(); }
+            else if (tab === 'results') loadResultsForm();
+        }
+
+        // 加载统计
+        function loadStats() {
+            fetch(API_BASE + '/stats')
+                .then(r => r.json())
+                .then(data => {
+                    if (data.success) {
+                        document.getElementById('stat-sailors').textContent = data.data.stats.totalSailors;
+                        document.getElementById('stat-events').textContent = data.data.stats.totalEvents;
+                        document.getElementById('stat-races').textContent = data.data.stats.totalRaces;
+                    }
+                });
+            loadHeroImage();
+        }
+
+        // Hero图片管理
+        function loadHeroImage() {
+            fetch(API_BASE + '/events/featured')
+                .then(r => r.json())
+                .then(data => {
+                    if (data.success && data.data.event && data.data.event.heroImage) {
+                        const preview = document.getElementById('heroImagePreview');
+                        const deleteBtn = document.getElementById('deleteHeroBtn');
+
+                        preview.innerHTML = `<img src="${data.data.event.heroImage}" alt="Hero背景">`;
+                        deleteBtn.style.display = 'inline-block';
+                    }
+                })
+                .catch(err => console.error('加载Hero图片失败:', err));
+        }
+
+        function uploadHeroImage() {
+            const fileInput = document.getElementById('heroImageInput');
+            const file = fileInput.files[0];
+
+            if (!file) return;
+
+            // 验证文件大小
+            if (file.size > 5 * 1024 * 1024) {
+                alert('文件大小不能超过5MB');
+                fileInput.value = '';
+                return;
+            }
+
+            // 验证文件类型
+            const allowedTypes = ['image/jpeg', 'image/jpg', 'image/png', 'image/gif', 'image/webp'];
+            if (!allowedTypes.includes(file.type)) {
+                alert('只支持JPEG, PNG, GIF, WebP格式的图片');
+                fileInput.value = '';
+                return;
+            }
+
+            const formData = new FormData();
+            formData.append('image', file);
+
+            fetch(API_BASE + '/hero/upload', {
+                method: 'POST',
+                body: formData
+            })
+            .then(r => r.json())
+            .then(data => {
+                if (data.success) {
+                    alert('上传成功！');
+                    loadHeroImage();
+                    fileInput.value = '';
+                } else {
+                    alert(data.message || '上传失败');
+                }
+            })
+            .catch(err => {
+                console.error('上传失败:', err);
+                alert('上传失败');
+            });
+        }
+
+        function deleteHeroImage() {
+            if (!confirm('确定要删除背景图片吗？')) return;
+
+            fetch(API_BASE + '/hero/image', {
+                method: 'DELETE'
+            })
+            .then(r => r.json())
+            .then(data => {
+                if (data.success) {
+                    alert('删除成功！');
+                    const preview = document.getElementById('heroImagePreview');
+                    const deleteBtn = document.getElementById('deleteHeroBtn');
+
+                    preview.innerHTML = '<div class="placeholder">暂无背景图片</div>';
+                    deleteBtn.style.display = 'none';
+                } else {
+                    alert(data.message || '删除失败');
+                }
+            })
+            .catch(err => {
+                console.error('删除失败:', err);
+                alert('删除失败');
+            });
+        }
+
+        // 水手管理
+        function loadSailors() {
+            fetch(API_BASE + '/sailors')
+                .then(r => r.json())
+                .then(data => {
+                    if (data.success) {
+                        const sailors = data.data.sailors;
+                        const tbody = document.getElementById('sailorsTable');
+                        if (sailors.length === 0) {
+                            tbody.innerHTML = '<tr><td colspan="6" class="empty-state">暂无数据</td></tr>';
+                        } else {
+                            tbody.innerHTML = sailors.map(s => `
+                                <tr>
+                                    <td>${s.sailNumber}</td>
+                                    <td>${s.name}</td>
+                                    <td>${s.englishName || '-'}</td>
+                                    <td>${s.gender || '-'}</td>
+                                    <td>${s.club || '-'}</td>
+                                    <td class="actions">
+                                        <button class="btn btn-secondary btn-sm" onclick="editSailor(${s.id})">编辑</button>
+                                        <button class="btn btn-danger btn-sm" onclick="deleteSailor(${s.id})">删除</button>
+                                    </td>
+                                </tr>
+                            `).join('');
+                        }
+                    }
+                });
+        }
+
+        function openSailorModal(sailor = null) {
+            document.getElementById('sailorModalTitle').textContent = sailor ? '编辑水手' : '添加水手';
+            document.getElementById('sailorId').value = sailor ? sailor.id : '';
+            document.getElementById('sailNumber').value = sailor ? sailor.sailNumber : '';
+            document.getElementById('sailorName').value = sailor ? sailor.name : '';
+            document.getElementById('englishName').value = sailor ? sailor.englishName : '';
+            document.getElementById('gender').value = sailor ? sailor.gender : '';
+            document.getElementById('club').value = sailor ? sailor.club : '';
+            document.getElementById('sailorModal').classList.add('active');
+        }
+
+        function closeSailorModal() {
+            document.getElementById('sailorModal').classList.remove('active');
+            document.getElementById('sailorForm').reset();
+        }
+
+        function editSailor(id) {
+            fetch(API_BASE + '/sailors')
+                .then(r => r.json())
+                .then(data => {
+                    if (data.success) {
+                        const sailor = data.data.sailors.find(s => s.id === id);
+                        if (sailor) openSailorModal(sailor);
+                    }
+                });
+        }
+
+        function deleteSailor(id) {
+            if (confirm('确定要删除这个水手吗？')) {
+                fetch(API_BASE + '/sailors/' + id, { method: 'DELETE' })
+                    .then(r => r.json())
+                    .then(data => {
+                        if (data.success) {
+                            alert('删除成功！');
+                            loadSailors();
+                        }
+                    });
+            }
+        }
+
+        document.getElementById('sailorForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const id = document.getElementById('sailorId').value;
+            const data = {
+                sailNumber: document.getElementById('sailNumber').value,
+                name: document.getElementById('sailorName').value,
+                englishName: document.getElementById('englishName').value,
+                gender: document.getElementById('gender').value,
+                club: document.getElementById('club').value
+            };
+
+            const url = id ? API_BASE + '/sailors/' + id : API_BASE + '/sailors';
+            const method = id ? 'PUT' : 'POST';
+
+            fetch(url, {
+                method: method,
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(data)
+            })
+            .then(r => r.json())
+            .then(data => {
+                if (data.success) {
+                    alert('保存成功！');
+                    closeSailorModal();
+                    loadSailors();
+                }
+            });
+        });
+
+        // 赛事管理
+        function loadEvents() {
+            fetch(API_BASE + '/events')
+                .then(r => r.json())
+                .then(data => {
+                    if (data.success) {
+                        const events = data.data.events;
+                        const tbody = document.getElementById('eventsTable');
+                        if (events.length === 0) {
+                            tbody.innerHTML = '<tr><td colspan="7" class="empty-state">暂无数据</td></tr>';
+                        } else {
+                            tbody.innerHTML = events.map(e => {
+                                const divisions = e.divisions && e.divisions.length > 0 ? e.divisions.join(', ') : '-';
+                                const statusText = e.status === 'ongoing' ? '进行中' : e.status === 'completed' ? '已结束' : e.status === 'published' ? '已发布' : e.status;
+                                const isFeatured = e.isFeatured ? '<span class="featured-badge">主页展示</span>' : '';
+
+                                return `
+                                    <tr>
+                                        <td>${e.name}${isFeatured}</td>
+                                        <td>${e.venue || '-'}</td>
+                                        <td>${e.startDate}</td>
+                                        <td>${e.endDate}</td>
+                                        <td>${divisions}</td>
+                                        <td>${statusText}</td>
+                                        <td class="actions">
+                                            ${!e.isFeatured ? `<button class="btn btn-featured btn-sm" onclick="setFeaturedEvent(${e.id})">设为主页</button>` : ''}
+                                            <button class="btn btn-secondary btn-sm" onclick="editEvent(${e.id})">编辑</button>
+                                            <button class="btn btn-danger btn-sm" onclick="deleteEvent(${e.id})">删除</button>
+                                        </td>
+                                    </tr>
+                                `;
+                            }).join('');
+                        }
+
+                        // 更新赛事选择下拉框
+                        const eventSelects = ['raceEventSelect'];
+                        eventSelects.forEach(selectId => {
+                            const select = document.getElementById(selectId);
+                            if (select) {
+                                select.innerHTML = '<option value="">请选择赛事</option>' +
+                                    events.map(e => `<option value="${e.id}">${e.name}</option>`).join('');
+                            }
+                        });
+                    }
+                });
+        }
+
+        // 设置热门赛事
+        function setFeaturedEvent(eventId) {
+            if (confirm('确定将此赛事设为主页展示吗？之前设置的主页展示赛事将被取消。')) {
+                fetch(API_BASE + '/events/' + eventId + '/featured', {
+                    method: 'PUT'
+                })
+                .then(r => r.json())
+                .then(data => {
+                    if (data.success) {
+                        alert('设置成功！');
+                        loadEvents();
+                    }
+                })
+                .catch(err => {
+                    console.error('设置失败:', err);
+                    alert('设置失败');
+                });
+            }
+        }
+
+        function openEventModal(event = null) {
+            document.getElementById('eventModalTitle').textContent = event ? '编辑赛事' : '创建赛事';
+            document.getElementById('eventId').value = event ? event.id : '';
+            document.getElementById('eventName').value = event ? event.name : '';
+            document.getElementById('venue').value = event ? event.venue : '';
+            document.getElementById('startDate').value = event ? event.startDate : '';
+            document.getElementById('endDate').value = event ? event.endDate : '';
+            document.getElementById('eventStatus').value = event ? event.status : 'draft';
+            document.getElementById('eventDivisions').value = event && event.divisions ? event.divisions.join(', ') : 'ILCA 4, ILCA 6';
+            document.getElementById('eventModal').classList.add('active');
+        }
+
+        function closeEventModal() {
+            document.getElementById('eventModal').classList.remove('active');
+            document.getElementById('eventForm').reset();
+        }
+
+        function editEvent(id) {
+            fetch(API_BASE + '/events')
+                .then(r => r.json())
+                .then(data => {
+                    if (data.success) {
+                        const event = data.data.events.find(e => e.id === id);
+                        if (event) openEventModal(event);
+                    }
+                });
+        }
+
+        function deleteEvent(id) {
+            if (confirm('确定要删除这个赛事吗？')) {
+                fetch(API_BASE + '/events/' + id, { method: 'DELETE' })
+                    .then(r => r.json())
+                    .then(data => {
+                        if (data.success) {
+                            alert('删除成功！');
+                            loadEvents();
+                        }
+                    });
+            }
+        }
+
+        document.getElementById('eventForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const id = document.getElementById('eventId').value;
+
+            // 解析级别字段
+            const divisionsInput = document.getElementById('eventDivisions').value;
+            const divisions = divisionsInput.split(',')
+                .map(d => d.trim())
+                .filter(d => d.length > 0);
+
+            const data = {
+                name: document.getElementById('eventName').value,
+                venue: document.getElementById('venue').value,
+                startDate: document.getElementById('startDate').value,
+                endDate: document.getElementById('endDate').value,
+                status: document.getElementById('eventStatus').value,
+                divisions: divisions
+            };
+
+            const url = id ? API_BASE + '/events/' + id : API_BASE + '/events';
+            const method = id ? 'PUT' : 'POST';
+
+            fetch(url, {
+                method: method,
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(data)
+            })
+            .then(r => r.json())
+            .then(data => {
+                if (data.success) {
+                    alert('保存成功！');
+                    closeEventModal();
+                    loadEvents();
+                }
+            });
+        });
+
+        // 比赛管理
+        function loadRaces() {
+            const eventId = document.getElementById('raceEventFilter').value;
+            const tbody = document.getElementById('racesTable');
+
+            if (!eventId) {
+                tbody.innerHTML = '<tr><td colspan="6" class="empty-state">请先选择赛事</td></tr>';
+                return;
+            }
+
+            fetch(API_BASE + '/races?eventId=' + eventId)
+                .then(r => r.json())
+                .then(data => {
+                    if (data.success) {
+                        const races = data.data.races;
+
+                        // 获取赛事名称
+                        fetch(API_BASE + '/events/' + eventId)
+                            .then(r => r.json())
+                            .then(eventData => {
+                                const eventName = eventData.success ? eventData.data.event.name : '未知赛事';
+
+                                if (races.length === 0) {
+                                    tbody.innerHTML = '<tr><td colspan="6" class="empty-state">暂无数据</td></tr>';
+                                } else {
+                                    tbody.innerHTML = races.map(r => `
+                                        <tr>
+                                            <td>${eventName}</td>
+                                            <td>轮次 ${r.raceNumber}</td>
+                                            <td>${r.division}</td>
+                                            <td>${r.date}</td>
+                                            <td>${r.status === 'completed' ? '已完成' : r.status === 'ongoing' ? '进行中' : '未开始'}</td>
+                                            <td class="actions">
+                                                <button class="btn btn-primary btn-sm" onclick="openResultsModal(${r.id}, ${r.eventId}, '${r.division}')">录入成绩</button>
+                                                <button class="btn btn-secondary btn-sm" onclick="editRace(${r.id})">编辑</button>
+                                                <button class="btn btn-danger btn-sm" onclick="deleteRace(${r.id})">删除</button>
+                                            </td>
+                                        </tr>
+                                    `).join('');
+                                }
+                            });
+
+                        // 更新比赛选择下拉框
+                        const raceSelect = document.getElementById('raceSelect');
+                        if (raceSelect) {
+                            raceSelect.innerHTML = '<option value="">请选择比赛</option>' +
+                                races.map(r => `<option value="${r.id}">${r.division} - 轮次${r.raceNumber}</option>`).join('');
+                        }
+                    }
+                });
+        }
+
+        function loadEventsForRaceFilter() {
+            fetch(API_BASE + '/events')
+                .then(r => r.json())
+                .then(data => {
+                    if (data.success) {
+                        const events = data.data.events;
+                        const select = document.getElementById('raceEventFilter');
+                        select.innerHTML = '<option value="">全部赛事</option>' +
+                            events.map(e => `<option value="${e.id}">${e.name}</option>`).join('');
+                    }
+                });
+        }
+
+        function loadEventsForSailorFilter() {
+            fetch(API_BASE + '/events')
+                .then(r => r.json())
+                .then(data => {
+                    if (data.success) {
+                        const events = data.data.events;
+                        const select = document.getElementById('sailorEventFilter');
+                        select.innerHTML = '<option value="">请选择赛事</option>' +
+                            events.map(e => `<option value="${e.id}">${e.name}</option>`).join('');
+                    }
+                });
+        }
+
+        function loadEventSailors() {
+            const eventId = document.getElementById('sailorEventFilter').value;
+            const tbody = document.getElementById('eventSailorsTable');
+
+            if (!eventId) {
+                tbody.innerHTML = '<tr><td colspan="6" class="empty-state">请先选择赛事</td></tr>';
+                return;
+            }
+
+            fetch(API_BASE + '/events/' + eventId + '/sailors')
+                .then(r => r.json())
+                .then(data => {
+                    if (data.success) {
+                        const sailors = data.data.sailors;
+                        if (sailors.length === 0) {
+                            tbody.innerHTML = '<tr><td colspan="6" class="empty-state">该赛事暂无参赛水手</td></tr>';
+                        } else {
+                            tbody.innerHTML = sailors.map(s => `
+                                <tr>
+                                    <td>${s.sailNumber}</td>
+                                    <td>${s.name}</td>
+                                    <td>${s.englishName || '-'}</td>
+                                    <td>${s.club || '-'}</td>
+                                    <td>${s.division || '-'}</td>
+                                    <td class="actions">
+                                        <button class="btn btn-danger btn-sm" onclick="removeEventSailor(${eventId}, ${s.id})">移除</button>
+                                    </td>
+                                </tr>
+                            `).join('');
+                        }
+
+                        // 保存级别信息用于添加水手
+                        window.currentEventDivisions = data.data.divisions || [];
+                    }
+                })
+                .catch(err => {
+                    console.error('加载参赛水手失败:', err);
+                    tbody.innerHTML = '<tr><td colspan="6" class="empty-state">加载失败</td></tr>';
+                });
+        }
+
+        function openAddSailorModal() {
+            const eventId = document.getElementById('sailorEventFilter').value;
+            if (!eventId) {
+                alert('请先选择赛事');
+                return;
+            }
+
+            // 加载所有水手
+            fetch(API_BASE + '/sailors')
+                .then(r => r.json())
+                .then(data => {
+                    if (data.success) {
+                        const sailors = data.data.sailors;
+                        const select = document.getElementById('addSailorSelect');
+                        select.innerHTML = '<option value="">请选择水手</option>' +
+                            sailors.map(s => `<option value="${s.id}">${s.name} (${s.sailNumber})</option>`).join('');
+
+                        // 设置级别选项
+                        const divisionSelect = document.getElementById('addSailorDivision');
+                        const divisions = window.currentEventDivisions || [];
+                        divisionSelect.innerHTML = '<option value="">请选择级别</option>' +
+                            divisions.map(d => `<option value="${d}">${d}</option>`).join('');
+                    }
+                });
+
+            document.getElementById('addSailorModal').classList.add('active');
+        }
+
+        function closeAddSailorModal() {
+            document.getElementById('addSailorModal').classList.remove('active');
+            document.getElementById('addSailorForm').reset();
+        }
+
+        function addEventSailor() {
+            const eventId = parseInt(document.getElementById('sailorEventFilter').value);
+            const sailorId = parseInt(document.getElementById('addSailorSelect').value);
+            const division = document.getElementById('addSailorDivision').value;
+
+            if (!sailorId) {
+                alert('请选择水手');
+                return;
+            }
+
+            if (!division) {
+                alert('请选择级别');
+                return;
+            }
+
+            fetch(API_BASE + '/events/' + eventId + '/sailors', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ sailorId, division })
+            })
+            .then(r => r.json())
+            .then(data => {
+                if (data.success) {
+                    alert('添加成功！');
+                    closeAddSailorModal();
+                    loadEventSailors();
+                } else {
+                    alert(data.message || '添加失败');
+                }
+            })
+            .catch(err => {
+                console.error('添加失败:', err);
+                alert('添加失败');
+            });
+        }
+
+        function removeEventSailor(eventId, sailorId) {
+            if (confirm('确定要移除该水手吗？')) {
+                fetch(API_BASE + '/events/' + eventId + '/sailors/' + sailorId, {
+                    method: 'DELETE'
+                })
+                .then(r => r.json())
+                .then(data => {
+                    if (data.success) {
+                        alert('移除成功！');
+                        loadEventSailors();
+                    } else {
+                        alert(data.message || '移除失败');
+                    }
+                })
+                .catch(err => {
+                    console.error('移除失败:', err);
+                    alert('移除失败');
+                });
+            }
+        }
+
+        function openRaceModal(race = null) {
+            // 获取当前选择的赛事ID
+            const currentEventId = document.getElementById('raceEventFilter').value;
+
+            // 加载所有赛事
+            fetch(API_BASE + '/events')
+                .then(r => r.json())
+                .then(data => {
+                    if (data.success) {
+                        const events = data.data.events;
+                        const raceEventSelect = document.getElementById('raceEventSelect');
+                        raceEventSelect.innerHTML = '<option value="">请选择赛事</option>' +
+                            events.map(e => `<option value="${e.id}">${e.name}</option>`).join('');
+
+                        if (race) {
+                            // 编辑模式
+                            document.getElementById('raceModalTitle').textContent = '编辑轮次';
+                            document.getElementById('raceEventSelect').value = race.eventId;
+                            document.getElementById('raceEventSelect').disabled = true; // 编辑时不允许修改赛事
+                            document.getElementById('raceNumber').value = race.raceNumber;
+                            document.getElementById('raceDate').value = race.date;
+                            document.getElementById('raceStatus').value = race.status;
+
+                            // 触发change事件加载divisions
+                            raceEventSelect.dispatchEvent(new Event('change'));
+
+                            // 设置division
+                            setTimeout(() => {
+                                document.getElementById('divisionSelect').value = race.division;
+                            }, 100);
+
+                            // 保存raceId用于更新
+                            document.getElementById('raceForm').dataset.raceId = race.id;
+                        } else {
+                            // 新增模式
+                            document.getElementById('raceModalTitle').textContent = '添加轮次';
+                            document.getElementById('raceForm').reset();
+                            document.getElementById('raceEventSelect').disabled = false;
+                            delete document.getElementById('raceForm').dataset.raceId;
+
+                            // 如果当前有选中的赛事，自动选中
+                            if (currentEventId) {
+                                raceEventSelect.value = currentEventId;
+                                // 触发change事件加载divisions
+                                raceEventSelect.dispatchEvent(new Event('change'));
+                            }
+                        }
+
+                        document.getElementById('raceModal').classList.add('active');
+                    }
+                });
+
+            // 添加赛事选择变化事件监听器
+            const raceEventSelect = document.getElementById('raceEventSelect');
+            raceEventSelect.onchange = function() {
+                const eventId = this.value;
+                const divisionSelect = document.getElementById('divisionSelect');
+
+                if (!eventId) {
+                    divisionSelect.innerHTML = '<option value="">请选择</option>';
+                    return;
+                }
+
+                // 获取该赛事的divisions
+                fetch(API_BASE + '/events/' + eventId)
+                    .then(r => r.json())
+                    .then(data => {
+                        if (data.success && data.data.event) {
+                            const divisions = data.data.event.divisions || [];
+                            divisionSelect.innerHTML = '<option value="">请选择</option>' +
+                                divisions.map(d => `<option value="${d}">${d}</option>`).join('');
+                        }
+                    });
+            };
+        }
+
+        function editRace(id) {
+            fetch(API_BASE + '/races')
+                .then(r => r.json())
+                .then(data => {
+                    if (data.success) {
+                        const race = data.data.races.find(r => r.id === id);
+                        if (race) openRaceModal(race);
+                    }
+                });
+        }
+
+        function closeRaceModal() {
+            document.getElementById('raceModal').classList.remove('active');
+            document.getElementById('raceForm').reset();
+        }
+
+        function deleteRace(id) {
+            if (confirm('确定要删除这个比赛吗？相关的成绩记录也会被删除。')) {
+                fetch(API_BASE + '/races/' + id, {
+                    method: 'DELETE'
+                })
+                .then(r => r.json())
+                .then(data => {
+                    if (data.success) {
+                        alert('删除成功！');
+                        loadRaces();
+                    } else {
+                        alert(data.message || '删除失败');
+                    }
+                })
+                .catch(err => {
+                    console.error('删除失败:', err);
+                    alert('删除失败');
+                });
+            }
+        }
+
+        // 成绩录入功能
+        let currentRace = null;
+
+        function openResultsModal(raceId, eventId, division) {
+            currentRace = { raceId, eventId, division };
+
+            // 获取轮次信息
+            fetch(API_BASE + '/races?eventId=' + eventId)
+                .then(r => r.json())
+                .then(raceData => {
+                    if (raceData.success) {
+                        const race = raceData.data.races.find(r => r.id === raceId);
+                        if (race) {
+                            // 获取赛事信息
+                            return fetch(API_BASE + '/events/' + eventId)
+                                .then(r => r.json())
+                                .then(eventData => {
+                                    const eventName = eventData.success ? eventData.data.event.name : '未知赛事';
+                                    document.getElementById('resultsModalTitle').textContent = `录入成绩 - 轮次${race.raceNumber}`;
+                                    document.getElementById('resultsModalSubtitle').textContent =
+                                        `${eventName} - ${division} - ${race.date}`;
+
+                                    // 加载参赛水手和已有成绩
+                                    loadResultsTable(raceId, eventId, division);
+
+                                    document.getElementById('resultsModal').classList.add('active');
+                                });
+                        }
+                    }
+                });
+        }
+
+        function loadResultsTable(raceId, eventId, division) {
+            // 获取该赛事该级别的参赛水手
+            fetch(API_BASE + '/events/' + eventId + '/sailors')
+                .then(r => r.json())
+                .then(data => {
+                    if (data.success) {
+                        const allSailors = data.data.sailors;
+                        // 筛选该级别的参赛水手
+                        const divisionSailors = allSailors.filter(s => s.division === division);
+
+                        // 获取已有成绩
+                        return fetch(API_BASE + '/results')
+                            .then(r => r.json())
+                            .then(resultsData => {
+                                const allResults = resultsData.success ? resultsData.data.results : [];
+                                const raceResults = allResults.filter(r => r.raceId === raceId);
+
+                                // 渲染表格
+                                const tbody = document.getElementById('resultsTableBody');
+                                if (divisionSailors.length === 0) {
+                                    tbody.innerHTML = '<tr><td colspan="5" style="text-align: center; color: var(--gray-600);'>该级别暂无参赛水手，请先在"参赛水手"中添加</td></tr>';
+                                } else {
+                                    tbody.innerHTML = divisionSailors.map(sailor => {
+                                        const existingResult = raceResults.find(r => r.sailorId === sailor.id);
+                                        return `
+                                            <tr data-sailor-id="${sailor.id}">
+                                                <td>${sailor.sailNumber}</td>
+                                                <td>${sailor.name}</td>
+                                                <td>
+                                                    <select class="result-code">
+                                                        <option value="FIN" ${existingResult && existingResult.code === 'FIN' ? 'selected' : ''}>FIN - 正常完赛</option>
+                                                        <option value="DNC" ${existingResult && existingResult.code === 'DNC' ? 'selected' : ''}>DNC - 未参赛</option>
+                                                        <option value="DNS" ${existingResult && existingResult.code === 'DNS' ? 'selected' : ''}>DNS - 未起航</option>
+                                                        <option value="DNF" ${existingResult && existingResult.code === 'DNF' ? 'selected' : ''}>DNF - 未完赛</option>
+                                                        <option value="DSQ" ${existingResult && existingResult.code === 'DSQ' ? 'selected' : ''}>DSQ - 取消资格</option>
+                                                    </select>
+                                                </td>
+                                                <td>
+                                                    <input type="number" class="result-position" min="1"
+                                                        value="${existingResult ? existingResult.position : ''}"
+                                                        placeholder="${existingResult && existingResult.code === 'FIN' ? '' : '无'}">
+                                                </td>
+                                                <td class="result-points">-</td>
+                                            </tr>
+                                        `;
+                                    }).join('');
+
+                                    // 添加完赛代码变化事件
+                                    tbody.querySelectorAll('.result-code').forEach(select => {
+                                        select.addEventListener('change', function() {
+                                            const row = this.closest('tr');
+                                            const positionInput = row.querySelector('.result-position');
+                                            if (this.value !== 'FIN') {
+                                                positionInput.value = '';
+                                                positionInput.disabled = true;
+                                                row.querySelector('.result-points').textContent = calculatePoints(this.value, 0);
+                                            } else {
+                                                positionInput.disabled = false;
+                                                const pos = parseInt(positionInput.value) || 0;
+                                                row.querySelector('.result-points').textContent = pos > 0 ? pos : '-';
+                                            }
+                                        });
+                                    });
+
+                                    // 添加名次输入变化事件
+                                    tbody.querySelectorAll('.result-position').forEach(input => {
+                                        input.addEventListener('input', function() {
+                                            const row = this.closest('tr');
+                                            const code = row.querySelector('.result-code').value;
+                                            const pos = parseInt(this.value) || 0;
+                                            if (code === 'FIN' && pos > 0) {
+                                                row.querySelector('.result-points').textContent = pos;
+                                            } else {
+                                                row.querySelector('.result-points').textContent = '-';
+                                            }
+                                        });
+                                    });
+                                }
+                            });
+                    }
+                })
+                .catch(err => {
+                    console.error('加载参赛水手失败:', err);
+                    document.getElementById('resultsTableBody').innerHTML =
+                        '<tr><td colspan="5" style="text-align: center; color: var(--gray-600);">加载失败</td></tr>';
+                });
+        }
+
+        function calculatePoints(code, position) {
+            if (code === 'DNC' || code === 'DNS') return '999';
+            if (code === 'DNF') return '998';
+            if (code === 'DSQ') return '997';
+            return '-';
+        }
+
+        function saveAllResults() {
+            if (!currentRace) return;
+
+            const tbody = document.getElementById('resultsTableBody');
+            const rows = tbody.querySelectorAll('tr[data-sailor-id]');
+
+            const results = [];
+            rows.forEach(row => {
+                const sailorId = parseInt(row.dataset.sailorId);
+                const code = row.querySelector('.result-code').value;
+                const position = parseInt(row.querySelector('.result-position').value) || 0;
+
+                // 计算积分
+                let points = position;
+                if (code === 'DNC' || code === 'DNS') points = 999;
+                if (code === 'DNF') points = 998;
+                if (code === 'DSQ') points = 997;
+
+                results.push({
+                    raceId: currentRace.raceId,
+                    sailorId: sailorId,
+                    position: position,
+                    code: code,
+                    points: points
+                });
+            });
+
+            // 批量保存
+            const promises = results.map(result =>
+                fetch(API_BASE + '/results', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(result)
+                })
+            );
+
+            Promise.all(promises)
+                .then(responses => Promise.all(responses.map(r => r.json())))
+                .then(data => {
+                    alert('保存成功！');
+                    closeResultsModal();
+                })
+                .catch(err => {
+                    console.error('保存失败:', err);
+                    alert('保存失败');
+                });
+        }
+
+        function closeResultsModal() {
+            document.getElementById('resultsModal').classList.remove('active');
+            currentRace = null;
+        }
+
+        document.getElementById('raceForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const eventId = parseInt(document.getElementById('raceEventSelect').value);
+            const data = {
+                eventId: eventId,
+                division: document.getElementById('divisionSelect').value,
+                raceNumber: parseInt(document.getElementById('raceNumber').value),
+                date: document.getElementById('raceDate').value,
+                status: document.getElementById('raceStatus').value
+            };
+
+            const raceId = this.dataset.raceId;
+            const url = raceId ? API_BASE + '/races/' + raceId : API_BASE + '/races';
+            const method = raceId ? 'PUT' : 'POST';
+
+            fetch(url, {
+                method: method,
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(data)
+            })
+            .then(r => r.json())
+            .then(data => {
+                if (data.success) {
+                    alert('保存成功！');
+
+                    // 更新页面的赛事筛选器，确保显示新添加/更新的轮次
+                    document.getElementById('raceEventFilter').value = eventId;
+
+                    closeRaceModal();
+                    loadRaces();
+                }
+            });
+        });
+
+        // 成绩录入
+        function loadResultsForm() {
+            loadRaces();
+            loadSailorsForSelect();
+        }
+
+        function loadSailorsForSelect() {
+            fetch(API_BASE + '/sailors')
+                .then(r => r.json())
+                .then(data => {
+                    if (data.success) {
+                        const sailors = data.data.sailors;
+                        const sailorSelect = document.getElementById('sailorSelect');
+                        sailorSelect.innerHTML = '<option value="">请选择水手</option>' +
+                            sailors.map(s => `<option value="${s.id}">${s.name} (${s.sailNumber})</option>`).join('');
+                    }
+                });
+        }
+
+        document.getElementById('resultForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const raceId = parseInt(document.getElementById('raceSelect').value);
+            const sailorId = parseInt(document.getElementById('sailorSelect').value);
+            const code = document.getElementById('resultCode').value;
+            const position = parseInt(document.getElementById('position').value) || 0;
+
+            // 计算积分
+            let points = position;
+            if (code === 'DNC' || code === 'DNS') points = 999;
+            if (code === 'DNF') points = 998;
+            if (code === 'DSQ') points = 997;
+
+            fetch(API_BASE + '/results', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ raceId, sailorId, position, code, points })
+            })
+            .then(r => r.json())
+            .then(data => {
+                if (data.success) {
+                    alert('成绩录入成功！');
+                    document.getElementById('resultForm').reset();
+                }
+            });
+        });
+
+        // 初始化
+        checkAuth();
+    </script>
+</body>
+</html>
